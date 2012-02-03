@@ -2,13 +2,13 @@ The linked data that forms part of '''Bio2RDF''' ascribes a to simple set modeli
 
 Comments and suggestions are always welcome. Join our [[mailing list|http://groups.google.com/group/bio2rdf]] to get more involved!
 
-==URI format==
+==Bio2RDF URI format==
 
 All Bio2RDF URIs must use the HTTP scheme and bio2rdf.org as a base: '''http://bio2rdf.org/'''. Appended to this base must be a dataset specific namespace. The namespace must be followed by a colon and then a unique identifier. For example, the Bio2RDF URI for the UniProt record with identifier P26838 would be
 
 <code>http://bio2rdf.org/uniprot:P26848</code>
 
-All identifiers must be URL-safe. For example, if an identifier contains a round bracket i.e. ( or ), then the URL encoding of this bracket must be used in the Bio2RDF URI. A list of URL encodings for common characters is available  [[http://www.w3schools.com/tags/ref_urlencode.asp|here]]
+All identifiers must be URL-safe. For example, if an identifier contains a round bracket i.e. ( or ), then the URL encoding of this bracket must be used in the Bio2RDF URI. A list of URL encodings for common characters is available  [[here|http://www.w3schools.com/tags/ref_urlencode.asp]]
 
 ==Using existing Bio2RDF namespaces==
 
