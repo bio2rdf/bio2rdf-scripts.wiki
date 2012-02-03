@@ -1,7 +1,7 @@
 The linked data that forms part of '''Bio2RDF''' ascribes a to simple set modeling patterns that permit our different datasets to syntactically interoperate. The ''best practices'' here presented have been inspired by the [[Banff Manifesto|https://sourceforge.net/apps/mediawiki/bio2rdf/index.php?title=Banff_Manifesto]], Tim Berner-Lee's [[design principles | http://www.w3.org/DesignIssues/LinkedData.html]] and the collective experience of our community. This document intends to provide a clear set of guidelines that will guide ''Bio2RDF'' users and contributors in understanding how to use and create ''Bio2RDF'' compatible linked data. Comments and suggestions are always welcome, join our [[maling list|http://groups.google.com/group/bio2rdf]] to get more involved!
 
 ==Linked Data Rules==
-===1: URI's a syntactic pattern and are dereferenceable ===
+===1: URIs have a syntactic pattern and are dereferenceable ===
 All URI's that form part of ''Bio2RDF'' linked data.
 <code>Normalized URI: http://bio2rdf.org/public_database:private_identifier</code>
 
