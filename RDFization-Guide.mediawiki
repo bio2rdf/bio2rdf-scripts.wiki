@@ -10,7 +10,7 @@ Consider for example a UniProt record i.e.:  [[P26838|http://www.uniprot.org/uni
 
 <code>http://bio2rdf.org/uniprot:P26838</code>
 
-'''Blank nodes''' should be avoided like the plauge.
+'''Blank nodes''' should be avoided like the plague.
 
 ===2: Authoritative public namespaces are used===
 ===3: Every resource holds unique metadata===
