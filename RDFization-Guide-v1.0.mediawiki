@@ -15,15 +15,14 @@ There are over 1800 existing dataset-specific Bio2RDF namespaces which can be br
 
 ==Creating Bio2RDF namespaces==
 
-When creating Bio2RDF URIs, there are three types of namespaces that may be used. In the case that you are creating a Bio2RDF for an existing dataset identifier, then the namespace should represent the data set, for example, '''uniprot'''. If in the process of converting a dataset to RDF you create '''new''' identifiers that did not previously exist in the dataset being converted, then use a '''dataset_resource''' namespace. In the example of uniprot, this would be '''uniprot_resource''' and an example URI would be
+When creating Bio2RDF URIs, there are three types of namespaces that may be used. In the case that you are creating a Bio2RDF URI for an existing dataset identifier, then the namespace should represent the data set. For example, the Bio2RDF namespace for UniProt is '''http://bio2rdf.org/uniprot'''. If in the process of converting a dataset to RDF you create '''new''' identifiers that did not previously exist in the dataset being converted, then use a '''dataset_resource''' namespace. In the example of UniProt, this would be '''uniprot_resource''' and an example URI would be:
 
 <code>http://bio2rdf.org/uniprot_resource:P26848-unique-identifier-123</code>
 
-Finally, if you wish to create dataset-specific predicates and types, then use a '''dataset_vocabulary''' namespace. For example, to the Bio2RDF URI for the UniProt Protein type would be
+Finally, if you wish to create dataset-specific predicates and types, then use a '''dataset_vocabulary''' namespace. For example, the Bio2RDF URI for the UniProt Protein type would be:
 
 <code>http://bio2rdf.org/uniprot_vocabulary:Protein</code>
 
-<code>http://bio2rdf.org/uniprot_resource
 ==Annotating resources==
 ==Submit your RDFizer==
 
