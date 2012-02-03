@@ -13,6 +13,7 @@ Consider for example a UniProt record i.e.:  [[P26838|http://www.uniprot.org/uni
 Note: '''Blank nodes''' should be '''avoided''' like the plague.
 
 ===2: Authoritative public namespaces are used===
+What namespaces can we use
 ===3: Every resource holds unique metadata===
 Every resource must contain the following metadata with their corresponding predicates:
 * '''rdf:type''' Define the class of object described by the resource
