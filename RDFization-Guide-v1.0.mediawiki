@@ -3,11 +3,27 @@ The linked data that forms part of '''Bio2RDF''' ascribes a to simple set modeli
 Comments and suggestions are always welcome, join our [[maling list|http://groups.google.com/group/bio2rdf]] to get more involved!
 ==URI format==
 
-All Bio2RDF URIs must use the HTTP scheme and bio2rdf.org as a base: '''http://bio2rdf.org/'''. Appended to this base must be a dataset specific namespace. Following the namespace must be a colon and then a unique identifier. For example, the Bio2RDF URI for the UniProt record with identifier P26838 would be
+All Bio2RDF URIs must use the HTTP scheme and bio2rdf.org as a base: '''http://bio2rdf.org/'''. Appended to this base must be a dataset specific namespace. The namespace must be followed by a colon and then a unique identifier. For example, the Bio2RDF URI for the UniProt record with identifier P26838 would be
 
 <code>http://bio2rdf.org/uniprot:P26848</code>
 
-==Using namespaces==
+All identifiers must be URL-safe. For example, if an identifier contains a round bracket i.e. ( or ), then the URL encoding of this bracket must be used in the Bio2RDF URI. A list of URL encodings for common characters is available  [[http://www.w3schools.com/tags/ref_urlencode.asp|here]]
+
+==Using existing Bio2RDF namespaces==
+
+There are over 1800 existing dataset-specific Bio2RDF namespaces which can be browsed at [[http://www.freebase.com/view/base/bio2rdf/views/bm]]. Before creating a new namespace, ensure that there isn't an existing namespace appropriate for your dataset, and that any new namespace you wish to use is not already in use for another dataset.
+
+==Creating Bio2RDF namespaces==
+
+When creating Bio2RDF URIs, there are three types of namespaces that may be used. In the case that you are creating a Bio2RDF for an existing dataset identifier, then the namespace should represent the data set, for example, '''uniprot'''. If in the process of converting a dataset to RDF you create '''new''' identifiers that did not previously exist in the dataset being converted, then use a '''dataset_resource''' namespace. In the example of uniprot, this would be '''uniprot_resource''' and an example URI would be
+
+<code>http://bio2rdf.org/uniprot_resource:P26848-unique-identifier-123</code>
+
+Finally, if you wish to create dataset-specific predicates and types, then use a '''dataset_vocabulary''' namespace. For example, to the Bio2RDF URI for the UniProt Protein type would be
+
+<code>http://bio2rdf.org/uniprot_vocabulary:Protein</code>
+
+<code>http://bio2rdf.org/uniprot_resource
 ==Annotating resources==
 ==Submit your RDFizer==
 
