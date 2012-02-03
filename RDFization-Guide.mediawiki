@@ -12,8 +12,11 @@ Consider for example a UniProt record i.e.:  [[P26838|http://www.uniprot.org/uni
 '''Blank nodes''' should be avoided like the plauge.
 
 ===2: Authoritative public namespaces are used===
-===3: Mandatory predicates are used===
+===3: Every resource holds unique metadata===
 Every resource must contain the following metadata with their corresponding predicates:
+* '''rdf:type''' Define the class of object described by the resource
+* '''rdfs:label''' The document's title and identifier
+* '''
 
 ===4: RDFizer programs must be open source===
 ===5: Every dataset must be shipped with an ontlogy file===
