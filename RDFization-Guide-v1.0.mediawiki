@@ -8,7 +8,7 @@ All Bio2RDF URIs must use the HTTP scheme and bio2rdf.org as a base: '''http://b
 
 <code>http://bio2rdf.org/uniprot:P26848</code>
 
-All identifiers must be URL-safe. For example, if an identifier contains a round bracket i.e. ( or ), then the URL encoding of this bracket must be used in the Bio2RDF URI. A list of URL encodings for common characters is available  [[here|http://www.w3schools.com/tags/ref_urlencode.asp]]
+All identifiers must be URL-safe. For example, if an identifier contains a round bracket i.e. ( or ), then the URL encoding of this bracket must be used in the Bio2RDF URI. A list of URL encodings for common characters is available  [[here|http://www.w3schools.com/tags/ref_urlencode.asp]].
 
 ==Using existing Bio2RDF namespaces==
 
