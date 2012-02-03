@@ -1,7 +1,7 @@
 The linked data that forms part of Bio2RDF ascribes a to simple set modeling patterns that permit the different datasets to syntactically interoperate. 
 
 
-=Identifiers=
+==Identifiers==
 === Entities ===
 The first step of the RDFization process involves using a consistent identifier scheme so that we can syntactically integrate data across the Bio2RDF network. Bio2RDF identifiers are given by the following URI pattern:
 
