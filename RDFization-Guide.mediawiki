@@ -4,7 +4,8 @@ The linked data that forms part of Bio2RDF ascribes a to simple set modeling pat
 #Identifiers
 === Entities ===
 The first step of the RDFization process involves using a consistent identifier scheme so that we can syntactically integrate data across the Bio2RDF network. Bio2RDF identifiers are given by the following URI pattern:
-<code>$sda = 2l</code>
+<pre>$sda = 2l</pre>
+
 http://bio2rdf.org/</nowiki>''namespace'':''identifier''
 
 where the ''namespace'' is a short name listed in our [http://www.freebase.com/view/base/bio2rdf/bm/-/base/bio2rdf dataset registry] that uniquely identifies the source (dataset/database). The ''identifier'' is the (alpha)numeric string assigned to identify that entity. For instance, the gene identified by the number 15275 in the NCBI EntrezGene Database (namespace = geneid) has the following identifier:
