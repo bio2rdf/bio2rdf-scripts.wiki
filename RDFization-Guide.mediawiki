@@ -2,9 +2,13 @@ The linked data that forms part of '''Bio2RDF''' ascribes a to simple set modeli
 
 ==Linked Data Rules==
 ===1: URI's a syntactic pattern and are dereferenceable ===
-<code>
-Normalized URI: http://bio2rdf.org/public_database:private_identifier
-</code>
+All URI's that form part of ''Bio2RDF'' linked data.
+<code>Normalized URI: http://bio2rdf.org/public_database:private_identifier</code>
+
+Consider for example a UniProt record i.e.:  [[P26838|http://www.uniprot.org/uniprot/P26838]]. The proposed URI for this record would be the same as its URL:
+
+<code>http://bio2rdf.org/uniprot:P26838</code>
+
 
 ===2: Authoritative public namespaces are used===
 ===3: Mandatory predicates are used===
