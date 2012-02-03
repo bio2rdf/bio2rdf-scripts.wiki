@@ -2,8 +2,10 @@ The linked data that forms part of '''Bio2RDF''' ascribes a to simple set modeli
 
 
 ==Identifiers==
+The first step of the RDFization process involves the use of a consistent identifier identifier scheme. 
+Data providers such as NCBI, EBI, etc. use unique identifiers to refer to the entities that they are hosting. The linked data that forms part of '''Bio2RDF''' distinguishes between those identifiers that refer to the original hosted entities and any other auxliary identifiers used in the creation of the linked data graph
 === Entities ===
-The first step of the RDFization process involves using a consistent identifier scheme so that we can syntactically integrate data across the Bio2RDF network. Bio2RDF identifiers are given by the following URI pattern:
+For every unique entity c to a record Bio2RDF identifiers are given by the following URI pattern:
 
 <pre>http://bio2rdf.org/</nowiki>''namespace'':''identifier''</pre>
 
