@@ -9,9 +9,12 @@ Consider for example a UniProt record i.e.:  [[P26838|http://www.uniprot.org/uni
 
 <code>http://bio2rdf.org/uniprot:P26838</code>
 
+'''Blank nodes''' should be avoided like the plauge.
 
 ===2: Authoritative public namespaces are used===
 ===3: Mandatory predicates are used===
+Every resource must contain the following metadata with their corresponding predicates:
+
 ===4: RDFizer programs must be open source===
 ===5: Every dataset must be shipped with an ontlogy file===
 
