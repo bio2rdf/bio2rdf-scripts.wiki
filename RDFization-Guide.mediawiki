@@ -1,4 +1,4 @@
-The linked data that forms part of Bio2RDF ascribes a to simple set modeling patterns that permit the different datasets to syntactically interoperate. 
+The linked data that forms part of '''Bio2RDF''' ascribes a to simple set modeling patterns that permit our different datasets to syntactically interoperate. Here we present through examples how add data.
 
 
 ==Identifiers==
