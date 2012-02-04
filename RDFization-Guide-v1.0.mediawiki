@@ -16,7 +16,7 @@ There are over 1800 existing dataset-specific Bio2RDF namespaces that can be bro
 
 ==Creating Bio2RDF namespaces==
 
-When creating Bio2RDF URIs, there are three types of namespaces that may be used. In the case that you are creating a Bio2RDF URI for an existing dataset identifier, then the namespace should represent the data set. For example, the Bio2RDF namespace for UniProt is '''uniprot'''. If in the process of converting a dataset to RDF you create '''new''' identifiers that did not previously exist in the dataset being converted, then use a '''dataset_resource''' namespace. In the example of UniProt, this would be '''uniprot_resource''' and an example URI would be:
+When creating Bio2RDF URIs, there are three types of namespaces that may be used. In the case that you are creating a Bio2RDF URI for an existing dataset identifier, then the namespace used should be that of the data set. For example, the Bio2RDF namespace for UniProt is '''uniprot'''. If in the process of converting a dataset to RDF you create '''new''' identifiers that did not previously exist in the dataset being converted, then use a '''dataset_resource''' namespace. In the example of UniProt, this would be '''uniprot_resource''' and an example URI would be:
 
 <code>http://bio2rdf.org/uniprot_resource:P26848-unique-identifier-123</code>
 
