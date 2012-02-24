@@ -4,7 +4,7 @@ The linked data that forms part of '''Bio2RDF''' ascribes a to simple set modeli
 This guide will assume that you have working experience in creating RDF documents programatically. If this describes you, then read on!
 
 ==Creating Resources==
-The over [http://www.freebase.com/view/base/bio2rdf/views/bm | 1800 biological databases] that are currently available, prodive unique identifiers for every record that they host. For example, the [http://www.rcsb.org/ | Protein Databank], uses a four character string to represent their unique entries (e.g. [http://www.rcsb.org/pdb/explore/explore.do?structureId=1y26|1Y26]), similarly [http://www.ncbi.nlm.nih.gov/pubmed/ | PubMed] uses an integer to identify publications (e.g. [http://www.ncbi.nlm.nih.gov/pubmed/22359647 | 22359647]).  
+The over [http://www.freebase.com/view/base/bio2rdf/views/bm|1800 biological databases] that are currently available, prodive unique identifiers for every record that they host. For example, the [http://www.rcsb.org/|Protein Databank], uses a four character string to represent their unique entries (e.g. [http://www.rcsb.org/pdb/explore/explore.do?structureId=1y26|1Y26]), similarly [http://www.ncbi.nlm.nih.gov/pubmed/|PubMed] uses an integer to identify publications (e.g. [http://www.ncbi.nlm.nih.gov/pubmed/22359647 | 22359647]).  
 
 ==Formatting URIs==
 All Bio2RDF URIs must use the HTTP scheme and bio2rdf.org as a base: '''http://bio2rdf.org/'''. Appended to this base must be a dataset specific namespace. The namespace must be followed by a colon and then a unique identifier. For example, the Bio2RDF URI for the UniProt record with identifier P26838 would be
