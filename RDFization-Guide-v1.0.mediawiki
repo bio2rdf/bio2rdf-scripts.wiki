@@ -14,7 +14,7 @@ For example, the '''Bio2RDF''' URI for the Uniprot record with the identifier [h
 
 <code>http://bio2rdf.org/uniprot:P26838</code>
 
-The list of available namespaces to the '''Bio2RDF''' network can be found [http://www.freebase.com/view/base/bio2rdf/views/bm 1800 here]. Because every [http://en.wikipedia.org/wiki/Uniform_resource_identifier URI] in the '''Bio2RDF''' network is a [http://en.wikipedia.org/wiki/Uniform_resource_locator URL] all identifiers must be URL-safe. For example, if an identifier contains a round bracket i.e. ( or ), then the URL encoding of this bracket must be used in the Bio2RDF URI. A list of URL encodings for common characters is available  [[here|http://www.w3schools.com/tags/ref_urlencode.asp]].
+The list of available namespaces to the '''Bio2RDF''' network can be found [http://www.freebase.com/view/base/bio2rdf/views/bm here]. Because every [http://en.wikipedia.org/wiki/Uniform_resource_identifier URI] in the '''Bio2RDF''' network is a [http://en.wikipedia.org/wiki/Uniform_resource_locator URL] all identifiers must be URL-safe. For example, if an identifier contains a round bracket i.e. ( or ), then the URL encoding of this bracket must be used in the Bio2RDF URI. A list of URL encodings for common characters is available  [[here|http://www.w3schools.com/tags/ref_urlencode.asp]].
 
 
 ==Creating Bio2RDF namespaces==
