@@ -10,7 +10,7 @@ In order to maintain a clear link back to the original data provider's records, 
 
 <code>http://bio2rdf.org/namespace:identifier</code>
 
-For example, the '''Bio2RDF''' URI for the Uniprot record with the identifier P26838 would be
+For example, the '''Bio2RDF''' URI for the Uniprot record with the identifier [http://www.uniprot.org/uniprot/P26848 P26838] would be
 
 <code>http://bio2rdf.org/uniprot:P26838</code>
 
