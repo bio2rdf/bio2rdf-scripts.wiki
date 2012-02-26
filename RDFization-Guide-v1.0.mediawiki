@@ -1,12 +1,13 @@
 The linked data that forms part of '''Bio2RDF''' ascribes a to simple set modeling patterns that permit our different [[datasets|http://www.freebase.com/view/base/bio2rdf/views/dataset]] to syntactically interoperate. The ''best practices'' here presented have been inspired by the [[Banff Manifesto|https://sourceforge.net/apps/mediawiki/bio2rdf/index.php?title=Banff_Manifesto]], Tim Berner-Lee's [[design principles | http://www.w3.org/DesignIssues/LinkedData.html]] and the collective experience of our community. This document provides a simple set of guidelines to guide ''Bio2RDF'' users and contributors in the creation and querying of our data.
 
-
 This guide will assume that you have working experience in creating RDF documents programatically. If this describes you, then read on!
 
-==Creating URIs for known identifiers==
+
+
+==Reusing known identifiers==
 The over [http://www.freebase.com/view/base/bio2rdf/views/bm 1800 biological databases] that are currently available, usually prodive unique identifiers for every record that they contain. For example, the [http://www.rcsb.org/  Protein Databank], uses a four character string to represent their unique entries (e.g. [http://www.rcsb.org/pdb/explore.do?structureId=1y26 1Y26]), similarly [http://www.ncbi.nlm.nih.gov/pubmed/ PubMed] uses an integer to identify publication records (e.g. [http://www.ncbi.nlm.nih.gov/pubmed/22359647 22359647]). 
 
-In order to maintain a clear link back to the original data provider's records, the '''Bio2RDF''' network makes use of a simple URI pattern that is composed of a unique namespace (for every data provider) and a unique identifier (for every corresponding record). 
+In order to maintain a clear link back to the original data provider's records, the '''Bio2RDF''' network makes use of a simple URI pattern that is composed of a unique namespace (one for every data provider) and a unique identifier (for every corresponding record). 
 
 <code>http://bio2rdf.org/namespace:identifier</code>
 
@@ -14,11 +15,11 @@ For example, the '''Bio2RDF''' URI for the Uniprot record with the identifier [h
 
 <code>http://bio2rdf.org/uniprot:P26838</code>
 
-The list of available namespaces to the '''Bio2RDF''' network can be found [http://www.freebase.com/view/base/bio2rdf/views/bm here]. Because every [http://en.wikipedia.org/wiki/Uniform_resource_identifier URI] in the '''Bio2RDF''' network is a [http://en.wikipedia.org/wiki/Uniform_resource_locator URL] all identifiers must be URL-safe. For example, if an identifier contains a round bracket i.e. ( or ), then the URL encoding of this bracket must be used in the Bio2RDF URI. A list of URL encodings for common characters is available  [[here|http://www.w3schools.com/tags/ref_urlencode.asp]].
+The list of available namespaces to the '''Bio2RDF''' network can be found [http://www.freebase.com/view/base/bio2rdf/views/bm here]. Because every [http://en.wikipedia.org/wiki/Uniform_resource_identifier URI] in the '''Bio2RDF''' network is a [http://en.wikipedia.org/wiki/Uniform_resource_locator URL] all identifiers must be URL-safe. For example, if an identifier contains a round bracket i.e. ( or ), then the URL encoding of this bracket must be used in the URI. A list of URL encodings for common characters is available  [[here|http://www.w3schools.com/tags/ref_urlencode.asp]].
 
 
 ==Creating auxiliary URIs==
-Metadata about records in biological databases must also follow a consistent URI pattern. As such we have devised two additional namespace modifiers: 
+Now that we know how unique URI's are created, we can now Metadata about records in biological databases must also follow a consistent URI pattern. As such we have devised two additional namespace modifiers: 
 
 #_vocabulary
 This namespace modifier is to be used when statements about the a record with a known identifier are to be made. 
