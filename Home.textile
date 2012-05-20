@@ -2,6 +2,5 @@ Welcome to the bio2rdf-scripts wiki!
 
 
 
-{background:#ddd}. |_. Dataset Name |_.Endpoint URL |_. Percentage of total Triples |_. # of Triples |_. Date created|
-|<. Saccharomyces Genome Database |<. "SGD":http://sgd.bio2rdf.org/sparql|<. 0.4343 |<. 123213 |<. 3/23/12|
-
+{background:#ddd}. |_. Dataset Name |_.Endpoint URL |_. # of Triples |_. Percentage of total Triples |_. Date created|
+|<. Saccharomyces Genome Database |<. "SGD":http://sgd.bio2rdf.org/sparql|<. 0.1426 |<. 4 777 447 |<. 3/5/2012|
