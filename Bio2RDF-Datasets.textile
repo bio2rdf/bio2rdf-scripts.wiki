@@ -1,5 +1,6 @@
 {background:#ddd}. |_. Dataset Name |_.Endpoint URL |_. # of Triples |_. Percentage of total Triples |_. Date created|
 |<. Comparative Toxicogenomics Database |<. "CTD":http://ctd.bio2rdf.org/sparql|<. 10 992 778 |<. 1.6267 |<.4/10/2012|
 |<. DBPedia |<. "DBPedia":http://dbpedia.bio2rdf.org/sparql|<. 54 494 374 |<. 0.3281 |<.3/4/2012|
-|<. Gene Ontology Annotations |<. "GOA":http://goa.bio2rdf.org/sparql|<. 8 498 693 |<. 0.2537 |<.4/10/2012|
+|<. Gene Ontology Annotations |<. "GOA":http://goa.bio2rdf.org/sparql|<. 8 498 693 |<. 0.2537 |<.2/27/2012|
+|<. International Protein Index |<. "IPI":http://ipi.bio2rdf.org/sparql|<. 2 574 964 |<. 0.0769 |<.5/10/2012|
 |<. Saccharomyces Genome Database |<. "SGD":http://sgd.bio2rdf.org/sparql|<. 4 777 447 |<. 0.1426 |<. 3/5/2012|
