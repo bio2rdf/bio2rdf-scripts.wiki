@@ -7,7 +7,7 @@ This guide will assume that you have working experience in creating RDF document
 ==Reusing known identifiers==
 The over [http://www.freebase.com/view/base/bio2rdf/views/bm 1800 biological databases] that are currently available, usually prodive unique identifiers for every record that they contain. For example, the [http://www.rcsb.org/  Protein Databank], uses a four character string to represent their unique entries (e.g. [http://www.rcsb.org/pdb/explore.do?structureId=1y26 1Y26]), similarly [http://www.ncbi.nlm.nih.gov/pubmed/ PubMed] uses an integer to identify publication records (e.g. [http://www.ncbi.nlm.nih.gov/pubmed/22359647 22359647]). 
 
-In order to maintain a clear link back to the original data provider's records, the '''Bio2RDF''' network makes use of a simple URI pattern that is composed of a unique namespace (one for every data provider) and a unique identifier (for every corresponding record). 
+In order to maintain a clear link back to the original data provider's records, the '''Bio2RDF''' network makes use of a simple URI pattern that is composed of a unique namespace (one for every data provider) followed by a unique record identifier. 
 
 <code>http://bio2rdf.org/namespace:identifier</code>
 
@@ -19,10 +19,16 @@ The list of available namespaces to the '''Bio2RDF''' network can be found [http
 
 
 ==Creating auxiliary URIs==
-Now that we know how unique URI's are created, we can now Metadata about records in biological databases must also follow a consistent URI pattern. As such we have devised two additional namespace modifiers: 
+Now that we know how unique record based URIs are created, we can demonstrate the URI pattern that we follow for metadata about these records. We have identified two categories of auxiliary namespaces for each dataset:
 
 #_vocabulary
-This namespace modifier is to be used when statements about the a record with a known identifier are to be made. 
+This namespace modifier is to be used when statements about the a record with a known identifier are to be made.  We use this namespace for dataset-specific types and predicates and follows the pattern 
+
+<code>http://bio2rdf.org/namespace_vocabulary:someUniqueString</code>
+
+For example, SGD describes genes and their protein products, the '''Bio2RDF''' URI for SGD's 'Protein' type is:
+
+<code>http://bio2rdf.org/sgd_vocabulary:Protein</code>
 #_resource
 
 
