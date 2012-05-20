@@ -3,5 +3,5 @@ Welcome to the bio2rdf-scripts wiki!
 
 
 {background:#ddd}. |_. Dataset Name |_. Percentage of total Triples |_. # of Triples |_. Date created|
-|<. SGD |=. 0.4343 |<. 123213 |<. 3/23/12|
+|<. SGD |<. 0.4343 |<. 123213 |<. 3/23/12|
 
