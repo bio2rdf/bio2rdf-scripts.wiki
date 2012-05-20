@@ -3,7 +3,6 @@ The linked data that forms part of '''Bio2RDF''' ascribes a to simple set modeli
 This guide will assume that you have working experience in creating RDF documents programatically. If this describes you, then read on!
 
 
-
 ==Reusing known identifiers==
 The over [http://www.freebase.com/view/base/bio2rdf/views/bm 1800 biological databases] that are currently available, usually prodive unique identifiers for every record that they contain. For example, the [http://www.rcsb.org/  Protein Databank], uses a four character string to represent their unique entries (e.g. [http://www.rcsb.org/pdb/explore.do?structureId=1y26 1Y26]), similarly [http://www.ncbi.nlm.nih.gov/pubmed/ PubMed] uses an integer to identify publication records (e.g. [http://www.ncbi.nlm.nih.gov/pubmed/22359647 22359647]). 
 
