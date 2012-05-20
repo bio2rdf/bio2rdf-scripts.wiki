@@ -1,2 +1,3 @@
 {background:#ddd}. |_. Dataset Name |_.Endpoint URL |_. # of Triples |_. Percentage of total Triples |_. Date created|
+|<. Comparative Toxicogenomics Database |<. "CTD":http://ctd.bio2rdf.org/sparql|<. 10 992 778 |<. 0.3281 |<.4/10/2012|
 |<. Saccharomyces Genome Database |<. "SGD":http://sgd.bio2rdf.org/sparql|<. 4 777 447 |<. 0.1426 |<. 3/5/2012|
