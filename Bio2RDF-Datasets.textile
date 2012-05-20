@@ -5,4 +5,5 @@
 |<. HUGO Gene Nomenclature Committee |<. "HGNC":http://hgnc.bio2rdf.org/sparql|<. 3 107 460 |<. 0.0928 |<.4/10/2012|
 |<. International Protein Index |<. "IPI":http://ipi.bio2rdf.org/sparql|<. 2 574 964 |<. 0.0769 |<.5/10/2012|
 |<. iProClass |<. N/A|<. 429 347 860 |<. 12.8161 |<.3/4/2012|
+|<. iRefIndex |<. "iRefIndex":http://irefindex.bio2rdf.org/sparql|<. 18 931 713 |<. 0.5651 |<.4/10/2012|
 |<. Saccharomyces Genome Database |<. "SGD":http://sgd.bio2rdf.org/sparql|<. 4 777 447 |<. 0.1426 |<. 3/5/2012|
