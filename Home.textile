@@ -1,1 +1,3 @@
 Welcome to the bio2rdf-scripts wiki!
+
+<p style="text-align:center;">centered</p>
