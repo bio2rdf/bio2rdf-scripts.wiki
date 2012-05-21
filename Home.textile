@@ -1,3 +1,3 @@
 Welcome to the bio2rdf-scripts wiki!
 
-You can find information about Bio2RDF datasets "here":https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-Datasets and download the scripts to generate the data "here":http://github.com/bio2rdf/bio2rdf-scripts .
+You can find information about Bio2RDF datasets "here":https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-Datasets and download the scripts to generate the data "here":http://github.com/bio2rdf/bio2rdf-scripts.
