@@ -6,6 +6,8 @@ This guide will assume that you have working experience in creating RDF document
 ==Reusing known identifiers==
 The over [http://www.freebase.com/view/base/bio2rdf/views/bm 1800 biological databases] that are currently available, usually prodive unique identifiers for every record that they contain. For example, the [http://www.rcsb.org/  Protein Databank], uses a four character string to represent their unique entries (e.g. [http://www.rcsb.org/pdb/explore.do?structureId=1y26 1Y26]), similarly [http://www.ncbi.nlm.nih.gov/pubmed/ PubMed] uses an integer to identify publication records (e.g. [http://www.ncbi.nlm.nih.gov/pubmed/22359647 22359647]). 
 
+The linked data that forms part of Bio2RDF distinguishes between those identifiers that refer to the original hosted entities and any other auxliary identifiers used in the creation of the linked data graph
+
 In order to maintain a clear link back to the original data provider's records, the '''Bio2RDF''' network makes use of a simple URI pattern that is composed of a unique namespace (one for every data provider) followed by a unique record identifier. 
 
 <code>http://bio2rdf.org/namespace:identifier</code>
@@ -42,56 +44,9 @@ Finally, if you wish to create dataset-specific predicates and types, then use a
 ==Annotating resources==
 ==Submit your RDFizer==
 
-==Linked Data Rules==
-===1: URIs have a syntactic pattern and are dereferenceable ===
-All URIs that form part of ''Bio2RDF'' linked data.
-<code>Normalized URI: http://bio2rdf.org/public_database:private_identifier</code>
+===Good Practices===
 
-Consider for example a UniProt record i.e.:  [[P26838|http://www.uniprot.org/uniprot/P26838]]. The proposed URI for this record would be the same as its URL:
-
-<code>http://bio2rdf.org/uniprot:P26838</code>
-
-Note: '''Blank nodes''' should be '''avoided''' like the plague.
-
-===2: Authoritative public namespaces are used===
-What namespaces can we use
-===3: Every resource holds unique metadata===
-Every resource must contain the following metadata with their corresponding predicates:
-* '''rdf:type''' Define the class of object described by the resource
-* '''rdfs:label''' The document's title and identifier
-* '''
-
-===4: RDFizer programs must be open source===
-===5: Every dataset must be shipped with an ontlogy file===
-
-
-==Identifiers==
-The first step of the RDFization process involves the use of a consistent identifier identifier scheme. 
-Data providers such as NCBI, EBI, etc. use unique identifiers to refer to the entities that they are hosting. The linked data that forms part of '''Bio2RDF''' distinguishes between those identifiers that refer to the original hosted entities and any other auxliary identifiers used in the creation of the linked data graph
-=== Entities ===
-For every unique entity c to a record Bio2RDF identifiers are given by the following URI pattern:
-
-<pre>http://bio2rdf.org/</nowiki>''namespace'':''identifier''</pre>
-
-
-
-where the ''namespace'' is a short name listed in our [http://www.freebase.com/view/base/bio2rdf/bm/-/base/bio2rdf dataset registry] that uniquely identifies the source (dataset/database). The ''identifier'' is the (alpha)numeric string assigned to identify that entity. For instance, the gene identified by the number 15275 in the NCBI EntrezGene Database (namespace = geneid) has the following identifier:
-
- <code><nowiki>http://bio2rdf.org/</nowiki>''geneid'':''15275''</code>
-
-===Vocabulary===
-The Bio2RDF URI scheme is applied not just to data entries, but also for the vocabulary (types and relations) to describe these entries. 
-
- <code><nowiki>http://bio2rdf.org/</nowiki>''namespace''_term:''term''</code>
-
-For example, the gene identified by geneid:15275 is a kind of Gene, as defined by Entrez Gene.
- <code><nowiki>http://bio2rdf.org/</nowiki>''geneid''_term:''Gene''</code>
-
-
-==Descriptions==
-===Minimum Annotations===
-
-Each resource should contain the following annotations:
+For each resource use the following annotations:
 
  <code>http://purl.org/dc/terms/title</code> 
  a human readable title as it appears in the source data.
@@ -109,7 +64,7 @@ Taken together,
    rdfs:label "Hk1 [geneid:15275]" ;
    dc:title "Hk1" ;
    dc:identifier "geneid:15275" ;
-   rdf:type geneid_term:Gene .
+   rdf:type geneid_vocabulary:Gene .
  </code>
 
 ===Datasets, Records and Entities===
