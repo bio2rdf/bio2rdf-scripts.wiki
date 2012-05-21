@@ -1,18 +1,18 @@
-{background:#ddd}. |_. Dataset name |_.Endpoint URL |_. # of triples |_. % of total triples |_. Date created|
-|<. Comparative Toxicogenomics Database |<. "CTD":http://ctd.bio2rdf.org/sparql|<. 10 992 778 |<. 1.6267 |<.4/10/2012|
-|<. DBPedia |<. "DBPedia":http://dbpedia.bio2rdf.org/sparql|<. 54 494 374 |<. 0.3281 |<.3/4/2012|
-|<. Entrez Gene |<. "GeneID":http://geneid.bio2rdf.org/sparql|<. 167 333 321 |<. 4.9480 |<.4/10/2012|
-|<. Gene Ontology Annotations |<. "GOA":http://goa.bio2rdf.org/sparql|<. 8 498 693 |<. 0.2537 |<.2/27/2012|
-|<. HUGO Gene Nomenclature Committee |<. "HGNC":http://hgnc.bio2rdf.org/sparql|<. 3 107 460 |<. 0.0928 |<.4/10/2012|
-|<. International Protein Index |<. "IPI":http://ipi.bio2rdf.org/sparql|<. 2 574 964 |<. 0.0769 |<.5/10/2012|
-|<. iProClass |<. N/A|<. 429 347 860 |<. 12.8161 |<.3/4/2012|
-|<. iRefIndex |<. "iRefIndex":http://irefindex.bio2rdf.org/sparql|<. 18 931 713 |<. 0.5651 |<.4/10/2012|
-|<. MedLine |<. N/A |<. 50 184 374 |<. 1.4980 |<.4/10/2012|
-|<. Mouse Genome Informatics |<. "MGI":http://mgi.bio2rdf.org/sparql |<. 2 454 586 |<. 0.0733 |<.4/10/2012|
-|<. National Center for Biomedical Ontology |<. "NCBO":http://ncbo.bio2rdf.org/sparql |<. 31 764 669 |<. 0.9393 |<.3/19/2012|
-|<. Online Mendelian Inheritance in Man |<. "OMIM":http://omim.bio2rdf.org/sparql |<. 185 175 |<. 0.0055|<.3/5/2012|
-|<. Saccharomyces Genome Database |<. "SGD":http://sgd.bio2rdf.org/sparql|<. 4 777 447 |<. 0.1426 |<. 3/5/2012|
-|<. Toxicogenomics Knowledge Base |<. "ToxKB":http://toxkb.bio2rdf.org/sparql|<. 45 182 281 |<. 1.3360 |<. 2/27/2012|
-|<. UniProt |<. N/A |<. 469 869 788 |<. 13.8940 |<. 4/10/2012|
-|<. UniProt Archive |<. N/A |<. 1 072 825 072 |<. 31.7233 |<. 4/10/2012|
-|<. UniRef |<. N/A |<. 945 175 699 |<. 27.9487 |<. 4/10/2012|
+{background:#ddd}. |_. Dataset name |_.Endpoint URL |_.Download URL|_. # of triples |_. % of total triples |_. Date created|
+|<. Comparative Toxicogenomics Database |<. "CTD":http://ctd.bio2rdf.org/sparql|<. "CTD":http://s4.semanticscience.org/bio2rdf_download/ctd|<. 10 992 778 |<. 1.6267 |<.4/10/2012|
+|<. DBPedia |<. "DBPedia":http://dbpedia.bio2rdf.org/sparql|<. "DBPedia":http://s4.semanticscience.org/bio2rdf_download/dbpedia|<. 54 494 374 |<. 0.3281 |<.3/4/2012|
+|<. Entrez Gene |<. "GeneID":http://geneid.bio2rdf.org/sparql |<. N/A|<. 167 333 321 |<. 4.9480 |<.4/10/2012|
+|<. Gene Ontology Annotations |<. "GOA":http://goa.bio2rdf.org/sparql|<."GOA":http://s4.semanticscience.org/bio2rdf_download/goa|<. 8 498 693 |<. 0.2537 |<.2/27/2012|
+|<. HUGO Gene Nomenclature Committee |<. "HGNC":http://hgnc.bio2rdf.org/sparql |<. "HGNC":http://s4.semanticscience.org/bio2rdf_download/hgnc |<. "<. 3 107 460 |<. 0.0928 |<.4/10/2012|
+|<. International Protein Index |<. "IPI":http://ipi.bio2rdf.org/sparql|<. "IPI":http://s4.semanticscience.org/bio2rdf_download/ipi |<. 2 574 964 |<. 0.0769 |<.5/10/2012|
+|<. iProClass |<. N/A|<. N/A |<. 429 347 860 |<. 12.8161 |<.3/4/2012|
+|<. iRefIndex |<. "iRefIndex":http://irefindex.bio2rdf.org/sparql|<. "iRefIndex":http://s4.semanticscience.org/bio2rdf_download/irefindex| <. 18 931 713 |<. 0.5651 |<.4/10/2012|
+|<. MedLine |<. N/A |<. N/A |<. 50 184 374 |<. 1.4980 |<.4/10/2012|
+|<. Mouse Genome Informatics |<. "MGI":http://mgi.bio2rdf.org/sparql |<. "MGI":http://s4.semanticscience.org/bio2rdf_download/mgi |<. 2 454 586 |<. 0.0733 |<.4/10/2012|
+|<. National Center for Biomedical Ontology |<. "NCBO":http://ncbo.bio2rdf.org/sparql |<. "NCBO":http://s4.semanticscience.org/bio2rdf_download/ncbo |<. 31 764 669 |<. 0.9393 |<.3/19/2012|
+|<. Online Mendelian Inheritance in Man |<. "OMIM":http://omim.bio2rdf.org/sparql |<. "OMIM":http://s4.semanticscience.org/bio2rdf_download/omim|<. 185 175 |<. 0.0055|<.3/5/2012|
+|<. Saccharomyces Genome Database |<. "SGD":http://sgd.bio2rdf.org/sparql|<. "SGD":http://s4.semanticscience.org/bio2rdf_download.sgd |<. 4 777 447 |<. 0.1426 |<. 3/5/2012|
+|<. Toxicogenomics Knowledge Base |<. "ToxKB":http://toxkb.bio2rdf.org/sparql|<. N/A |<. 45 182 281 |<. 1.3360 |<. 2/27/2012|
+|<. UniProt |<. N/A |<. N/A |<. 469 869 788 |<. 13.8940 |<. 4/10/2012|
+|<. UniProt Archive |<. N/A |<. N/A |<. 1 072 825 072 |<. 31.7233 |<. 4/10/2012|
+|<. UniRef |<. N/A |<. N/A |<. 945 175 699 |<. 27.9487 |<. 4/10/2012|
