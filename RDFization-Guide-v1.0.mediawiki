@@ -59,7 +59,7 @@ Here we provide a list of recommendations to follow when creating Bio2RDF linked
 Used by convention in most RDF browsers to render the name of resource instead of its URI.
 
 Taken together,
- <code>geneid:15275    rdfs:label "Hk1 [geneid:15275]" ;   dc:title "Hk1" ;   dc:identifier "geneid:15275" ;   rdf:type geneid_vocabulary:Gene . </code>
+<code>geneid:15275    rdfs:label "Hk1 [geneid:15275]" ;   dc:title "Hk1" ;   dc:identifier "geneid:15275" ;   rdf:type geneid_vocabulary:Gene . </code>
 
 ===Datasets, Records and Entities===
 
