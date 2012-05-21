@@ -20,7 +20,7 @@ The list of available namespaces to the '''Bio2RDF''' network can be found [http
 
 
 ==Creating auxiliary URIs==
-Now that we know how unique record based URIs are created, we can demonstrate the URI patterns that we follow for metadata about these records. We have identified two categories of auxiliary namespaces for each dataset:
+Now that you know how unique record-based URIs are created, we can demonstrate the URI patterns that Bio2RDF datasets use for metadata about these records. We have identified two categories of auxiliary namespaces for each dataset:
 
 ====namespace_vocabulary====
 This namespace modifier is to be used when serializing additional data about a record with a known identifier.  We use this namespace for dataset-specific types and predicates and follows the pattern 
