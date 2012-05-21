@@ -1,1 +1,3 @@
 Welcome to the bio2rdf-scripts wiki!
+
+You can see information about Bio2RDF datasets 
