@@ -45,8 +45,8 @@ Finally, if you wish to create dataset-specific predicates and types, then use a
 ==Submit your RDFizer==
 
 ===Good Practices===
-
-For each resource use the following annotations:
+Here we provide a list of recommendations to follow when creating Bio2RDF linked data. 
+#Annotate the resources you create:
 
  <code>http://purl.org/dc/terms/title</code> 
  a human readable title as it appears in the source data.
@@ -59,13 +59,13 @@ For each resource use the following annotations:
 Used by convention in most RDF browsers to render the name of resource instead of its URI.
 
 Taken together,
- <code>
+ 
   geneid:15275 
    rdfs:label "Hk1 [geneid:15275]" ;
    dc:title "Hk1" ;
    dc:identifier "geneid:15275" ;
    rdf:type geneid_vocabulary:Gene .
- </code>
+ 
 
 ===Datasets, Records and Entities===
 
