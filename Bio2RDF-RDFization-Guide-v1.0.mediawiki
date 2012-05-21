@@ -20,7 +20,7 @@ The list of available namespaces to the '''Bio2RDF''' network can be found [http
 ==Creating auxiliary URIs==
 Now that we know how unique record based URIs are created, we can demonstrate the URI pattern that we follow for metadata about these records. We have identified two categories of auxiliary namespaces for each dataset:
 
-#_vocabulary
+#namespace_vocabulary
 This namespace modifier is to be used when statements about the a record with a known identifier are to be made.  We use this namespace for dataset-specific types and predicates and follows the pattern 
 
 <code>http://bio2rdf.org/namespace_vocabulary:someUniqueString</code>
@@ -28,7 +28,7 @@ This namespace modifier is to be used when statements about the a record with a 
 For example, SGD describes genes and their protein products, the '''Bio2RDF''' URI for SGD's 'Protein' type is:
 
 <code>http://bio2rdf.org/sgd_vocabulary:Protein</code>
-#_resource
+#namspace_resource
 
 
 When creating Bio2RDF URIs, there are three types of namespaces that may be used. In the case that you are creating a Bio2RDF URI for an existing dataset identifier, then the namespace used should be that of the data set. For example, the Bio2RDF namespace for UniProt is '''uniprot'''. If in the process of converting a dataset to RDF you create '''new''' identifiers that did not previously exist in the dataset being converted, then use a '''dataset_resource''' namespace. In the example of UniProt, this would be '''uniprot_resource''' and an example URI would be:
