@@ -27,7 +27,7 @@ This namespace modifier is to be used when serializing additional data about a r
 
 <code>http://bio2rdf.org/namespace_vocabulary:someUniqueString</code>
 
-For example, SGD describes genes and their protein products, the '''Bio2RDF''' URI for SGD's 'Protein' type is:
+For example, SGD describes genes and their protein products, and the '''Bio2RDF''' URI for SGD's 'Protein' type is:
 <code>http://bio2rdf.org/sgd_vocabulary:Protein</code>
 
 ====namspace_resource====
