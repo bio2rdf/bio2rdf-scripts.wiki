@@ -8,7 +8,7 @@ The over [http://www.freebase.com/view/base/bio2rdf/views/bm 1800 biological dat
 
 The linked data that forms part of Bio2RDF distinguishes between those identifiers that refer to the original records and any other auxiliary identifiers used in the creation of the linked data graph.
 
-In order to maintain a clear link back to the original data provider's records, the '''Bio2RDF''' network makes use of a simple URI pattern that is composed of a unique namespace (one for every data provider) followed by a unique record identifier. 
+In order to maintain a clear link back to the original data provider's records, the '''Bio2RDF''' network makes use of a simple URI pattern that is composed of a unique namespace (one for every data provider) followed by a unique record identifier:
 
 <code>http://bio2rdf.org/namespace:identifier</code>
 
