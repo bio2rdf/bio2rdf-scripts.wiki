@@ -61,9 +61,9 @@ Used by convention in most RDF browsers to render the name of resource instead o
 Taken together,
 <code>
 geneid:15275
-    rdfs:label"Hk1 [geneid:15275]" ;   
-    dc:title "Hk1" ;   
-    dc:identifier "geneid:15275" ;   
+    rdfs:label"Hk1 [geneid:15275]";
+    dc:title "Hk1";
+    dc:identifier "geneid:15275" ;
     rdf:type geneid_vocabulary:Gene . 
 </code>
 
