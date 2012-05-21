@@ -11,3 +11,4 @@
 |<. National Center for Biomedical Ontology |<. "NCBO":http://ncbo.bio2rdf.org/sparql |<. 31 764 669 |<. 0.9393 |<.3/19/2012|
 |<. Online Mendelian Inheritance in Man |<. "OMIM":http://omim.bio2rdf.org/sparql |<. 185 175 |<. 0.0055|<.3/5/2012|
 |<. Saccharomyces Genome Database |<. "SGD":http://sgd.bio2rdf.org/sparql|<. 4 777 447 |<. 0.1426 |<. 3/5/2012|
+|<. Toxicogenomics Knowledge Base |<. "ToxKB":http://toxkb.bio2rdf.org/sparql|<. 45 182 281 |<. 1.3360 |<. 2/27/2012|
