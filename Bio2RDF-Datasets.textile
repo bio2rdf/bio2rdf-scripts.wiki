@@ -8,4 +8,5 @@
 |<. iRefIndex |<. "iRefIndex":http://irefindex.bio2rdf.org/sparql|<. 18 931 713 |<. 0.5651 |<.4/10/2012|
 |<. MedLine |<. N/A |<. 50 184 374 |<. 1.4980 |<.4/10/2012|
 |<. Mouse Genome Informatics |<. "MGI":http://mgi.bio2rdf.org/sparql |<. 2 454 586 |<. 0.0733 |<.4/10/2012|
+|<. National Center for Biomedical Ontology |<. "NCBO":http://ncbo.bio2rdf.org/sparql |<. 31 764 669 |<. 0.9393 |<.3/19/2012|
 |<. Saccharomyces Genome Database |<. "SGD":http://sgd.bio2rdf.org/sparql|<. 4 777 447 |<. 0.1426 |<. 3/5/2012|
