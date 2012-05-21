@@ -41,66 +41,19 @@ If in the process of converting a dataset to RDF you create '''new''' identifier
 Here we provide some recommendations to follow when creating Bio2RDF linked data. 
 #Annotate the resources you create:
 
- <code>http://purl.org/dc/terms/title</code> 
+ http://purl.org/dc/terms/title
  a human readable title as it appears in the source data.
 
- <code>http://purl.org/dc/terms/identifier</code>
+ http://purl.org/dc/terms/identifier
  a string that contains the identifier using the following pattern <namespace>:<identifier>
 
- <code>rdfs:label</code>
+ rdfs:label
  a Bio2RDF generated label containing a title followed by the identifier "title [ns:id]". 
 Used by convention in most RDF browsers to render the name of resource instead of its URI.
 
 Taken together,
-
   geneid:15275
     rdfs:label"Hk1 [geneid:15275]";
     dc:title "Hk1";
     dc:identifier "geneid:15275" ;
     rdf:type geneid_vocabulary:Gene . 
-u
-
-===Datasets, Records and Entities===
-
-We recognize a minimum of 3 entities found in biological information resources: physical entities, records and datasets.
-
-1. Record
-
-Records are information objects that contain a set of statements, primarily about the subject.
-
- <code>
-  namespace_record:identifier
-    bio2rdf_term:has-primary-subject namespace:identifier .
- </code>
-
- <code>
-  namespace:identifier
-   bio2rdf_term:is-described-by namespace_record:identifier .
- </code>
-
-2. Dataset
-Datasets are collections of records. 
- <code>
-  bio2rdf_dataset:<namespace>
-    bio2rdf_term:has-item namespace_record:identifer .
- </code>
-
-Since datasets can be versioned, we 
- <code>
-  bio2rdf_dataset:namespace.version
-    dc:hasVersion "13" ;
-    dc:partOf bio2rdf_dataset:namespace .
- </code>
-
-==Mappings==
-this section is about how to create mappings from your dataset specific vocabulary to SIO.
-
-[[Ontologies]]
-
-==Scripts==
-[[:Category:Scripts]]
-
-==Serialization==
-
-==Loading==
-[[Loading the RDF database]]
