@@ -32,7 +32,7 @@ For example, SGD describes genes and their protein products, and the '''Bio2RDF'
 <code>http://bio2rdf.org/sgd_vocabulary:Protein</code>
 
 ====namespace_resource====
-If in the process of converting a dataset to RDF you create '''new''' identifiers that did not previously exist in the dataset being converted, then use a '''namespace_resource''' namespace. For example,  PharmGKB describes associations between diseases, genes and drugs, but does not specify an identifier for these associations. For example, the URI for the PharmGKB record about the drug sertraline, with identifier PA451333, and gene ABCB1 would be:
+If in the process of converting a dataset to RDF you create '''new''' identifiers that did not previously exist in the dataset being converted, then use a '''namespace_resource''' namespace. For example,  PharmGKB describes associations between diseases, genes and drugs, but does not specify an identifier for these associations. For example, the URI for the PharmGKB record describing interactions between the drug sertraline, with identifier PA451333, and gene ABCB1 would be:
 
 <code>http://bio2rdf.org/pharmgkb_resource:PA451333-ABCB1-assoc</code>
 
