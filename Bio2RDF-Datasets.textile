@@ -16,3 +16,4 @@
 |<. Saccharomyces Genome Database |<. "SGD":http://sgd.bio2rdf.org/sparql|<. "SGD":http://s4.semanticscience.org/bio2rdf_download.sgd |<. 4777447 |<. 0.1426 |<. 3/5/2012|
 |<. Toxicogenomics Knowledge Base |<. "ToxKB":http://toxkb.bio2rdf.org/sparql|<. N/A |<. 45182281 |<. 1.3360 |<. 2/27/2012|
 |<. UniProt |<. N/A |<. N/A |<. 2487870559 |<. 73.566 |<. 4/10/2012|
+|<. UniSTS |<. "UniSTS":http://unists.bio2rdf.org/sparql |<. N/A |<. 3785215 |<. 0.1119 |<. 4/10/2012|
