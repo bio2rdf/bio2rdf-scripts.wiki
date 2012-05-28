@@ -1,5 +1,5 @@
 {background:#ddd}. |_. Dataset name |_.Endpoint URL |_.Download URL|_. # of triples |_. % of total triples |_. Date created|
-|<. Comparative Toxicogenomics Database |<. "CTD":http://ctd.bio2rdf.org/sparql|<. "CTD":http://s4.semanticscience.org/bio2rdf_download/ctd|<. 10 992 778 |<. 1.6267 |<.4/10/2012|
+|<. Comparative Toxicogenomics Database |<. "CTD":http://ctd.bio2rdf.org/sparql|<. "CTD":http://s4.semanticscience.org/bio2rdf_download/ctd|<. 10992778 |<. 1.6267 |<.4/10/2012|
 |<. DBPedia |<. "DBPedia":http://dbpedia.bio2rdf.org/sparql|<. "DBPedia":http://s4.semanticscience.org/bio2rdf_download/dbpedia|<. 54494374 |<. 0.3281 |<.3/4/2012|
 |<. Entrez Gene |<. "GeneID":http://geneid.bio2rdf.org/sparql |<. N/A|<. 167333321 |<. 4.9480 |<.4/10/2012|
 |<. Gene Ontology Annotations |<. "GOA":http://goa.bio2rdf.org/sparql|<."GOA":http://s4.semanticscience.org/bio2rdf_download/goa|<. 8498693 |<. 0.2537 |<.2/27/2012|
