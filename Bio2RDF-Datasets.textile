@@ -1,7 +1,7 @@
 {background:#ddd}. |_. Dataset name |_.Endpoint URL |_.Download URL|_. # of triples |_. % of total triples |_. Date created|
 |<. Comparative Toxicogenomics Database |<. "CTD":http://ctd.bio2rdf.org/sparql|<. "CTD":http://s4.semanticscience.org/bio2rdf_download/ctd|<. 10 992 778 |<. 1.6267 |<.4/10/2012|
-|<. DBPedia |<. "DBPedia":http://dbpedia.bio2rdf.org/sparql|<. "DBPedia":http://s4.semanticscience.org/bio2rdf_download/dbpedia|<. 54 494 374 |<. 0.3281 |<.3/4/2012|
-|<. Entrez Gene |<. "GeneID":http://geneid.bio2rdf.org/sparql |<. N/A|<. 167 333 321 |<. 4.9480 |<.4/10/2012|
+|<. DBPedia |<. "DBPedia":http://dbpedia.bio2rdf.org/sparql|<. "DBPedia":http://s4.semanticscience.org/bio2rdf_download/dbpedia|<. 54494374 |<. 0.3281 |<.3/4/2012|
+|<. Entrez Gene |<. "GeneID":http://geneid.bio2rdf.org/sparql |<. N/A|<. 167333321 |<. 4.9480 |<.4/10/2012|
 |<. Gene Ontology Annotations |<. "GOA":http://goa.bio2rdf.org/sparql|<."GOA":http://s4.semanticscience.org/bio2rdf_download/goa|<. 8498693 |<. 0.2537 |<.2/27/2012|
 |<. Homologene |<. "Homologene":http://homologene.bio2rdf.org/sparql|<."Homologene":http://s4.semanticscience.org/bio2rdf_download/homologene|<. 1193998 |<. 0.2537 |<.4/10/2012|
 |<. HUGO Gene Nomenclature Committee |<. "HGNC":http://hgnc.bio2rdf.org/sparql |<. "HGNC":http://s4.semanticscience.org/bio2rdf_download/hgnc |<. 3107460 |<. 0.0928 |<.4/10/2012|
