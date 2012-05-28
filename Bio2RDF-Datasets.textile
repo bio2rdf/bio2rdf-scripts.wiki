@@ -8,6 +8,7 @@
 |<. International Protein Index |<. "IPI":http://ipi.bio2rdf.org/sparql|<. "IPI":http://s4.semanticscience.org/bio2rdf_download/ipi |<. 2574964 |<. 0.0769 |<.5/10/2012|
 |<. iProClass |<. N/A|<. N/A |<. 429347860 |<. 12.8161 |<.3/4/2012|
 |<. iRefIndex |<. "iRefIndex":http://irefindex.bio2rdf.org/sparql|<. "iRefIndex":http://s4.semanticscience.org/bio2rdf_download/irefindex|<. 18931713 |<. 0.5651 |<.4/10/2012|
+|<. PharmGKB |<. "PharmGKB":http://pharmgkb.bio2rdf.org/sparql |<. "PharmGKB":http://s4.semanticscience.org/bio2rdf_download/pharmgkb|<. 27379376 |<. 0.809 |<.4/10/2012|
 |<. PubMed |<. N/A |<. N/A |<. 67421619 |<. 1.4980 |<.4/10/2012|
 |<. Mouse Genome Informatics |<. "MGI":http://mgi.bio2rdf.org/sparql |<. "MGI":http://s4.semanticscience.org/bio2rdf_download/mgi |<. 2454586 |<. 0.0733 |<.4/10/2012|
 |<. National Center for Biomedical Ontology |<. "NCBO":http://ncbo.bio2rdf.org/sparql |<. "NCBO":http://s4.semanticscience.org/bio2rdf_download/ncbo |<. 31764669 |<. 0.9393 |<.3/19/2012|
