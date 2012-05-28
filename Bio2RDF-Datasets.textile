@@ -14,6 +14,4 @@
 |<. Online Mendelian Inheritance in Man |<. "OMIM":http://omim.bio2rdf.org/sparql |<. "OMIM":http://s4.semanticscience.org/bio2rdf_download/omim|<. 185 175 |<. 0.0055|<.3/5/2012|
 |<. Saccharomyces Genome Database |<. "SGD":http://sgd.bio2rdf.org/sparql|<. "SGD":http://s4.semanticscience.org/bio2rdf_download.sgd |<. 4 777 447 |<. 0.1426 |<. 3/5/2012|
 |<. Toxicogenomics Knowledge Base |<. "ToxKB":http://toxkb.bio2rdf.org/sparql|<. N/A |<. 45 182 281 |<. 1.3360 |<. 2/27/2012|
-|<. UniProt |<. N/A |<. N/A |<. 469 869 788 |<. 13.8940 |<. 4/10/2012|
-|<. UniProt Archive |<. N/A |<. N/A |<. 1 072 825 072 |<. 31.7233 |<. 4/10/2012|
-|<. UniRef |<. N/A |<. N/A |<. 945 175 699 |<. 27.9487 |<. 4/10/2012|
+|<. UniProt |<. N/A |<. N/A |<. 2487870559 |<. 73.566 |<. 4/10/2012|
