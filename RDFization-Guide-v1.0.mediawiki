@@ -32,7 +32,7 @@ For example, SGD describes genes and their protein products, and the '''Bio2RDF'
 <code>http://bio2rdf.org/sgd_vocabulary:Protein</code>
 
 ====namespace_resource====
-If in the process of converting a dataset to RDF you create '''new''' identifiers that did not previously exist in the dataset being converted, then use a '''namespace_resource''' namespace. For example,  PharmGKB describes associations between diseases, genes and drugs, but does not specify an identifier for these associations. For example, the URI for the PharmGKB record describing interactions between the drug sertraline, with identifier PA451333, and gene ABCB1 would be:
+If in the process of converting a dataset to RDF you create '''new''' identifiers that did not previously exist in the dataset being converted, then use a '''namespace_resource''' namespace. For example,  PharmGKB describes associations between diseases, genes and drugs, but does not specify an identifier for these associations. Thus, the URI for the PharmGKB record describing interactions between the drug sertraline, with identifier PA451333, and gene ABCB1 would be:
 
 <code>http://bio2rdf.org/pharmgkb_resource:PA451333-ABCB1-assoc</code>
 
@@ -49,7 +49,7 @@ Here we provide some recommendations to follow when creating Bio2RDF linked data
 
  rdfs:label
  a Bio2RDF generated label containing a title followed by the identifier "title [ns:id]". 
-Used by convention in most RDF browsers to render the name of resource instead of its URI.
+ Used by convention in most RDF browsers to render the name of resource instead of its URI.
 
 Taken together, the set of Bio2RDF triples for the NCBI gene identifier 15275 would be:
   geneid:15275
