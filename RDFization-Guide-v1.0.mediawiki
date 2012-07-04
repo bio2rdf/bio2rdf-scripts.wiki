@@ -48,8 +48,8 @@ Here we provide some recommendations to follow when creating Bio2RDF linked data
  a string that contains the identifier using the following pattern <namespace>:<identifier>
 
  rdfs:label
- a Bio2RDF generated label containing a title followed by the identifier "title [ns:id]". 
- Used by convention in most RDF browsers to render the name of resource instead of its URI.
+ a Bio2RDF generated label containing a title followed by the identifier "title [ns:id]"
+ (used by convention in most RDF browsers to render the name of resource instead of its URI)
 
 Taken together, the set of Bio2RDF triples for the NCBI gene identifier 15275 would be:
   geneid:15275
