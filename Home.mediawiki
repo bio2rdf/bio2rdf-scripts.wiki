@@ -1,7 +1,8 @@
 Welcome to the bio2rdf-scripts wiki!
 
 
-==Bio2RDF Datasets==
+=Bio2RDF Datasets=
+
 See a summary of statistics about our current ''Bio2RDF'' datasets available for download [[here|https://docs.google.com/spreadsheet/ccc?key=0AnGgKfZdJasrdElfQzRWWWhKUFR0UnRpeG14NGZRS2c]]
 
 ==Generate Bio2RDF data locally==
