@@ -52,6 +52,11 @@ Here we provide some recommendations to follow when creating Bio2RDF linked data
  (used by convention in most RDF browsers to render the name of resource instead of its URI)
 
 Taken together, the set of Bio2RDF triples for the NCBI gene identifier 15275 would be:
+  @prefix dc: <http://purl.org/dc/elements/1.1/> .
+  @prefix geneid: <http://bio2rdf.org/geneid:> .
+  @prefix geneid_vocabulary: <http:bio2rdf.org/geneid_vocabulary:> .
+  @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+  @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
   geneid:15275
     rdfs:label "Hk1 [geneid:15275]";
     dc:title "Hk1";
