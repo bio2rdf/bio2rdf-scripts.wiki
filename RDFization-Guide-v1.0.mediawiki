@@ -73,6 +73,6 @@ Every dataset that forms part of the Bio2RDF network contains metadata about the
   @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
   @prefix void: <http://rdfs.org/ns/void#>.
   mesh:8232b9b6cf938f834497a03ad4a8c0bd
-    rdfs:label "Calcimycin [mesh:8232b9b6cf938f834497a03ad4a8c0bd]".
-    void:http://bio2rdf.org/bio2rdf_dataset:bio2rdf-mesh-20120827;
+    rdfs:label "Calcimycin [mesh:8232b9b6cf938f834497a03ad4a8c0bd]" ;
+    void:inDataset <http://bio2rdf.org/bio2rdf_dataset:bio2rdf-mesh-20120827> .
  
