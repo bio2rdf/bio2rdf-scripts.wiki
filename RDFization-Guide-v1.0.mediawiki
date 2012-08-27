@@ -64,16 +64,15 @@ Taken together, the set of Bio2RDF triples for the NCBI gene identifier 15275 wo
     rdf:type geneid_vocabulary:Gene . 
 
 ==Adding provenance information==
-Every dataset that forms part of the Bio2RDF network contains metadata about the source data and the transformed dataset including: creation date, license information, URL of script used, publisher and SPARQL endpoint URL (see [[figure |http://postimage.org/image/aezxi8s19/]]). 
+Every dataset that forms part of the Bio2RDF network contains metadata about the source data and the transformed dataset including: creation date, license information, URL of script used, publisher and SPARQL endpoint URL (see [[figure |http://postimage.org/image/aezxi8s19/]]). This provenance metadata graph is linked to every unique record resource in the generated linked data. Consider for example the following mesh record:
 
   @prefix dc: <http://purl.org/dc/terms/> .
-  @prefix geneid: <http://bio2rdf.org/geneid:> .
-  @prefix geneid_vocabulary: <http:bio2rdf.org/geneid_vocabulary:> .
+  @prefix mesh: <http://bio2rdf.org/mesh:> .
+  @prefix mesh_vocabulary: <http:bio2rdf.org/mesh_vocabulary:> .
   @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
   @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-  geneid:15275
-    rdfs:label "Hk1 [geneid:15275]";
-    dc:title "Hk1";
-    dc:identifier "geneid:15275" ;
-    rdf:type geneid_vocabulary:Gene .
+  @prefix void: <http://rdfs.org/ns/void#>.
+  mesh:8232b9b6cf938f834497a03ad4a8c0bd
+    rdfs:label "Calcimycin [mesh:8232b9b6cf938f834497a03ad4a8c0bd]".
+    void:http://bio2rdf.org/bio2rdf_dataset:bio2rdf-mesh-20120827;
  
