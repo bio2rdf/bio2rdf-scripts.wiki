@@ -64,3 +64,4 @@ Taken together, the set of Bio2RDF triples for the NCBI gene identifier 15275 wo
     rdf:type geneid_vocabulary:Gene . 
 
 ==Adding provenance information==
+Every dataset that forms part of the Bio2RDF network contains metadata about the dataset (see [http://postimage.org/image/aezxi8s19/|figure]. 
