@@ -98,4 +98,4 @@ The previous MeSH record ([[mesh:8232b9b6cf938f834497a03ad4a8c0bd|http://bio2rdf
     dcterms:creator <https://github.com/bio2rdf/bio2rdf-scripts/blob/master/mesh/mesh_parser.php> .
     dcterms:rights "use-share-modify by-attribution restricted-by-source-license" ;
 
-Notably, this provenance data graph provides users with the ability to execute date specific queries over a given Bio2RDF endpoint.
+Notably, this provenance data graph provides users with the ability to execute date specific queries over a given Bio2RDF endpoint by querying for Bio2RDF records in a given void:Dataset produced on a given date.
