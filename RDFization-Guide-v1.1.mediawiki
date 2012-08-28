@@ -81,22 +81,24 @@ The previous MeSH record ([[mesh:8232b9b6cf938f834497a03ad4a8c0bd|http://bio2rdf
 
   @prefix dcterms: <http://purl.org/dc/terms/> .
   @prefix cc: <http://creativecommons.org/>.
-  @prefix bio2rdf <http://bio2rdf.org> .
   @prefix bio2rdf_dataset <http://bio2rdf.org/bio2rdf_dataset> .
-  @prefix mesh_vocabulary: <http:bio2rdf.org/mesh_vocabulary:> .
   @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
   @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-  @prefix void: <http://rdfs.org/ns/void#>.
+  @prefix w3cprov: <http://www.w3.org/prov#> .
+  @prefix void: <http://rdfs.org/ns/void#> .
   bio2rdf_dataset:bio2rdf-mesh-20120827
     rdf:type void:Dataset.
     rdfs:label "mesh dataset by Bio2RDF [bio2rdf_dataset:bio2rdf-mesh-20120827]" .
-    dcterms:date "2012-08-27"^^xsd:date .
     w3cprov:wasDerivedFrom bio2rdf_dataset:mesh .
     void:sparqlEndpoint <http://mesh.bio2rdf.org/sparql> .
+    void:Datadump <http://download.bio2rdf.org/rdf/mesh> .
+    dcterms:date "2012-08-27"^^xsd:date .
     dcterms:license cc:by-attrybution .
-    mesh_vocabulary:mesh-tree-number "D03.438.221.173" .
-    void:inDataset <http://bio2rdf.org/bio2rdf_dataset:bio2rdf-mesh-20120827> .
-    ...;
+    dcterms:publisher <http://bio2rdf.org> .
+    dcterms:creator <https://github.com/bio2rdf/bio2rdf-scripts/blob/master/mesh/mesh_parser.php> .
+    dcterms:rights "use-share-modify by-attribution restricted-by-source-license" ;
+
+This previous example shows all predicates and objects that must be associated with every void:Dataset that forms part of the Bio2RDF network. Notably, this provenance data graph provides users with the ability to execute date specific queries over a given Bio2RDF endpoint.
 
 
 
