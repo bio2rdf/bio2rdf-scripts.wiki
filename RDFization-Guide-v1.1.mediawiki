@@ -77,7 +77,7 @@ Every dataset that forms part of the Bio2RDF network contains metadata about the
     mesh_vocabulary:mesh-tree-number "D03.438.221.173" .
     void:inDataset <http://bio2rdf.org/bio2rdf_dataset:bio2rdf-mesh-20120827> ;
 
-This previous MeSH record ([[mesh:8232b9b6cf938f834497a03ad4a8c0bd|http://bio2rdf.org/mesh:8232b9b6cf938f834497a03ad4a8c0bd]]) directly makes use of the [[void:inDataset|http://vocab.deri.ie/void/#inDataset]] predicate to link to the following [[void:Dataset|http://vocab.deri.ie/void/#Dataset]]:
+This MeSH record ([[mesh:8232b9b6cf938f834497a03ad4a8c0bd|http://bio2rdf.org/mesh:8232b9b6cf938f834497a03ad4a8c0bd]]) directly makes use of the [[void:inDataset|http://vocab.deri.ie/void/#inDataset]] predicate to link to the following [[void:Dataset|http://vocab.deri.ie/void/#Dataset]]:
 
   @prefix dcterms: <http://purl.org/dc/terms/> .
   @prefix cc: <http://creativecommons.org/>.
