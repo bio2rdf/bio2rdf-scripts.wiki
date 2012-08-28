@@ -64,7 +64,7 @@ Taken together, the set of Bio2RDF triples for the NCBI gene identifier 15275 wo
     rdf:type geneid_vocabulary:Gene . 
 
 ==Adding provenance information==
-Every dataset that forms part of the Bio2RDF network contains metadata about the source data and the transformed dataset including: creation date, license information, URL of script used, publisher and SPARQL endpoint URL (see [[figure |http://postimage.org/image/5ftg2nhch/]]). This provenance metadata graph is linked to every unique record resource in the generated linked data. Consider for example the following mesh record:
+Every dataset that forms part of the Bio2RDF network contains metadata about the source data and the transformed linked dataset including: creation date, license information, URL of script used, publisher and SPARQL endpoint URL (see [[figure |http://postimage.org/image/5ftg2nhch/]]). The provenance metadata graph, has as its central hub a "Dataset" resource that is linked to every unique record resource in the generated linked data through the [[void:inDataset|http://vocab.deri.ie/void/#inDataset]] predicate. Consider for example the following mesh record:
 
   @prefix dc: <http://purl.org/dc/terms/> .
   @prefix mesh: <http://bio2rdf.org/mesh:> .
