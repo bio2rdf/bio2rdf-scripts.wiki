@@ -64,17 +64,19 @@ Taken together, the set of Bio2RDF triples for the NCBI gene identifier 15275 wo
     rdf:type geneid_vocabulary:Gene . 
 
 ==Adding provenance information==
-Every dataset that forms part of the Bio2RDF network contains metadata about the source data and the transformed linked dataset including, but not limited to: creation date, license information, URL of script used, publisher and SPARQL endpoint URL (see [[figure |http://postimage.org/image/5ftg2nhch/]]). The provenance metadata graph, has as its central hub a "[[void:Dataset|http://vocab.deri.ie/void/#Dataset]]" resource that is linked to every unique record resource in the generated linked data through the [[void:inDataset|http://vocab.deri.ie/void/#inDataset]] predicate. Consider for example the following mesh record:
+Every dataset that forms part of the Bio2RDF network contains metadata about the source data and the transformed linked dataset including, but not limited to: creation date, license information, URL of script used, publisher and SPARQL endpoint URL (see [[figure |http://postimage.org/image/5ftg2nhch/]]). The provenance metadata graph, has as its central hub a [[void:Dataset|http://vocab.deri.ie/void/#Dataset]] resource that is linked to every unique record resource in the generated linked data through the [[void:inDataset|http://vocab.deri.ie/void/#inDataset]] predicate. Consider for example the following mesh record:
 
-  @prefix dc: <http://purl.org/dc/terms/> .
   @prefix mesh: <http://bio2rdf.org/mesh:> .
   @prefix mesh_vocabulary: <http:bio2rdf.org/mesh_vocabulary:> .
   @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
   @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
   @prefix void: <http://rdfs.org/ns/void#>.
   mesh:8232b9b6cf938f834497a03ad4a8c0bd
+    rdf:type mesh_vocabulary:descriptor_record.
     rdfs:label "Calcimycin [mesh:8232b9b6cf938f834497a03ad4a8c0bd]" .
     mesh_vocabulary:mesh-tree-number "D03.438.221.173" .
     void:inDataset <http://bio2rdf.org/bio2rdf_dataset:bio2rdf-mesh-20120827> ;
-The previous MeSH record ([[mesh:8232b9b6cf938f834497a03ad4a8c0bd|http://bio2rdf.org/mesh:8232b9b6cf938f834497a03ad4a8c0bd]]
+The previous MeSH record ([[mesh:8232b9b6cf938f834497a03ad4a8c0bd|http://bio2rdf.org/mesh:8232b9b6cf938f834497a03ad4a8c0bd]]) directly makes use of the [[void:inDataset|http://vocab.deri.ie/void/#inDataset]] predicate to link to the following [[void:Dataset|http://vocab.deri.ie/void/#Dataset]]:
+
+
  
