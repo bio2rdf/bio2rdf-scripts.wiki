@@ -1,12 +1,5 @@
-Welcome to the bio2rdf-scripts wiki!
+[[Current ''Bio2RDF'' datasets|https://docs.google.com/spreadsheet/ccc?key=0AnGgKfZdJasrdElfQzRWWWhKUFR0UnRpeG14NGZRS2c]]
 
+[[RDFization Guide|https://github.com/bio2rdf/bio2rdf-scripts/wiki/RDFization-Guide-v1.1]] 
 
-==Bio2RDF Datasets==
-
-See a summary of statistics about our current ''Bio2RDF'' datasets available for download [[here|https://docs.google.com/spreadsheet/ccc?key=0AnGgKfZdJasrdElfQzRWWWhKUFR0UnRpeG14NGZRS2c]]
-
-==Generate Bio2RDF data locally==
-You can download all of our Bio2RDF scripts by clicking [[here|https://github.com/bio2rdf/bio2rdf-scripts/downloads]]
-
-==RDFization guide==
-New to Bio2RDF? If you want to contribute in generating new data to add to our network, take a look at our [[RDFization|https://github.com/bio2rdf/bio2rdf-scripts/wiki/RDFization-Guide-v1.1]] guide. 
+[[terms of use]]
