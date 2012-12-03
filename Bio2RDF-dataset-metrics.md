@@ -56,3 +56,18 @@ Bio2RDF dataset metrics are serialized using the 'dataset' namespace. Each metri
 `dataset_resource:bbd4dd3c1c92f3e76314584f37e331db dataset_vocabulary:has_type_count dataset_resource:31692d09f9ac2b46770acb2e441beaed .`
 `dataset_resource:31692d09f9ac2b46770acb2e441beaed dataset_vocabulary:has_type ctd_vocabulary:Gene-Disease-Association .`
 `dataset_resource:31692d09f9ac2b46770acb2e441beaed dataset_vocabulary:has_count "11632475" .`
+
+## Developing useful SPARQL queries using dataset metrics
+The subject type-predicate-object type metric gives the necessary information to understand how entities are related to one another in a dataset. It can also inform the construction of an immediately useful SPARQL query, without losing time generating "exploratory" queries to become familiar with the dataset model. For example, the subject type-predicate-object type metrics for CTD show that there are records that link  Chemical-Disease Associations, Chemicals and Diseases via the 'http://bio2rdf.org/ctd_vocabulary:chemical' and 'http://bio2rdf.org/ctd_vocabulary:disease' predicates, respectively. These metrics allow one to construct the following query: 
+
+SELECT ?cdi ?chemicalLabel ?diseaseLabel .
+{
+   ?cdi rdf:type <http://bio2rdf.org/ctd_vocabulary:Chemical-Disease-Association> .
+   ?cdi <http://bio2rdf.org/ctd_vocabulary:chemical> ?chemical .
+   ?chemical rdf:type <http://bio2rdf.org/ctd_vocabulary:Chemical> .
+   ?cdi <http://bio2rdf.org/ctd_vocabulary:disease> ?disease .
+   ?disease rdf:type <http://bio2rdf.org/ctd_vocabulary:Disease> .
+   ?chemical rdfs:label ?chemicalLabel .
+   ?disease rdfs:label ?diseaseLabel .
+   FILTER(regex(?diseaseLabel, "hyperkinesis", "i"))
+}
