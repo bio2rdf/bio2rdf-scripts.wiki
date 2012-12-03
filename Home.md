@@ -4,4 +4,4 @@
 
 [[Bio2RDF Dataset Metrics|https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-dataset-metrics]]  
 
-[[terms of use]]
+[[Terms of use]]
