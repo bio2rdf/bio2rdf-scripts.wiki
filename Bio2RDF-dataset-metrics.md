@@ -1,10 +1,8 @@
 # Bio2RDF dataset metrics
 
-For each Bio2RDF dataset we have computed a series of metrics, with the goal of providing a quantitative description of the contents and complexity of each dataset as well as a guide for developing useful queries.
+We have included in each of our Bio2RDF datasets a set of metrics that quantitatively summarize their contents. Here we show you how to use them to explore our data:
 
-## What metrics do we compute?
-
-The pre-computed metrics are (with example values from the CTD dataset metrics):
+The following pre-computed metrics were taken the CTD dataset :
 
 ### 1. total number of triples
 
