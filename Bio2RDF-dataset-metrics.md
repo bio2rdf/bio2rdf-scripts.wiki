@@ -38,7 +38,7 @@ All of these metrics are serialized as linked data and available in a named grap
 
 Bio2RDF dataset metrics are serialized using the 'dataset' namespace. Each metric is linked to a single IRI that is composed of 'http://bio2rdf.org/dataset_resource:' followed by a unique MD5 hash for each dataset and typed as 'http://bio2rdf.org/dataset_vocabulary:Endpoint'. This resource is linked to each metric by a metric specific predicate. For example, the predicate that links the Bio2RDF dataset IRI to its triple count is 'http://bio2rdf.org/dataset_vocabulary:has_triple_count'. In the case of metrics that have multiple results, such as the frequency of resources of each type in a dataset, each result is given a unique IRI generated with an MD5 hash, which is linked to the IRI of the dataset resource being counted (e.g. the IRI of a given type) and a literal for its frequency. For example, the triples describing the CTD dataset metrics object and the frequency of the 'Gene-Disease-Association' type are:
 
-`dataset_resource:bbd4dd3c1c92f3e76314584f37e331db rdf:type dataset_vocabulary:Endpoint> .`
-`dataset_resource:bbd4dd3c1c92f3e76314584f37e331db dataset_vocabulary:has_type_count dataset_resource:31692d09f9ac2b46770acb2e441beaed .`
-`dataset_resource:31692d09f9ac2b46770acb2e441beaed dataset_vocabulary:has_type ctd_vocabulary:Gene-Disease-Association .`
-`dataset_resource:31692d09f9ac2b46770acb2e441beaed dataset_vocabulary:has_count "11632475" .`
+`dataset_resource:bbd4dd3c1c92f3e76314584f37e331db rdf:type dataset_vocabulary:Endpoint .
+dataset_resource:bbd4dd3c1c92f3e76314584f37e331db dataset_vocabulary:has_type_count dataset_resource:31692d09f9ac2b46770acb2e441beaed .
+dataset_resource:31692d09f9ac2b46770acb2e441beaed dataset_vocabulary:has_type ctd_vocabulary:Gene-Disease-Association .
+dataset_resource:31692d09f9ac2b46770acb2e441beaed dataset_vocabulary:has_count "11632475" .`
