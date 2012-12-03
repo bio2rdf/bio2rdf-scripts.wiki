@@ -5,7 +5,8 @@ For each Bio2RDF dataset we have computed a series of metrics, with the goal of 
 The pre-computed metrics are (with example values from the CTD dataset metrics):
 
 1. total number of triples
-	This metric describes the total number of triples in a dataset. For example, there are 151485732 triples in the CTD dataset.
+
+This metric describes the total number of triples in a dataset. For example, there are 151485732 triples in the CTD dataset.
 
 2. number of unique subjects
 	This metric describes the total number of unique subjects in a dataset. For example, there are 13627566 unique subject IRIs in the CTD dataset.
