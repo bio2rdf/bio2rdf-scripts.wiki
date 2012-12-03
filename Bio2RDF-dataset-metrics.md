@@ -2,38 +2,51 @@
 
 For each Bio2RDF dataset we have computed a series of metrics, with the goal of providing a quantitative description of the contents and complexity of each dataset as well as a guide for developing useful queries.
 
+## What metrics do we compute?
+
 The pre-computed metrics are (with example values from the CTD dataset metrics):
 
 ### 1. total number of triples
 
    This metric describes the total number of triples in a dataset. For example, there are 151485732 triples in the CTD dataset.
 
-2. number of unique subjects
-	This metric describes the total number of unique subjects in a dataset. For example, there are 13627566 unique subject IRIs in the CTD dataset.
+### 2. number of unique subjects
+   
+   This metric describes the total number of unique subjects in a dataset. For example, there are 13627566 unique subject IRIs in the CTD dataset.
 
-3. number of unique predicates
-	This metric describes the total number of unique predicates in a dataset. For example, there are 27 unique predicate IRIs in the CTD dataset.
+### 3. number of unique predicates
+   
+   This metric describes the total number of unique predicates in a dataset. For example, there are 27 unique predicate IRIs in the CTD dataset.
 
-4. number of unique objects
-	This metric describes the total number of unique objects in a dataset. For example, there are 14136295 unique object IRIs in the CTD dataset.
+### 4. number of unique objects
 
-5. number of unique types
-This metric describes the total number of each type in a dataset. For example, there 11632475 entities of the type 'http://bio2rdf.org/ctd_vocabulary:Gene-Disease-Association'.
+   This metric describes the total number of unique objects in a dataset. For example, there are 14136295 unique object IRIs in the CTD dataset.
 
-6. unique predicate-object links and their frequencies
-	This metric describes the number of unique objects linked by a given predicate. For example, the predicate 'http://bio2rdf.org/ctd_vocabulary:gene' is linked to 12050897 unique object IRIs.
+### 5. number of unique types
 
-7. unique predicate-literal links and their frequencies
-	This metric describes the number of unique literals linked by a given predicate. For example, the predicate 'http://purl.org/dc/terms/description' is linked to 9814 unique literals.
+   This metric describes the total number of each type in a dataset. For example, there 11632475 entities of the type 'http://bio2rdf.org/ctd_vocabulary:Gene-Disease-Association'.
 
-8. unique subject-predicate-unique object links and their frequencies
-	This metric describes the number of unique subjects and objects linked by a given predicate. For example, the 'http://bio2rdf.org/ctd_vocabulary:disease' links 12764011 unique subjects to 8039 unique objects.
+### 6. unique predicate-object links and their frequencies
+   
+   This metric describes the number of unique objects linked by a given predicate. For example, the predicate 'http://bio2rdf.org/ctd_vocabulary:gene' is linked to 12050897 unique object IRIs.
 
-9. unique subject-predicate-unique literal links and their frequencies
-This metric describes the number of unique subjects and literals linked by a given predicate. For example, the predicate 'http://bio2rdf.org/ctd_vocabulary:action' links 418422 unique subjects to 2045 unique literals.
+### 7. unique predicate-literal links and their frequencies
+	
+   This metric describes the number of unique literals linked by a given predicate. For example, the predicate 'http://purl.org/dc/terms/description' is linked to 9814 unique literals.
 
-10. unique subject type-predicate-object type links and their frequencies
-	This metric describes the frequencies of a given subject and object type as linked by a specific predicate. For example, the predicate 'http://bio2rdf.org/ctd_vocabulary:chemical' links 418413 subjects of type 'http://bio2rdf.org/ctd_vocabulary:Chemical-Gene-Association' to 9447 objects of type 'http://bio2rdf.org/ctd_vocabulary:Chemical'.
+### 8. unique subject-predicate-unique object links and their frequencies
+	
+   This metric describes the number of unique subjects and objects linked by a given predicate. For example, the 'http://bio2rdf.org/ctd_vocabulary:disease' links 12764011 unique subjects to 8039 unique objects.
+
+### 9. unique subject-predicate-unique literal links and their frequencies
+
+   This metric describes the number of unique subjects and literals linked by a given predicate. For example, the predicate 'http://bio2rdf.org/ctd_vocabulary:action' links 418422 unique subjects to 2045 unique literals.
+
+### 10. unique subject type-predicate-object type links and their frequencies
+	
+   This metric describes the frequencies of a given subject and object type as linked by a specific predicate. For example, the predicate 'http://bio2rdf.org/ctd_vocabulary:chemical' links 418413 subjects of type 'http://bio2rdf.org/ctd_vocabulary:Chemical-Gene-Association' to 9447 objects of type 'http://bio2rdf.org/ctd_vocabulary:Chemical'.
+
+## Representing Bio2RDF dataset metrics in RDF
 
 All of these metrics are serialized as linked data and available in a named graph at the corresponding dataset SPARQL endpoint and faceted browser. The named graph IRI takes the form 'http://bio2rdf.org/bio2rdf-[dataset]-statistics. For example, the metrics for the CTD dataset are available at the CTD SPARQL endpoint in the graph 'http://bio2rdf.org/bio2rdf-ctd-statistics'. The dataset metrics are also available to download at the dataset download link.
 
