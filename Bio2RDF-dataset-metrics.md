@@ -64,9 +64,9 @@ The subject type-predicate-object type metric gives the necessary information to
 
 `WHERE {`
 
-   `?cdi rdf:type <http://bio2rdf.org/ctd_vocabulary:Chemical-Disease-Association> .`
+`   ?cdi rdf:type <http://bio2rdf.org/ctd_vocabulary:Chemical-Disease-Association> .`
 
-   `?cdi <http://bio2rdf.org/ctd_vocabulary:chemical> ?chemical .`
+`   ?cdi <http://bio2rdf.org/ctd_vocabulary:chemical> ?chemical .`
 
 `   ?chemical rdf:type <http://bio2rdf.org/ctd_vocabulary:Chemical> .`
 
@@ -77,5 +77,7 @@ The subject type-predicate-object type metric gives the necessary information to
 `   ?chemical rdfs:label ?chemicalLabel .`
 
 `   ?disease rdfs:label ?diseaseLabel .`
+
+***
 
 `}`
