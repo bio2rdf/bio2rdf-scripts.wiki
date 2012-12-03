@@ -1,8 +1,8 @@
 # Bio2RDF dataset metrics
 
-We have included in each of our Bio2RDF datasets a set of metrics that quantitatively summarize their contents. Here we show you how to use them to explore our data:
+Each Bio2RDF dataset includes a set of metrics that quantitatively summarize their contents. Here we show you how to use them to explore our data.
 
-The following pre-computed metrics were taken the CTD dataset :
+For every dataset, we have computed the following metrics (included are examples from the CTD dataset) :
 
 ### 1. total number of triples
 
