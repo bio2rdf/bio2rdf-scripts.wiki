@@ -162,18 +162,20 @@ Retrieve the total number of subject type-predicate-object type lbinks in this e
   }
 ```
 View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=++PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_type_relation_type_count%3E+%3FanObj.%0D%0A+++%3FanObj+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_subject_type%3E+%3FsubjectType.%0D%0A+++%3FanObj+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_subject_count%3E+%3FsubjectCount.%0D%0A+++%3FanObj+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_predicate%3E+%3FaPred.%0D%0A+++%3FanObj+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_object_count%3E+%3FobjCount.%0D%0A+++%3FanObj+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_object_type%3E+%3FobjType.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on). For example, this metric describes the frequencies of a given subject and object type as linked by a specific predicate. For example, the predicate 'http://bio2rdf.org/ctd_vocabulary:chemical' links 418413 subjects of type 'http://bio2rdf.org/ctd_vocabulary:Chemical-Gene-Association' to 9447 objects of type 'http://bio2rdf.org/ctd_vocabulary:Chemical'.
-
+  
 
 ## Developing useful SPARQL queries using dataset metrics
 The subject type-predicate-object type metric gives the necessary information to understand how entities are related to one another in a dataset. It can also inform the construction of an immediately useful SPARQL query, without losing time generating "exploratory" queries to become familiar with the dataset model. For example, the subject type-predicate-object type metrics for CTD show that there are records that link  Chemical-Disease Associations, Chemicals and Diseases via the 'http://bio2rdf.org/ctd_vocabulary:chemical' and 'http://bio2rdf.org/ctd_vocabulary:disease' predicates, respectively. These metrics allow one to construct the following query to retrieve the chemicals and diseases that are associated in the CTD dataset: 
-
-`SELECT ?cdi ?chemicalLabel ?diseaseLabel .`  
-`WHERE {`  
-    `?cdi rdf:type <http://bio2rdf.org/ctd_vocabulary:Chemical-Disease-Association> .`  
-`?cdi <http://bio2rdf.org/ctd_vocabulary:chemical> ?chemical .`  
-`?chemical rdf:type <http://bio2rdf.org/ctd_vocabulary:Chemical> .`  
-`?cdi <http://bio2rdf.org/ctd_vocabulary:disease> ?disease .`  
-`?disease rdf:type <http://bio2rdf.org/ctd_vocabulary:Disease> .`  
-`?chemical rdfs:label ?chemicalLabel .`  
-`?disease rdfs:label ?diseaseLabel .`  
-`}`  
+```
+ SELECT ?cdi ?chemicalLabel ?diseaseLabel .
+ WHERE {
+  ?cdi rdf:type <http://bio2rdf.org/ctd_vocabulary:Chemical-Disease-Association> .
+  ?cdi <http://bio2rdf.org/ctd_vocabulary:chemical> ?chemical .
+  ?chemical rdf:type <http://bio2rdf.org/ctd_vocabulary:Chemical> .
+  ?cdi <http://bio2rdf.org/ctd_vocabulary:disease> ?disease .
+  ?disease rdf:type <http://bio2rdf.org/ctd_vocabulary:Disease> .
+  ?chemical rdfs:label ?chemicalLabel .
+  ?disease rdfs:label ?diseaseLabel . 
+}
+```
+  
