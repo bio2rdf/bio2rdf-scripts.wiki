@@ -84,10 +84,21 @@ View results by clicking [here](http://s4.semanticscience.org:16004/sparql?defau
 
 
 6. ###unique predicate-object links and their frequencies
-   
-   This metric describes the number of unique objects linked by a given predicate. For example, the predicate 'http://bio2rdf.org/ctd_vocabulary:gene' is linked to 12050897 unique object IRIs.
-
-### 7. unique predicate-literal links and their frequencies
+Retrieve the total number of unique types in this endpoint:
+```
+  PREFIX data_vocab: <http://bio2rdf.org/dataset_vocabulary:>
+  SELECT *
+  FROM <http://bio2rdf.org/ctd-statistics>
+  WHERE {
+   ?endpoint a data_vocab:Endpoint.
+   ?endpoint <http://bio2rdf.org/dataset_vocabulary:has_predicate_object_count> ?anObject.
+   ?anObject <http://bio2rdf.org/dataset_vocabulary:has_count> ?aC.
+   ?anObject <http://bio2rdf.org/dataset_vocabulary:has_predicate> ?aP.
+  }
+```
+View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=++PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_predicate_object_count%3E+%3FanObject.%0D%0A+++%3FanObject+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_count%3E+%3FaC.%0D%0A+++%3FanObject+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_predicate%3E+%3FaP.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on). For example, the predicate 'http://bio2rdf.org/ctd_vocabulary:gene' is linked to 12050897 unique object IRIs.
+  
+7. ###unique predicate-literal links and their frequencies
 	
    This metric describes the number of unique literals linked by a given predicate. For example, the predicate 'http://purl.org/dc/terms/description' is linked to 9814 unique literals.
 
