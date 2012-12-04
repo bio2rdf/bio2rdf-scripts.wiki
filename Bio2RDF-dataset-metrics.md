@@ -17,7 +17,7 @@ Retrieve the total number triples in this endpoint:
    ?endpoint data_vocab:has_triple_count ?tc .
   }
 ```
-   View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=++PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+data_vocab%3Ahas_triple_count+%3Ftc+.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on), there are 151485732 triples in the CTD dataset.
+View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=++PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+data_vocab%3Ahas_triple_count+%3Ftc+.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on), there are 151485732 triples in the CTD dataset.
   
 
 2. ###number of unique subjects
@@ -32,8 +32,7 @@ Retrieve the total number of unique subjects in this endpoint:
    ?endpoint data_vocab:has_unique_subject_count ?sc .
   }
 ```
-
- View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=+PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+data_vocab%3Ahas_unique_subject_count+%3Fsc+.%0D%0A++%7D%0D%0A&format=text%2Fhtml&timeout=0&debug=on), there are 13627566 unique subject IRIs in the CTD dataset.
+View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=+PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+data_vocab%3Ahas_unique_subject_count+%3Fsc+.%0D%0A++%7D%0D%0A&format=text%2Fhtml&timeout=0&debug=on), there are 13627566 unique subject IRIs in the CTD dataset.
 
 3. ###number of unique predicates
 Retrieve the total number of unique predicates in this endpoint:
