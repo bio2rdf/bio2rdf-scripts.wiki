@@ -1,6 +1,8 @@
 # Bio2RDF dataset metrics
 
-Each Bio2RDF dataset includes a set of metrics that quantitatively summarize their contents. Here we show you how to use them to explore our data.
+Each Bio2RDF dataset includes a set of metrics that quantitatively summarize their contents. Here we show you how to use them to explore our data. All of these metrics are available in a named graph at the corresponding dataset SPARQL endpoint. The named graph IRI takes the form 'http://bio2rdf.org/bio2rdf-[dataset]-statistics. For example, the metrics for the CTD dataset are available at the CTD SPARQL endpoint in the graph 'http://bio2rdf.org/bio2rdf-ctd-statistics'. 
+
+Bio2RDF dataset metrics are serialized using the 'dataset' namespace. Each metric is linked to a single IRI that is composed of 'http://bio2rdf.org/dataset_resource:' followed by a unique MD5 hash for each dataset and typed as 'http://bio2rdf.org/dataset_vocabulary:Endpoint'. This resource is linked to each metric by a metric specific predicate. For example, the predicate that links the Bio2RDF dataset IRI to its triple count is 'http://bio2rdf.org/dataset_vocabulary:has_triple_count'. In the case of metrics that have multiple results, such as the frequency of resources of each type in a dataset, each result is given a unique IRI generated with an MD5 hash, which is linked to the IRI of the dataset resource being counted (e.g. the IRI of a given type) and a literal for its frequency.
 
 For every dataset, we have computed the following metrics (included are examples from the CTD dataset) :
 
