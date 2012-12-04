@@ -130,12 +130,38 @@ Retrieve the total number of subject-predicate-unique object links in this endpo
 View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=++PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_predicate_unique_subject_unique_object_count%3E+%3FanObject+.%0D%0A+++%3FanObject+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_predicate%3E+%3FaP.%0D%0A+++%3FanObject+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_subject_count%3E+%3FsC+.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on). For example, the  'http://bio2rdf.org/ctd_vocabulary:disease' predicate links 12764011 unique subjects to 8039 unique objects.
   
 9. ###unique subject-predicate-unique literal links and their frequencies
-
-   This metric describes the number of unique subjects and literals linked by a given predicate. For example, the predicate 'http://bio2rdf.org/ctd_vocabulary:action' links 418422 unique subjects to 2045 unique literals.
-
-### 10. unique subject type-predicate-object type links and their frequencies
-	
-   This metric describes the frequencies of a given subject and object type as linked by a specific predicate. For example, the predicate 'http://bio2rdf.org/ctd_vocabulary:chemical' links 418413 subjects of type 'http://bio2rdf.org/ctd_vocabulary:Chemical-Gene-Association' to 9447 objects of type 'http://bio2rdf.org/ctd_vocabulary:Chemical'.
+Retrieve the total number of subject-predicate-unique literal links in this endpoint:
+```
+  PREFIX data_vocab: <http://bio2rdf.org/dataset_vocabulary:>
+  SELECT *
+  FROM <http://bio2rdf.org/ctd-statistics>
+  WHERE {
+   ?endpoint a data_vocab:Endpoint.
+   ?endpoint <http://bio2rdf.org/dataset_vocabulary:has_predicate_unique_subject_unique_literal_count> ?anObj.
+   ?anObj <http://bio2rdf.org/dataset_vocabulary:has_predicate> ?p.
+   ?anObj <http://bio2rdf.org/dataset_vocabulary:has_subject_count> ?sc.
+   ?anObj <http://bio2rdf.org/dataset_vocabulary:has_literal_count> ?lc.
+  }
+```
+View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=++PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_predicate_unique_subject_unique_literal_count%3E+%3FanObj.%0D%0A+++%3FanObj+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_predicate%3E+%3Fp.%0D%0A+++%3FanObj+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_subject_count%3E+%3Fsc.%0D%0A+++%3FanObj+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_literal_count%3E+%3Flc.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on). For example, the  predicate 'http://bio2rdf.org/ctd_vocabulary:action' links 418422 unique subjects to 2045 unique literals.
+  
+10. ###unique subject type-predicate-object type links and their frequencies
+Retrieve the total number of subject type-predicate-object type lbinks in this endpoint:
+```
+  PREFIX data_vocab: <http://bio2rdf.org/dataset_vocabulary:>
+  SELECT *
+  FROM <http://bio2rdf.org/ctd-statistics>
+  WHERE {
+   ?endpoint a data_vocab:Endpoint.
+   ?endpoint <http://bio2rdf.org/dataset_vocabulary:has_type_relation_type_count> ?anObj.
+   ?anObj <http://bio2rdf.org/dataset_vocabulary:has_subject_type> ?subjectType.
+   ?anObj <http://bio2rdf.org/dataset_vocabulary:has_subject_count> ?subjectCount.
+   ?anObj <http://bio2rdf.org/dataset_vocabulary:has_predicate> ?aPred.
+   ?anObj <http://bio2rdf.org/dataset_vocabulary:has_object_count> ?objCount.
+   ?anObj <http://bio2rdf.org/dataset_vocabulary:has_object_type> ?objType.
+  }
+```
+View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=++PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_type_relation_type_count%3E+%3FanObj.%0D%0A+++%3FanObj+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_subject_type%3E+%3FsubjectType.%0D%0A+++%3FanObj+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_subject_count%3E+%3FsubjectCount.%0D%0A+++%3FanObj+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_predicate%3E+%3FaPred.%0D%0A+++%3FanObj+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_object_count%3E+%3FobjCount.%0D%0A+++%3FanObj+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_object_type%3E+%3FobjType.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on). For example, this metric describes the frequencies of a given subject and object type as linked by a specific predicate. For example, the predicate 'http://bio2rdf.org/ctd_vocabulary:chemical' links 418413 subjects of type 'http://bio2rdf.org/ctd_vocabulary:Chemical-Gene-Association' to 9447 objects of type 'http://bio2rdf.org/ctd_vocabulary:Chemical'.
 
 
 ## Developing useful SPARQL queries using dataset metrics
@@ -143,7 +169,7 @@ The subject type-predicate-object type metric gives the necessary information to
 
 `SELECT ?cdi ?chemicalLabel ?diseaseLabel .`  
 `WHERE {`  
-	  `?cdi rdf:type <http://bio2rdf.org/ctd_vocabulary:Chemical-Disease-Association> .`  
+    `?cdi rdf:type <http://bio2rdf.org/ctd_vocabulary:Chemical-Disease-Association> .`  
 `?cdi <http://bio2rdf.org/ctd_vocabulary:chemical> ?chemical .`  
 `?chemical rdf:type <http://bio2rdf.org/ctd_vocabulary:Chemical> .`  
 `?cdi <http://bio2rdf.org/ctd_vocabulary:disease> ?disease .`  
