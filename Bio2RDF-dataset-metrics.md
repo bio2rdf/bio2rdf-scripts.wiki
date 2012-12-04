@@ -1,11 +1,13 @@
 # Bio2RDF dataset metrics
 
-Every Bio2RDF dataset includes a set of metrics that quantitatively summarize their contents. Here we show you how to use them to explore our data. All of these metrics are available in a named graph at the corresponding dataset SPARQL endpoint. The named graph IRI takes the form 'http://bio2rdf.org/bio2rdf-[dataset]-statistics. For example, the metrics for the CTD dataset are available at the CTD SPARQL endpoint in the graph 'http://bio2rdf.org/bio2rdf-ctd-statistics'. 
+Every Bio2RDF dataset includes a set of metrics that quantitatively summarize their contents. Here we show you how to use them to easily explore our data. All of these metrics are available in a named graph in each of our dataset SPARQL endpoints. The named graph IRI follows the pattern: 'http://bio2rdf.org/bio2rdf-[dataset]-statistics. Where "dataset" is the prefered short name for each of our datasets as seen [here](http://s4.semanticscience.org/release_2.html)
 
-Bio2RDF dataset metrics are serialized using the 'dataset' namespace. Each metric is linked to a single IRI that is composed of 'http://bio2rdf.org/dataset_resource:' followed by a unique MD5 hash for each dataset and typed as 'http://bio2rdf.org/dataset_vocabulary:Endpoint'. This resource is linked to each metric by a metric specific predicate. For example, the predicate that links the Bio2RDF dataset IRI to its triple count is 'http://bio2rdf.org/dataset_vocabulary:has_triple_count'. In the case of metrics that have multiple results, such as the frequency of resources of each type in a dataset, each result is given a unique IRI generated with an MD5 hash, which is linked to the IRI of the dataset resource being counted (e.g. the IRI of a given type) and a literal for its frequency.
+These Bio2RDF dataset metrics are serialized using the 'dataset' namespace. Each metric is linked to a single IRI that is composed of 'http://bio2rdf.org/dataset_resource:' followed by a unique MD5 hash for each dataset and typed as 'http://bio2rdf.org/dataset_vocabulary:Endpoint'. This resource is linked to each metric by a metric specific predicate. For example, the predicate that links the Bio2RDF dataset IRI to its triple count is 'http://bio2rdf.org/dataset_vocabulary:has_triple_count'. In the case of metrics that have multiple results, such as the frequency of resources of each type in a dataset, each result is given a unique IRI generated with an MD5 hash, which is linked to the IRI of the dataset resource being counted (e.g. the IRI of a given type) and a literal for its frequency.
+
+The following is a list of sample SPARQL queries that you can use to access our dataset metrics. These queries were all executed in our Comparative Toxicogenomics Database (CTD) accessible through [this link](http://s4.semanticscience.org:16004/sparql)
 
 ### 1. total number of triples
-SPARQL:
+Retrieve the total number triples in this endpoint:
 ```
   PREFIX data_vocab: <http://bio2rdf.org/dataset_vocabulary:>
   SELECT *
@@ -20,7 +22,7 @@ SPARQL:
 
 ### 2. number of unique subjects
 
-SPARQL:
+Retrieve the total number of unique subjects in this endpoint:
 ```
   PREFIX data_vocab: <http://bio2rdf.org/dataset_vocabulary:>
   SELECT *
@@ -34,7 +36,8 @@ SPARQL:
  View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=+PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+data_vocab%3Ahas_unique_subject_count+%3Fsc+.%0D%0A++%7D%0D%0A&format=text%2Fhtml&timeout=0&debug=on), there are 13627566 unique subject IRIs in the CTD dataset.
 
 ### 3. number of unique predicates
-   
+
+
    This metric describes the total number of unique predicates in a dataset. For example, there are 27 unique predicate IRIs in the CTD dataset.
 
 ### 4. number of unique objects
