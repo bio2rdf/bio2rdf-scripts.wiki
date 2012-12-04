@@ -5,6 +5,7 @@ Each Bio2RDF dataset includes a set of metrics that quantitatively summarize the
 For every dataset, we have computed the following metrics (included are examples from the CTD dataset) :
 
 ### 1. total number of triples
+```
   @prefix dc: <http://purl.org/dc/terms/> .
   @prefix geneid: <http://bio2rdf.org/geneid:> .
   @prefix geneid_vocabulary: <http:bio2rdf.org/geneid_vocabulary:> .
@@ -15,7 +16,7 @@ For every dataset, we have computed the following metrics (included are examples
     dc:title "Hk1";
     dc:identifier "geneid:15275" ;
     rdf:type geneid_vocabulary:Gene . 
-
+```
    This metric describes the total number of triples in a dataset. For example, there are 151485732 triples in the CTD dataset.
 
 ### 2. number of unique subjects
