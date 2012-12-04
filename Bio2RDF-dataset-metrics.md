@@ -6,16 +6,12 @@ For every dataset, we have computed the following metrics (included are examples
 
 ### 1. total number of triples
 ```
-  @prefix dc: <http://purl.org/dc/terms/> .
-  @prefix geneid: <http://bio2rdf.org/geneid:> .
-  @prefix geneid_vocabulary: <http:bio2rdf.org/geneid_vocabulary:> .
-  @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-  @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-  geneid:15275
-    rdfs:label "Hk1 [geneid:15275]";
-    dc:title "Hk1";
-    dc:identifier "geneid:15275" ;
-    rdf:type geneid_vocabulary:Gene . 
+  PREFIX bio2rdf <http://bio2rdf.org/>
+  SELECT *
+  FROM <http://bio2rdf.org/bio2rdf-ctd-statistics>
+  WHERE {
+   ?dataset a bio2rdf:dataset_vocabulary:Endpoint  .
+   ?dataset bio2rdf:dataset_vocabulary:has_triple_count ?tc . 
 ```
    This metric describes the total number of triples in a dataset. For example, there are 151485732 triples in the CTD dataset.
 
