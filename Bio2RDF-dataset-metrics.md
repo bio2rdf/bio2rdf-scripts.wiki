@@ -6,7 +6,7 @@ These Bio2RDF dataset metrics are serialized using the 'dataset' namespace. Each
 
 The following is a list of sample SPARQL queries that you can use to access our dataset metrics. These queries were all executed in our Comparative Toxicogenomics Database (CTD) accessible through [this link](http://s4.semanticscience.org:16004/sparql)
 
-** 1. ###total number of triples **
+1. ###total number of triples
 Retrieve the total number triples in this endpoint:
 ```
   PREFIX data_vocab: <http://bio2rdf.org/dataset_vocabulary:>
@@ -81,7 +81,7 @@ Retrieve the total number of unique types in this endpoint:
 ```
 View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=++PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_type_count%3E+%3Fatype+.%0D%0A+++%3Fatype+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_count%3E+%3Ftc.%0D%0A+++%3Fatype+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_type%3E+%3Fat.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on). For example, there 11632475 entities of the type 'http://bio2rdf.org/ctd_vocabulary:Gene-Disease-Association'.
   
-  
+
 
 6. ###unique predicate-object links and their frequencies
    
