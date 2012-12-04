@@ -6,7 +6,7 @@ These Bio2RDF dataset metrics are serialized using the 'dataset' namespace. Each
 
 The following is a list of sample SPARQL queries that you can use to access our dataset metrics. These queries were all executed in our Comparative Toxicogenomics Database (CTD) accessible through [this link](http://s4.semanticscience.org:16004/sparql)
 
-1. ###total number of triples 
+** 1. ###total number of triples **
 Retrieve the total number triples in this endpoint:
 ```
   PREFIX data_vocab: <http://bio2rdf.org/dataset_vocabulary:>
@@ -48,15 +48,37 @@ Retrieve the total number of unique predicates in this endpoint:
 View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=+PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+data_vocab%3Ahas_unique_predicate_count+%3Fpc+.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on), there are 27 unique predicate IRIs in the CTD dataset.
   
 
-### 4. number of unique objects
+4. ###number of unique objects
+Retrieve the total number of unique objects in this endpoint:
+```
+  PREFIX data_vocab: <http://bio2rdf.org/dataset_vocabulary:>
+  SELECT *
+  FROM <http://bio2rdf.org/ctd-statistics>
+  WHERE {
+   ?endpoint a data_vocab:Endpoint.
+   ?endpoint data_vocab:has_unique_object_count ?oc .
+  }
+```
+View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=++PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+data_vocab%3Ahas_unique_object_count+%3Foc+.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on), there are 14136295 unique object IRIs in the CTD dataset.
+  
 
-   This metric describes the total number of unique objects in a dataset. For example, there are 14136295 unique object IRIs in the CTD dataset.
+5. ###number of unique types
+Retrieve the total number of unique types in this endpoint:
+```
+  PREFIX data_vocab: <http://bio2rdf.org/dataset_vocabulary:>
+  SELECT *
+  FROM <http://bio2rdf.org/ctd-statistics>
+  WHERE {
+   ?endpoint a data_vocab:Endpoint.
+   ?endpoint <http://bio2rdf.org/dataset_vocabulary:has_type_count> ?atype .
+   ?atype <http://bio2rdf.org/dataset_vocabulary:has_count> ?tc.
+   ?atype <http://bio2rdf.org/dataset_vocabulary:has_type> ?at.
+  }
+```
+View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=++PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_type_count%3E+%3Fatype+.%0D%0A+++%3Fatype+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_count%3E+%3Ftc.%0D%0A+++%3Fatype+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_type%3E+%3Fat.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on). For example, there 11632475 entities of the type 'http://bio2rdf.org/ctd_vocabulary:Gene-Disease-Association'.
+  
 
-### 5. number of unique types
-
-   This metric describes the total number of each type in a dataset. For example, there 11632475 entities of the type 'http://bio2rdf.org/ctd_vocabulary:Gene-Disease-Association'.
-
-### 6. unique predicate-object links and their frequencies
+6. ###unique predicate-object links and their frequencies
    
    This metric describes the number of unique objects linked by a given predicate. For example, the predicate 'http://bio2rdf.org/ctd_vocabulary:gene' is linked to 12050897 unique object IRIs.
 
