@@ -6,7 +6,7 @@ These Bio2RDF dataset metrics are serialized using the 'dataset' namespace. Each
 
 The following is a list of the metrics available for each dataset, as well as sample SPARQL queries that you can use to access them. These queries were all executed over the Comparative Toxicogenomics Database (CTD) dataset available [here](http://s4.semanticscience.org:16004/sparql).
 
-1. ###total number of triples
+### 1. total number of triples
 Retrieve the total number triples in this endpoint:
 ```
   PREFIX data_vocab: <http://bio2rdf.org/dataset_vocabulary:>
@@ -17,11 +17,11 @@ Retrieve the total number triples in this endpoint:
    ?endpoint data_vocab:has_triple_count ?tc .
   }
 ```
-View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=++PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+data_vocab%3Ahas_triple_count+%3Ftc+.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on), there are 151485732 triples in the CTD dataset.
+View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=++PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+data_vocab%3Ahas_triple_count+%3Ftc+.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on). There are 151485732 triples in the CTD dataset.
   
 
 
-2. ###number of unique subjects
+### 2. number of unique subjects
 Retrieve the total number of unique subjects in this endpoint:
 ```
   PREFIX data_vocab: <http://bio2rdf.org/dataset_vocabulary:>
@@ -32,11 +32,11 @@ Retrieve the total number of unique subjects in this endpoint:
    ?endpoint data_vocab:has_unique_subject_count ?sc .
   }
 ```
-View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=+PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+data_vocab%3Ahas_unique_subject_count+%3Fsc+.%0D%0A++%7D%0D%0A&format=text%2Fhtml&timeout=0&debug=on), there are 13627566 unique subject IRIs in the CTD dataset.
+View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=+PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+data_vocab%3Ahas_unique_subject_count+%3Fsc+.%0D%0A++%7D%0D%0A&format=text%2Fhtml&timeout=0&debug=on). There are 13627566 unique subject IRIs in the CTD dataset.
 
   
 
-3. ###number of unique predicates
+### 3. number of unique predicates
 Retrieve the total number of unique predicates in this endpoint:
 ```
   PREFIX data_vocab: <http://bio2rdf.org/dataset_vocabulary:>
@@ -47,11 +47,11 @@ Retrieve the total number of unique predicates in this endpoint:
    ?endpoint data_vocab:has_unique_predicate_count ?pc .
   }
 ```
-View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=+PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+data_vocab%3Ahas_unique_predicate_count+%3Fpc+.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on), there are 27 unique predicate IRIs in the CTD dataset.
+View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=+PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+data_vocab%3Ahas_unique_predicate_count+%3Fpc+.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on). There are 27 unique predicate IRIs in the CTD dataset.
 
   
 
-4. ###number of unique objects
+### 4. number of unique objects
 Retrieve the total number of unique objects in this endpoint:
 ```
   PREFIX data_vocab: <http://bio2rdf.org/dataset_vocabulary:>
@@ -62,11 +62,11 @@ Retrieve the total number of unique objects in this endpoint:
    ?endpoint data_vocab:has_unique_object_count ?oc .
   }
 ```
-View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=++PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+data_vocab%3Ahas_unique_object_count+%3Foc+.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on), there are 14136295 unique object IRIs in the CTD dataset.
+View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=++PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+data_vocab%3Ahas_unique_object_count+%3Foc+.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on). There are 14136295 unique object IRIs in the CTD dataset.
   
   
 
-5. ###number of unique types
+### 5. number of unique types
 Retrieve the total number of unique types in this endpoint:
 ```
   PREFIX data_vocab: <http://bio2rdf.org/dataset_vocabulary:>
@@ -83,7 +83,7 @@ View results by clicking [here](http://s4.semanticscience.org:16004/sparql?defau
   
 
 
-6. ###unique predicate-object links and their frequencies
+### 6. unique predicate-object links and their frequencies
 Retrieve the total number of unique predicate-object links in this endpoint:
 ```
   PREFIX data_vocab: <http://bio2rdf.org/dataset_vocabulary:>
@@ -98,7 +98,7 @@ Retrieve the total number of unique predicate-object links in this endpoint:
 ```
 View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=++PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_predicate_object_count%3E+%3FanObject.%0D%0A+++%3FanObject+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_count%3E+%3FaC.%0D%0A+++%3FanObject+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_predicate%3E+%3FaP.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on). For example, the predicate 'http://bio2rdf.org/ctd_vocabulary:gene' is linked to 12050897 unique object IRIs.
   
-7. ###unique predicate-literal links and their frequencies
+### 7. unique predicate-literal links and their frequencies
 Retrieve the total number of unique predicate-literal links in this endpoint:
 ```
   PREFIX data_vocab: <http://bio2rdf.org/dataset_vocabulary:>
@@ -114,7 +114,7 @@ Retrieve the total number of unique predicate-literal links in this endpoint:
 View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=++PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_predicate_literal_count%3E+%3FanObject.%0D%0A+++%3FanObject+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_count%3E+%3FaC.%0D%0A+++%3FanObject+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_predicate%3E+%3FaP.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on). For example, the predicate 'http://purl.org/dc/terms/description' is linked to 9814 unique literals.
   
 
-8. ###unique subject-predicate-unique object links and their frequencies
+### 8. unique subject-predicate-unique object links and their frequencies
 Retrieve the total number of subject-predicate-unique object links in this endpoint:
 ```
   PREFIX data_vocab: <http://bio2rdf.org/dataset_vocabulary:>
@@ -129,7 +129,7 @@ Retrieve the total number of subject-predicate-unique object links in this endpo
 ```
 View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=++PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_predicate_unique_subject_unique_object_count%3E+%3FanObject+.%0D%0A+++%3FanObject+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_predicate%3E+%3FaP.%0D%0A+++%3FanObject+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_subject_count%3E+%3FsC+.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on). For example, the  'http://bio2rdf.org/ctd_vocabulary:disease' predicate links 12764011 unique subjects to 8039 unique objects.
   
-9. ###unique subject-predicate-unique literal links and their frequencies
+### 9. unique subject-predicate-unique literal links and their frequencies
 Retrieve the total number of subject-predicate-unique literal links in this endpoint:
 ```
   PREFIX data_vocab: <http://bio2rdf.org/dataset_vocabulary:>
@@ -145,7 +145,7 @@ Retrieve the total number of subject-predicate-unique literal links in this endp
 ```
 View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=++PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_predicate_unique_subject_unique_literal_count%3E+%3FanObj.%0D%0A+++%3FanObj+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_predicate%3E+%3Fp.%0D%0A+++%3FanObj+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_subject_count%3E+%3Fsc.%0D%0A+++%3FanObj+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_literal_count%3E+%3Flc.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on). For example, the  predicate 'http://bio2rdf.org/ctd_vocabulary:action' links 418422 unique subjects to 2045 unique literals.
   
-10. ###unique subject type-predicate-object type links and their frequencies
+### 10. unique subject type-predicate-object type links and their frequencies
 Retrieve the total number of subject type-predicate-object type lbinks in this endpoint:
 ```
   PREFIX data_vocab: <http://bio2rdf.org/dataset_vocabulary:>
