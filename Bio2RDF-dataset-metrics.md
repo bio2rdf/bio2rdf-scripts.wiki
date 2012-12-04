@@ -6,7 +6,7 @@ These Bio2RDF dataset metrics are serialized using the 'dataset' namespace. Each
 
 The following is a list of sample SPARQL queries that you can use to access our dataset metrics. These queries were all executed in our Comparative Toxicogenomics Database (CTD) accessible through [this link](http://s4.semanticscience.org:16004/sparql)
 
-** 1. ###total number of triples **
+1. ###total number of triples
 Retrieve the total number triples in this endpoint:
 ```
   PREFIX data_vocab: <http://bio2rdf.org/dataset_vocabulary:>
