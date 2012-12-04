@@ -4,7 +4,7 @@ Every Bio2RDF dataset includes a set of metrics that quantitatively summarize th
 
 These Bio2RDF dataset metrics are serialized using the 'dataset' namespace. Each metric is linked to a single IRI that is composed of 'http://bio2rdf.org/dataset_resource:' followed by a unique MD5 hash for each dataset and typed as 'http://bio2rdf.org/dataset_vocabulary:Endpoint'. This resource is linked to each metric by a metric specific predicate. For example, the predicate that links the Bio2RDF dataset IRI to its triple count is 'http://bio2rdf.org/dataset_vocabulary:has_triple_count'. In the case of metrics that have multiple results, such as the frequency of resources of each type in a dataset, each result is given a unique IRI generated with an MD5 hash, which is linked to the IRI of the dataset resource being counted (e.g. the IRI of a given type) and a literal for its frequency.
 
-The following is a list of the metrics available for each dataset, as well as sample SPARQL queries that you can use to access them. These queries were all executed over the Comparative Toxicogenomics Database (CTD) dataset available at [this link](http://s4.semanticscience.org:16004/sparql)
+The following is a list of the metrics available for each dataset, as well as sample SPARQL queries that you can use to access them. These queries were all executed over the Comparative Toxicogenomics Database (CTD) dataset available [here](http://s4.semanticscience.org:16004/sparql).
 
 1. ###total number of triples
 Retrieve the total number triples in this endpoint:
