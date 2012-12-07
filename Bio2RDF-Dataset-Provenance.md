@@ -13,3 +13,9 @@ Provenance data for each Bio2RDF dataset is stored in a separate named graph in 
 ## Querying the provenance graph
 
 The entry point for a provenance record are resources typed as 
+
+
+
+.center {
+  text-align: center;
+}
