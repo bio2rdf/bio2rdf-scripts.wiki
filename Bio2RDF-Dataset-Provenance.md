@@ -1,11 +1,7 @@
 Metadata about each Bio2RDF linked dataset is now accessible through a dataset specific provenance graph. We include details such as: Date of linked data conversion, licensing of source data, age of source data, link to the script that generated the Bio2RDF dataset, among others. The following is a detailed description of our provenance modeling scheme and how to you can make use of it.
 
 ## Bio2RDF Provenance Model
-Provenance data for each Bio2RDF dataset is stored in a separate named graph in each corresponding SPARQL endpoint. The provenance graph URI follows the pattern:
-
-```http://bio2rdf.org/bio2rdf-[dataset]-provenanance```
-
- Where 'dataset' is the prefered short name (or prefix) for a given source dataset as extracted from our [Life Science Registry](https://docs.google.com/spreadsheet/ccc?key=0AmzqhEUDpIPvdFR0UFhDUTZJdnNYdnJwdHdvNVlJR1E). For example, the Comparative Toxicogenomics Database (CTD) dataset provenance graph makes use of:
+Provenance data for each Bio2RDF dataset is stored in a separate named graph in each corresponding SPARQL endpoint. The provenance graph URI follows the pattern: http://bio2rdf.org/bio2rdf-[dataset]-provenanance Where 'dataset' is the prefered short name (or prefix) for a given source dataset as extracted from our [Life Science Registry](https://docs.google.com/spreadsheet/ccc?key=0AmzqhEUDpIPvdFR0UFhDUTZJdnNYdnJwdHdvNVlJR1E). For example, the Comparative Toxicogenomics Database (CTD) dataset provenance graph makes use of:
 
 ```http://bio2rdf.org/bio2rdf-ctd-provenance```
 
