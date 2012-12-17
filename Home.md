@@ -1,4 +1,4 @@
-[[Current Bio2RDF datasets|https://docs.google.com/spreadsheet/ccc?key=0AnGgKfZdJasrdElfQzRWWWhKUFR0UnRpeG14NGZRS2c]]
+[[Current Bio2RDF datasets|http://s4.semanticscience.org/release_2.html]]
 
 [[RDFization Guide|https://github.com/bio2rdf/bio2rdf-scripts/wiki/RDFization-Guide-v1.1]] 
 
