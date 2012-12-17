@@ -18,7 +18,7 @@ Each dataset provenance object has a unique IRI and label based on the dataset n
 ``http://bio2rdf.org/bio2rdf_dataset:bio2rdf-mesh-20120827``
 
  The date-specific dataset IRI is linked to a unique dataset IRI using the W3C PROV predicate ‘wasDerivedFrom’:
-``<http://bio2rdf.org/bio2rdf_dataset:bio2rdf-mesh-20120827> <http://w3.org/ns/prov#wasDerivedFrom> <http://bio2rdf.org/bio2rdf_dataset:bio2rdf-mesh>``
+``<http://bio2rdf.org/bio2rdf_dataset:bio2rdf-mesh-20120827> prov:wasDerivedFrom <http://bio2rdf.org/bio2rdf_dataset:bio2rdf-mesh>``
 such that one can query the dataset SPARQL endpoint to retrieve all provenance records for datasets created on different dates. An example provenance record for the NLM Medical Subject Headings (MeSH) dataset can be seen below. Each resource in the dataset is linked the date-unique dataset IRI that is part of the provenance record using the VoID ‘inDataset’ predicate. Other important features of the provenance record include the use of the Dublin Core ‘creator’ term to link a dataset to the script on Github that was used to generate it, the VoID predicate ‘sparqlEndpoint’ to point to the dataset SPARQL endpoint, and VoID predicate ‘dataDump’ to point to the data download URL.
 
 ![Bio2RDF Provenance Model](http://i.imgur.com/bv4CG.png)
