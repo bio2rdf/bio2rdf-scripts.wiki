@@ -41,7 +41,7 @@ PREFIX void: <http://rdfs.org/ns/void#>
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>  
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>  
 SELECT * WHERE {  
-?dataset rdf:type <http://rdfs.org/ns/void#Dataset> .  
+?dataset rdf:type void:Dataset .  
 ?dataset rdfs:label ?datasetLabel .  
 ?dataset dcterms:created ?creationDate .  
 ?dataset dcterms:creator ?creationScript .  
