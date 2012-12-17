@@ -34,7 +34,8 @@ The entry point for a provenance record are resources typed as
 
 Thus, to retrieve the provenance details for a dataset, one could use the following SPARQL query:
 
-```PREFIX dcterms: <http://purl.org/dc/terms/>  
+```
+PREFIX dcterms: <http://purl.org/dc/terms/>  
 PREFIX prov: <http://www.w3.org/ns/prov#>  
 PREFIX void: <http://rdfs.org/ns/void#>  
 SELECT * where {  
@@ -46,4 +47,5 @@ SELECT * where {
 ?dataset prov:wasDerivedFrom ?parentDataSet .  
 ?dataset void:dataDump ?downloadLink .  
 ?dataset void:sparqlEndpoint ?endpointLink .  
-}```
+}
+```
