@@ -3,7 +3,7 @@ Metadata about each Bio2RDF linked dataset is now accessible through a dataset s
 ## Bio2RDF Provenance Model
 Provenance data for each Bio2RDF dataset is stored in a separate named graph in each corresponding SPARQL endpoint. The provenance graph URI follows the pattern: http://bio2rdf.org/bio2rdf-[dataset]-provenanance Where 'dataset' is the prefered short name (or prefix) for a given source dataset as extracted from our [Life Science Registry](https://docs.google.com/spreadsheet/ccc?key=0AmzqhEUDpIPvdFR0UFhDUTZJdnNYdnJwdHdvNVlJR1E). For example, the Comparative Toxicogenomics Database (CTD) dataset provenance graph makes use of:
 
-'''http://bio2rdf.org/bio2rdf-ctd-provenance'''
+``http://bio2rdf.org/bio2rdf-ctd-provenance
 
 as its graph URI. Our provenance model uses the W3C Vocabulary of Interlinked Datasets (VoID), the Provenance vocabulary (PROV) and Dublin Core vocabulary. Each data item is linked to a linked dataset-unique provenance object that points to descriptions of:  
  
