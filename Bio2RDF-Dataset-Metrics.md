@@ -124,10 +124,11 @@ Retrieve the total number of subject-predicate-unique object links in this endpo
    ?endpoint a data_vocab:Endpoint.
    ?endpoint <http://bio2rdf.org/dataset_vocabulary:has_predicate_unique_subject_unique_object_count> ?anObject .
    ?anObject <http://bio2rdf.org/dataset_vocabulary:has_predicate> ?aP.
+   ?anObject <http://bio2rdf.org/dataset_vocabulary:has_object_count> ?oC .
    ?anObject <http://bio2rdf.org/dataset_vocabulary:has_subject_count> ?sC .
   }
 ```
-View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=++PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0A++SELECT+*%0D%0A++FROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fbio2rdf-ctd-statistics%3E%0D%0A++WHERE+%7B%0D%0A+++%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+++%3Fendpoint+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_predicate_unique_subject_unique_object_count%3E+%3FanObject+.%0D%0A+++%3FanObject+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_predicate%3E+%3FaP.%0D%0A+++%3FanObject+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_subject_count%3E+%3FsC+.%0D%0A++%7D&format=text%2Fhtml&timeout=0&debug=on). For example, the  'http://bio2rdf.org/ctd_vocabulary:disease' predicate links 12764011 unique subjects to 8039 unique objects.
+View results by clicking [here](http://s4.semanticscience.org:16004/sparql?default-graph-uri=&query=PREFIX+data_vocab%3A+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3A%3E%0D%0ASELECT+*%0D%0AFROM+%3Chttp%3A%2F%2Fbio2rdf.org%2Fbio2rdf-ctd-statistics%3E%0D%0AWHERE+%7B%0D%0A+%3Fendpoint+a+data_vocab%3AEndpoint.%0D%0A+%3Fendpoint+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_predicate_unique_subject_unique_object_count%3E+%3FanObject+.%0D%0A+%3FanObject+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_predicate%3E+%3FaP.%0D%0A+%3FanObject+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_object_count%3E+%3FoC+.%0D%0A+%3FanObject+%3Chttp%3A%2F%2Fbio2rdf.org%2Fdataset_vocabulary%3Ahas_subject_count%3E+%3FsC+.%0D%0A%7D&format=text%2Fhtml&timeout=0&debug=on). For example, the  'http://bio2rdf.org/ctd_vocabulary:disease' predicate links 12764011 unique subjects to 8039 unique objects.
   
 ### 9. unique subject-predicate-unique literal links and their frequencies
 Retrieve the total number of subject-predicate-unique literal links in this endpoint:
