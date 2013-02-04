@@ -6,4 +6,6 @@
 
 [[RDFization Guide|https://github.com/bio2rdf/bio2rdf-scripts/wiki/RDFization-Guide-v1.1]]   
 
+[[GitHub Repositories|https://github.com/bio2rdf]]
+
 [[Terms of use]]
