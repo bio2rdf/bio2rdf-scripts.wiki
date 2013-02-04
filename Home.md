@@ -8,4 +8,6 @@
 
 [[GitHub Repositories|https://github.com/bio2rdf]]
 
+[[Discussion Forum|https://groups.google.com/forum/?fromgroups#!forum/bio2rdf]]
+
 [[Terms of use]]
