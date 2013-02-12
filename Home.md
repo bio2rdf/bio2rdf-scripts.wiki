@@ -4,6 +4,8 @@
 
 [[Bio2RDF Dataset Provenance|https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-Dataset-Provenance]]
 
+[[Query Repository]]
+
 [[RDFization Guide|https://github.com/bio2rdf/bio2rdf-scripts/wiki/RDFization-Guide-v1.1]]   
 
 [[GitHub Repositories|https://github.com/bio2rdf]]
