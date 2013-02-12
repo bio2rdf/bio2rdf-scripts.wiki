@@ -1,6 +1,9 @@
 1. <b>Reasoning over the Gene Ontology with the Biomodels database</b>
 <p>the following query will count all the biochemical reactions in the biomodels database that are involved in "protein catabolic process". It works first by getting all the biochemical reactions labelled with that GO term (using the bioportal endpoint), and joining these results with all the biochemical reactions that are annotated with GO terms that are more specific than "protein catabolic process" </p>
-go to [http://bioportal.bio2rdf.org/sparql](http://bioportal.bio2rdf.org/sparql) and type in the sparql box:
+
+use SPARQLbin: http://sparqlbin.com/#862e8b4ded87331146c5fe89266b1e34
+
+or go to [http://bioportal.bio2rdf.org/sparql](http://bioportal.bio2rdf.org/sparql) and type in the sparql box:
 
 <pre><code>
 SELECT ?go ?label count(distinct ?x)
