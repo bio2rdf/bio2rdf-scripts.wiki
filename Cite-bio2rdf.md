@@ -1,0 +1,5 @@
+<li>Alison Callahan, José Cruz-Toledo and Michel Dumontier. Ontology-Based Querying with Bio2RDF’s Linked Open Data. 2013. Journal of Biomedical Semantics. To appear.
+<li>Alison Callahan, Jose Cruz-Toledo, Peter Ansell, Dana Klassen, Giovanni Tumarello and Michel Dumontier
+Improved dataset coverage and interoperability with Bio2RDF Release 2. SWAT4LS Workshop. November 30, 2012. Paris, France.
+<li>Francois Belleau, Marc-Alexandre Nolin, Nicole Tourigny, Philippe Rigault and Jean Morissette. Bio2RDF: Towards a mashup to build bioinformatics knowledge systems. 2008. Journal of Biomedical Informatics 41:5 p706-716.
+<li>Marc-Alexandre Nolin, Peter Ansell, Francois Belleau, Kingsley Idehen, Philippe Rigault, Nicole Tourigny, Paul Roe, James M Hogan, Michel Dumontier. Bio2RDF Network Of Linked Data. 2008. International Semantic Web Conference (ISWC2008): Semantic Web Challenge.
