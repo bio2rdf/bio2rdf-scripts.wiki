@@ -3,7 +3,7 @@
 go to [http://bioportal.bio2rdf.org/sparql](http://bioportal.bio2rdf.org/sparql) and type in the sparql box:
 
 <pre><code>
-SELECT ?go ?label count(?x)
+SELECT ?go ?label count(distinct ?x)
 WHERE {
    { 
     # get all the biochemical reactions specifically labelled with protein catabolic process
