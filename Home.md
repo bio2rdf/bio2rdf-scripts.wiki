@@ -1,4 +1,4 @@
-[[Bio2RDF datasets|http://beta.bio2rdf.org]]
+[[Bio2RDF Datasets|http://beta.bio2rdf.org]]
 
 [[Bio2RDF Dataset Metrics|https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-dataset-metrics]]
 
