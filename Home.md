@@ -8,7 +8,7 @@
 
 [[RDFization Guide|https://github.com/bio2rdf/bio2rdf-scripts/wiki/RDFization-Guide-v1.1]]   
 
-[[GitHub Repositories|https://github.com/bio2rdf]]
+[[Source Code @ GitHub|https://github.com/bio2rdf]]
 
 [[Discussion Forum|https://groups.google.com/forum/?fromgroups#!forum/bio2rdf]]
 
