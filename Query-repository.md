@@ -29,13 +29,14 @@ WHERE {
     } # end service
    } # end union
 } # end where
-<pre><code>
+</pre></code>
 
-2. **Evaluating the disparity between the amount of research and burden of disease**
+2.   <b>Evaluating the disparity between the amount of research and burden of disease</b>
 
-This SPARQL query utilizes 3 datasets: PubMed, GHO and LinkedCT (only PubMed belonging to Bio2RDF). This SPARQL query can be executed on this endpoint: http://db0.aksw.org:8895/sparql
+<p>This SPARQL query utilizes 3 datasets: PubMed, GHO and LinkedCT (only PubMed belonging to Bio2RDF). This SPARQL query can be executed on this endpoint: http://db0.aksw.org:8895/sparql
 
-This query counts the number of distinct publications and number of distinct deaths due to the disease Tuberculosis in the country India.
+This query counts the number of distinct publications and number of distinct deaths due to the disease Tuberculosis in the country India.</p>
+
 <pre><code>
 PREFIX qb: <http://purl.org/linked-data/cube#>
 PREFIX att: <http://purl.org/linked-data/sdmx/2009/attribute#>
@@ -61,4 +62,4 @@ gho:Country ?country .
 ?trial ct:reference ?publication.
 ?publication ct:citation ?citation.
 }
-<pre><code>
+</pre></code>
