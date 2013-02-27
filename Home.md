@@ -12,6 +12,8 @@
 
 [[Discussion Forum|https://groups.google.com/forum/?fromgroups#!forum/bio2rdf]]
 
+[[Bio2RDF Media]]
+
 [[Cite Bio2RDF]]
 
 [[Terms of use]]
