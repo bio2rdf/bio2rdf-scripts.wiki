@@ -30,3 +30,34 @@ WHERE {
    } # end union
 } # end where
 </code></pre>
+
+2. **Evaluating the disparity between the amount of research and burden of disease**
+
+This SPARQL query utilizes 3 datasets: PubMed, GHO and LinkedCT (only PubMed belonging to Bio2RDF). This SPARQL query can be executed on this endpoint: http://db0.aksw.org:8895/sparql
+
+This query counts the number of distinct publications and number of distinct deaths due to the disease Tuberculosis in the country India.
+
+PREFIX qb: <http://purl.org/linked-data/cube#>
+PREFIX att: <http://purl.org/linked-data/sdmx/2009/attribute#>
+PREFIX eg: <http://example.com/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX ct: <http://data.linkedct.org/resource/linkedct/>
+PREFIX gho: <http://ghodata/>
+PREFIX redd: <http://redd.aksw.org:>
+SELECT count(distinct(?publication)) AS ?no_of_publications count(?deaths) AS ?no_of_deaths
+WHERE {
+?item a qb:Observation ;
+gho:Country ?country .
+?country rdfs:label "India" .
+?item gho:Disease ?disease .
+?disease rdfs:label "Tuberculosis".
+?item att:unitMeasure gho:Measure .
+?item eg:incidence ?deaths .
+?trial a ct:trials .
+?trial ct:condition ?condition .
+?condition owl:sameAs ?disease .
+?trial ct:location ?location .
+?location redd:locatedIn ?country .
+?trial ct:reference ?publication.
+?publication ct:citation ?citation.
+}
