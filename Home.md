@@ -1,8 +1,8 @@
-[[Bio2RDF Datasets|http://beta.bio2rdf.org]]
-
-[[Bio2RDF Dataset Metrics|https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-dataset-metrics]]
+[[Bio2RDF Release 2 Datasets|http://beta.bio2rdf.org]]
 
 [[Bio2RDF Dataset Provenance|https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-Dataset-Provenance]]
+
+[[Bio2RDF Dataset Statistics|https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-dataset-metrics]]
 
 [[Query Repository]]
 
