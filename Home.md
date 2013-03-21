@@ -1,4 +1,4 @@
-[[Bio2RDF Release 2 Datasets|http://beta.bio2rdf.org]]
+[[Bio2RDF Release 2 Datasets|http://download.bio2rdf.org/release/2/release_2.html]]
 
 [[Bio2RDF Dataset Provenance|https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-Dataset-Provenance]]
 
