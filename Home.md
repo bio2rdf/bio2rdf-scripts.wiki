@@ -1,6 +1,6 @@
 [Bio2RDF](http://bio2rdf.org) is an [open-source project](https://github.com/bio2rdf/) that uses Semantic Web technologies to build and provide the largest network of [Linked Data](http://linkeddata.org/) for the Life Sciences. Bio2RDF defines a set of [simple conventions](https://github.com/bio2rdf/bio2rdf-scripts/wiki/RDFization-Guide-v1.1) to create RDF(S) compatible Linked Data from a diverse set of heterogeneously formatted sources obtained from multiple data providers. 
 
-Bio2RDF Release 2 Featuers:
+Bio2RDF Release 2 (Jan 2013) Features:
 * 1 billion triples across [19 updated datasets](http://download.bio2rdf.org/release/2/index.html)
 * [updated, MIT licensed scripts](https://github.com/bio2rdf/bio2rdf-scripts) available for any use (including commercial use), modification and redistribution.
 * IRI normalization through a common dataset registry
