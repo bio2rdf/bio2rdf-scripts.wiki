@@ -10,9 +10,9 @@ The current release of Bio2RDF project, Bio2RDF Release 2, features:
 * [downloadable content](http://download.bio2rdf.org/) RDF files and full text-indexed Virtuoso triple stores
 
 **Bio2RDF Resources:**
-* [[Query Repository]]
 * [[RDFization Guide|https://github.com/bio2rdf/bio2rdf-scripts/wiki/RDFization-Guide-v1.1]]   
 * [[Discussion Forum|https://groups.google.com/forum/?fromgroups#!forum/bio2rdf]]
+* [[Query Repository]]
 * [[Bio2RDF Media]]
 * [[Cite Bio2RDF]]
 * [[Terms of use]]
