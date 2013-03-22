@@ -1,19 +1,18 @@
-[[Bio2RDF Release 2 Datasets|http://download.bio2rdf.org/release/2/index.html]]
+[Bio2RDF](http://bio2rdf.org) is an [open-source project](https://github.com/bio2rdf/) that uses Semantic Web technologies to build and provide the largest network of [Linked Data](http://linkeddata.org/) for the Life Sciences. Bio2RDF defines a set of [simple conventions](https://github.com/bio2rdf/bio2rdf-scripts/wiki/RDFization-Guide-v1.1) to create RDF(S) compatible Linked Data from a diverse set of heterogeneously formatted sources obtained from multiple data providers. 
 
-[[Bio2RDF Dataset Provenance|https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-Dataset-Provenance]]
+The current release of Bio2RDF project, Bio2RDF Release 2, features:
+* [19 updated datasets](http://download.bio2rdf.org/release/2/index.html)
+* [updated, MIT licensed scripts](https://github.com/bio2rdf/bio2rdf-scripts) available for any use (including commercial use), modification and redistribution.
+* IRI normalization through a common dataset registry
+* [dataset provenance](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-Dataset-Provenance) to inform a user of what version of data they are using and how it was generated.
+* [dataset statistics](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-dataset-metrics) to describe intra and inter dataset connectivity. 
+* public CORS-enabled SPARQL 1.1 endpoints for faceted search and federated SPARQL queries
+* [downloadable content](http://download.bio2rdf.org/) RDF files and full text-indexed Virtuoso triple stores
 
-[[Bio2RDF Dataset Statistics|https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-dataset-metrics]]
-
-[[Query Repository]]
-
-[[RDFization Guide|https://github.com/bio2rdf/bio2rdf-scripts/wiki/RDFization-Guide-v1.1]]   
-
-[[Source Code @ GitHub|https://github.com/bio2rdf]]
-
-[[Discussion Forum|https://groups.google.com/forum/?fromgroups#!forum/bio2rdf]]
-
-[[Bio2RDF Media]]
-
-[[Cite Bio2RDF]]
-
-[[Terms of use]]
+**Bio2RDF Resources:**
+* [[Query Repository]]
+* [[RDFization Guide|https://github.com/bio2rdf/bio2rdf-scripts/wiki/RDFization-Guide-v1.1]]   
+* [[Discussion Forum|https://groups.google.com/forum/?fromgroups#!forum/bio2rdf]]
+* [[Bio2RDF Media]]
+* [[Cite Bio2RDF]]
+* [[Terms of use]]
