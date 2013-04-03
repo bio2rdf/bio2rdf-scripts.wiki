@@ -6,7 +6,7 @@ Bio2RDF Release 2 (Jan 2013) Features:
 * IRI normalization through a common dataset registry
 * [dataset provenance](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-Dataset-Provenance) to inform a user of what version of data they are using and how it was generated.
 * [dataset statistics](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-dataset-metrics) to describe intra and inter dataset connectivity. 
-* [public CORS-enabled SPARQL 1.1 endpoints](http://download.bio2rdf.org/release/2/index.html) for faceted search and federated SPARQL queries
+* [public CORS-enabled SPARQL 1.1 endpoints](http://download.bio2rdf.org/release/2/release.html) for faceted search and federated SPARQL queries
 * [downloadable content](http://download.bio2rdf.org/) RDF files and full text-indexed Virtuoso triple stores
 
 **Bio2RDF Resources:**
