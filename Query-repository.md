@@ -31,13 +31,15 @@ WHERE {
 } # end where
 </pre></code>
 
+The following is an alternative version of the previous query that does not make use of rdfs:label to find 
+go terms that share the "protein catabolic process" (GO:0030163) term.
 
 <pre><code>
 SELECT ?go ?label count(distinct ?x)
 WHERE {
    { 
     ?go rdfs:label ?label .
-    FILTER (?go = &lt; http://bio2rdf.org/go:0030163&gt;)
+    FILTER (?go = &lt;http://bio2rdf.org/go:0030163&gt;)
     service &lt;http://biomodels.bio2rdf.org/sparql&gt; {
      ?x &lt;http://bio2rdf.org/biopax_vocabulary:identical-to&gt; ?go . 
      ?x a &lt;http://www.biopax.org/release/biopax-level3.owl#BiochemicalReaction&gt; .
