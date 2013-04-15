@@ -37,18 +37,18 @@ SELECT ?go ?label count(distinct ?x)
 WHERE {
    { 
     ?go rdfs:label ?label .
-    FILTER (?go = < http://bio2rdf.org/go:0030163 >)
-    service <http://biomodels.bio2rdf.org/sparql> {
-     ?x <http://bio2rdf.org/biopax_vocabulary:identical-to> ?go . 
-     ?x a <http://www.biopax.org/release/biopax-level3.owl#BiochemicalReaction> .
+    FILTER (?go = &lt; http://bio2rdf.org/go:0030163&gt;)
+    service &lt;http://biomodels.bio2rdf.org/sparql&gt; {
+     ?x &lt;http://bio2rdf.org/biopax_vocabulary:identical-to&gt; ?go . 
+     ?x a &lt;http://www.biopax.org/release/biopax-level3.owl#BiochemicalReaction&gt; .
     } 
 } UNION {
     ?go rdfs:label ?label .
     ?go rdfs:subClassOf ?tgo OPTION (TRANSITIVE) . 
-    FILTER (?tgo = <http://bio2rdf.org/go:0030163>)
-    service <http://biomodels.bio2rdf.org/sparql> {
-     ?x <http://bio2rdf.org/biopax_vocabulary:identical-to> ?go . 
-     ?x a <http://www.biopax.org/release/biopax-level3.owl#BiochemicalReaction> .
+    FILTER (?tgo = &lt;http://bio2rdf.org/go:0030163&gt;)
+    service &lt;http://biomodels.bio2rdf.org/sparql&gt; {
+     ?x &lt;http://bio2rdf.org/biopax_vocabulary:identical-to&gt; ?go . 
+     ?x a &lt;http://www.biopax.org/release/biopax-level3.owl#BiochemicalReaction&gt; .
     } 
    }
 } 
