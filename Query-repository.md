@@ -1,4 +1,5 @@
-1. <b>Reasoning over the Gene Ontology with the Biomodels database</b>
+
+### <b>Reasoning over the Gene Ontology with the Biomodels database</b>
 <p>the following query will count all the biochemical reactions in the biomodels database that are involved in "protein catabolic process". It works first by getting all the biochemical reactions labelled with that GO term (using the bioportal endpoint), and joining these results with all the biochemical reactions that are annotated with GO terms that are more specific than "protein catabolic process" </p>
 
 use SPARQLbin: http://sparqlbin.com/#862e8b4ded87331146c5fe89266b1e34
@@ -53,7 +54,7 @@ WHERE {
    }
 } 
 </code></pre>
-2.   <b>Evaluating the disparity between the amount of research and burden of disease</b>
+###  <b>Evaluating the disparity between the amount of research and burden of disease</b>
 
 <p>This SPARQL query utilizes 3 datasets: PubMed, GHO and LinkedCT (only PubMed belonging to Bio2RDF). This SPARQL query can be executed on this endpoint: http://db0.aksw.org:8895/sparql
 
