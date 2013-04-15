@@ -37,7 +37,7 @@ SELECT ?go ?label count(distinct ?x)
 WHERE {
    { 
     ?go rdfs:label ?label .
-    FILTER (?go =< http://bio2rdf.org/go:0030163 >)
+    FILTER (?go = < http://bio2rdf.org/go:0030163 >)
     service <http://biomodels.bio2rdf.org/sparql> {
      ?x <http://bio2rdf.org/biopax_vocabulary:identical-to> ?go . 
      ?x a <http://www.biopax.org/release/biopax-level3.owl#BiochemicalReaction> .
