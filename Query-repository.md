@@ -31,6 +31,28 @@ WHERE {
 } # end where
 </pre></code>
 
+
+<pre><code>
+SELECT ?go ?label count(distinct ?x)
+WHERE {
+   { 
+    ?go rdfs:label ?label .
+    FILTER (?go =<http://bio2rdf.org/go:0030163>)
+    service <http://biomodels.bio2rdf.org/sparql> {
+     ?x <http://bio2rdf.org/biopax_vocabulary:identical-to> ?go . 
+     ?x a <http://www.biopax.org/release/biopax-level3.owl#BiochemicalReaction> .
+    } 
+} UNION {
+    ?go rdfs:label ?label .
+    ?go rdfs:subClassOf ?tgo OPTION (TRANSITIVE) . 
+    FILTER (?tgo = <http://bio2rdf.org/go:0030163>)
+    service <http://biomodels.bio2rdf.org/sparql> {
+     ?x <http://bio2rdf.org/biopax_vocabulary:identical-to> ?go . 
+     ?x a <http://www.biopax.org/release/biopax-level3.owl#BiochemicalReaction> .
+    } 
+   }
+} 
+</code></pre>
 2.   <b>Evaluating the disparity between the amount of research and burden of disease</b>
 
 <p>This SPARQL query utilizes 3 datasets: PubMed, GHO and LinkedCT (only PubMed belonging to Bio2RDF). This SPARQL query can be executed on this endpoint: http://db0.aksw.org:8895/sparql
