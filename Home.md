@@ -16,3 +16,4 @@ Bio2RDF Release 2 (Jan 2013) Features:
 * [[Bio2RDF Media]]
 * [[Cite Bio2RDF]]
 * [[Terms of use]]
+* [[GitHub Workflow|https://github.com/bio2rdf/bio2rdf-scripts/wiki/Githubworkflow]]
