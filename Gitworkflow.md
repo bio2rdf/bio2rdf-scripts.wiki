@@ -37,7 +37,23 @@ This will check out a new branch locally with the descriptive title you gave it.
 
 ###Done and time to Merge with Bio2RDF Main
 
-So you have addressed an issue on Bio2RDF main, made the necessary changes, and now want to push back to the main repo from your forked version. The easiest way to do this is the github interface. Head to your repo and select pull request from the top. On the left will be the upstream repo and on the right is your repo. Select the branch,  from right, you wish to merge with upstream repo. Select the "master" branch from the upstream repo. Assign a person to do code review and select merge.
+So you have addressed an issue on Bio2RDF main, made the necessary changes, and now want to push back to the main repo from your forked version. First thing first be sure to have pushed your branch + changes to your forked repository:
+
+    git push origin name_of_branch
+
+ Now you can issue a pull request for that branch. The easiest way to do this is the github interface. Head to your repo and select pull request from the top. On the left will be the upstream repo and on the right is your repo. Select the branch,  from right, you wish to merge with upstream repo. Select the "master" branch from the upstream repo. Assign a person to do code review and select merge.
+
+At this point stop editing the branch! That is unless told to do so by the person doing the merge/code review. It becomes difficult to merge code when it changes while someone is doing a code review. Once the code is merge you can delete your branch via:
+    
+    #commit changes first
+    git checkout master
+    git branch -d name_of_branch
+   
+    # above deletes local branches
+    # below deletes remote branch 
+    git push origin :name_of_branch
+    
+
 
 ###Resolve issues
 
