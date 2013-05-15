@@ -39,6 +39,10 @@ This will check out a new branch locally with the descriptive title you gave it.
 
 So you have addressed an issue on Bio2RDF main, made the necessary changes, and now want to push back to the main repo from your forked version. The easiest way to do this is the github interface. Head to your repo and select pull request from the top. On the left will be the upstream repo and on the right is your repo. Select the branch,  from right, you wish to merge with upstream repo. Select the "master" branch from the upstream repo. Assign a person to do code review and select merge.
 
+###Resolve issues
+
+So you set out to solve a specific issue raised on the tracker. Now, having fixed the issue you want to resolve everything with your pull request. WHen you take out a pull request to merge with bio2rdf upstream simply add "fixes #number_of_issue_here" to automatically have the issue closed when the merge is accepted.
+
 ## Tips
 
 ####1 - Seeing the Branch name
