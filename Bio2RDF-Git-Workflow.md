@@ -64,9 +64,9 @@ At this point you can still make changes to the branch to fix any other bugs you
 
 ###Resolve issues
 
-So you set out to solve a specific issue raised on the tracker. Now, having fixed the issue you want to resolve everything with your pull request. WHen you take out a pull request to merge with bio2rdf upstream simply add "fixes #number_of_issue_here" to automatically have the issue closed when the merge is accepted.
+So you set out to solve a specific issue raised on the tracker. Now, having fixed the issue you want to resolve everything with your pull request. When you start a pull request to merge with bio2rdf upstream simply add "fixes #number_of_issue_here" to the description to automatically have the issue closed when the merge is accepted.
 
-## Tips
+## Useful Tips
 
 ####1 - Seeing the Branch name
 One tip that makes my life easier is to put a little code in my .bash_profile which tells me which branch I have checked out. This little snippet will only work if you are using Unix or Mac. If someone files a windows solution post below.
@@ -81,11 +81,6 @@ One tip that makes my life easier is to put a little code in my .bash_profile wh
 
 ####2 - Changing a Remote Name
 
-if for some reason you want to change your remote names:
+If for some reason you want to change your remote names:
 
 	git remote set-url origin git://new.url.here
-
-
-Cheers,
-
-D
