@@ -1,4 +1,4 @@
-#Git and and the Bio2rdf Project
+#Git and and the Bio2RDF Project
 
 This tutorial explains how to use Git to contribute to the Bio2RDF project. The Bio2RDF project takes advantage of "[forks](https://help.github.com/articles/fork-a-repo)" on GitHub to enable anyone to propose changes to the Open Source scripts and server code that is used to generate data and run our web application. In this model, each contributor maintains their own copy of the Bio2RDF repositories under their user account. Here you can make any changes you want, address issues in the [main repository](https://github.com/bio2rdf/bio2rdf-scripts), and work on new rdfizers. Once you have completed and tested your changes, you can open a Pull Request which starts a peer review to enable your changes to be merged into the main repository.
 
