@@ -49,19 +49,18 @@ So you have addressed an [issue on Bio2RDF Main](https://github.com/bio2rdf/bio2
 
     git push origin myfeature_local
 
-Now you can initiate a [Pull Request](https://help.github.com/articles/using-pull-requests) for that branch. When you browse to your fork on GitHub, you can click on the Pull Request button at the top. On the left will be the upstream repo and on the right is your repo. Select the branch,  from right, you wish to merge with upstream repo. Select the "master" branch from the upstream repo. Assign a person to do code review and select merge.
+Now you can initiate a [Pull Request](https://help.github.com/articles/using-pull-requests) for that branch. When you browse to your fork on GitHub, you can click on the Pull Request button at the top. On the left will be the upstream repo and on the right is your repo. Select the feature branch, from right, you wish to merge with upstream repo. Select the "master" branch from the upstream repo. Check that the changes are as you expect, and then enter a description of the changes in the textbox.
 
-At this point stop editing the branch! That is unless told to do so by the person doing the merge/code review. It becomes difficult to merge code when it changes while someone is doing a code review. Once the code is merge you can delete your branch via:
+You can notify a specific person to do code review while you are describing the changes by typing the "@" symbol in the text box and then entering the persons GitHub username and selecting it in the popup.
+
+At this point you can still make changes to the branch to fix any other bugs you find, but it may confuse the person doing the code review if you do this while they are doing the review! If the reviewer suggests changes then you can make the changes, commit them, and push them to your "origin", and the reviewer will then be able to comment on it again. Once the code is merged you can delete your branch via:
     
     #commit changes first
     git checkout master
+    # Delete the branch locally
     git branch -d name_of_branch
-   
-    # above deletes local branches
-    # below deletes remote branch 
+    # Delete the branch in your GitHub remote 
     git push origin :name_of_branch
-    
-
 
 ###Resolve issues
 
