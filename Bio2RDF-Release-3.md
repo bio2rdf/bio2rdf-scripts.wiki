@@ -48,3 +48,23 @@ Setting the file to write the triples to:
 ##Common Patterns
 
 Below are some common patterns for doing the basic tasks of setting up a script, downloading files, parsing a file type, and annotating records.
+
+
+###Generating the Release file
+
+```php
+$desc = $this->getBio2RDFDatasetDescription(
+       $this->getNamespace(),
+       "https://github.com/bio2rdf/bio2rdf-scripts/blob/master/affymetrix/affymetrix.php", 
+       $bio2rdf_download_files,
+       "http://affymetrix.com/",
+       array("use-share-modify","no-commercial"),
+       null, // license
+       parent::getParameterValue('download_url'),
+       parent::getDatasetVersion()
+     );
+
+$this->setWriteFile($odir.$this->getBio2RDFReleaseFile($this->getNamespace()));
+     $this->getWriteFile()->write($desc);
+     $this->getWriteFile()->close();
+```
