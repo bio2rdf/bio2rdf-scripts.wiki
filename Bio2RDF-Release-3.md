@@ -68,3 +68,11 @@ $this->setWriteFile($odir.$this->getBio2RDFReleaseFile($this->getNamespace()));
      $this->getWriteFile()->write($desc);
      $this->getWriteFile()->close();
 ```
+
+### Setting up Scripts
+
+### Parsing an XML File
+
+
+### Parsing a CSV File
+
