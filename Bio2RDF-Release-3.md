@@ -7,6 +7,8 @@ The Bio2RDF crew is working hard to bring about release 3 of the scripts this su
 
 The code below is the boiler plate for writing a script under the new Bio2RDF api.
 
+``` php
+<?php
 class NameOfSript extends Bio2RDFizer
 {
   function __construct($argv) {
@@ -22,3 +24,19 @@ class NameOfSript extends Bio2RDFizer
 }
 $a = new BioRDFApp($argv);
 ?>
+```
+
+Once you get the boiler plate copied its time to start the setup. This means getting and setting in and out directories and files to read and write too.
+
+Getting a parameter:
+
+    `$param = parent::getParameterValue('parameter');`
+
+Setting a read file:
+
+    `$file = parent::setReadFile('filename');`
+
+Setting the file to write the triples to:
+
+    `$outfile = parent::setWriteFile("path to file",true|false); here the boolean is to set if the flag will be compressed or not`
+
