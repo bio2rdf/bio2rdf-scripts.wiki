@@ -1,6 +1,4 @@
-version 1.1
-
-(in progress bio2rdf v3 guidelines - http://tinyurl.com/bio2rdf-guidelines)
+version 1.1 (in progress [[v3 guidelines | http://tinyurl.com/bio2rdf-guidelines]])
 
 The linked data that forms part of '''Bio2RDF''' ascribes a to simple set of modeling patterns that permit our different [[datasets|http://www.freebase.com/view/base/bio2rdf/views/dataset]] to syntactically interoperate. The ''best practices'' here presented have been inspired by the [[Banff Manifesto|https://sourceforge.net/apps/mediawiki/bio2rdf/index.php?title=Banff_Manifesto]], Tim Berner-Lee's [[design principles | http://www.w3.org/DesignIssues/LinkedData.html]] and the collective experience of our community. This document provides a simple set of guidelines to guide ''Bio2RDF'' users and contributors in the creation and querying of our data.
 
