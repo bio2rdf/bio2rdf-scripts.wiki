@@ -1,5 +1,6 @@
-<li>Alison Callahan, José Cruz-Toledo and Michel Dumontier. Ontology-Based Querying with Bio2RDF’s Linked Open Data. 2013. Journal of Biomedical Semantics. Apr 15;4 Suppl 1:S1. doi: 10.1186/2041-1480-4-S1-S1. [pmid:23735196] (http://www.ncbi.nlm.nih.gov/pubmed/23735196)
+<li>Alison Callahan, Jose Cruz-Toledo, Peter Ansell, Michel Dumontier: Bio2RDF Release 2: Improved Coverage, Interoperability and Provenance of Life Science Linked Data. ESWC 2013: 200-212. [doi:10.1007/978-3-642-38288-8_14] (http://link.springer.com/chapter/10.1007/978-3-642-38288-8_14)
 
+<li>Alison Callahan, José Cruz-Toledo and Michel Dumontier. Ontology-Based Querying with Bio2RDF’s Linked Open Data. 2013. Journal of Biomedical Semantics. Apr 15;4 Suppl 1:S1. doi: 10.1186/2041-1480-4-S1-S1. [pmid:23735196] (http://www.ncbi.nlm.nih.gov/pubmed/23735196)
 
 <li>Alison Callahan, Jose Cruz-Toledo, Peter Ansell, Dana Klassen, Giovanni Tumarello and Michel Dumontier
 [Improved dataset coverage and interoperability with Bio2RDF Release 2](http://ceur-ws.org/Vol-952/paper_18.pdf). SWAT4LS Workshop. November 30, 2012. Paris, France.
