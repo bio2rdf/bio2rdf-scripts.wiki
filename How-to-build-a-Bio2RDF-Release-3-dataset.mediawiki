@@ -28,10 +28,17 @@ Receiving objects: 100% (4464/4464), 22.08 MiB | 1.23 MiB/s, done.
 Resolving deltas: 100% (2056/2056), done.
 Checking connectivity... done</pre>
 
-Now you will have a directory named '''bio2rdf-scripts''' containing only the scripts that belong to Release 3.
+Now you will have a directory named '''bio2rdf-scripts''' containing only the scripts that belong to Release 3. Make sure that you make note of the path where the bio2rdf-scripts directory was created. You will need it in the next step.
 
 == Clone the php-lib repository ==
-'''Bio2RDF Release 3''' scripts depend on some external libraries that must be cloned and placed on a sibling directory to your bio2rdf-scripts repo cloned in the previous step.  
+'''Bio2RDF Release 3''' scripts depend on some external libraries that must be cloned and placed on a sibling directory to your bio2rdf-scripts repo cloned in the previous step. So go into the parent directory of bio2rdf-scripts and run the following command:
+
+<code> </code>  
+
+
+== Setup the input and output directories ==
+In this step you will need to create a directory where the source documents will be downloaded to by the Bio2RDF Release 3 script. You will also need to create a directory where the RDFized files will be located. 
+
 
 
 == How to run a Bio2RDF R3 rdfizer script ==
