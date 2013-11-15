@@ -1,0 +1,1 @@
+In this short guide we will explain how to build a '''Bio2RDF''' release 3 dataset ( [[release 3 guidelines | http://tinyurl.com/bio2rdf-guidelines]]). First I will cover the requirements and show you some examples. 
