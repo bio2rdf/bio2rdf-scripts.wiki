@@ -20,13 +20,13 @@ To get an updated version of the '''Bio2RDF Release 3''' scripts you can directl
 
 This command will output something that is similar to: 
 
-<code>Cloning into 'bio2rdf-scripts'...
+<pre>Cloning into 'bio2rdf-scripts'...
 remote: Counting objects: 4464, done.
 remote: Compressing objects: 100% (1995/1995), done.
 remote: Total 4464 (delta 2056), reused 4312 (delta 1916)
 Receiving objects: 100% (4464/4464), 22.08 MiB | 1.23 MiB/s, done.
 Resolving deltas: 100% (2056/2056), done.
-Checking connectivity... done</code>
+Checking connectivity... done</pre>
 
 Now you will have a directory named '''bio2rdf-scripts''' containing only the scripts that belong to Release 3.
 
