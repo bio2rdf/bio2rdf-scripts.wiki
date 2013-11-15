@@ -2,9 +2,16 @@ This guide will explain how to build a '''Bio2RDF Release 3''' dataset ( [[guide
 
 
 == Check your version of PHP ==
+The correct functioning of any of the '''Bio2RDF Release 3''' scripts depend on having PHP 5.2 or above installed and accessible to your user's PATH. 
+
+=== Windows 7 ===
 Morbi suscipit, enim lacinia pharetra mollis, tellus quam malesuada magna, eu iaculis est quam ut massa. In hac habitasse platea dictumst. Nullam sagittis, risus eu tincidunt sodales, magna nisi tempor justo, quis dictum est dui in turpis. Aliquam id molestie nisi. Ut pharetra facilisis nulla. Quisque facilisis, est id adipiscing accumsan, arcu felis tempor orci, vel varius dui mauris ac velit. Nullam sit amet congue arcu, nec interdum nisi.
 Morbi suscipit, enim lacinia pharetra mollis, tellus quam malesuada magna, eu iaculis est quam ut massa. In hac habitasse platea dictumst. Nullam sagittis, risus eu tincidunt sodales, magna nisi tempor justo, quis dictum est dui in turpis. Aliquam id molestie nisi. Ut pharetra facilisis nulla. Quisque facilisis, est id adipiscing accumsan, arcu felis tempor orci, vel varius dui mauris ac velit. Nullam sit amet congue arcu, nec interdum nisi.
 
+=== Mac OSX ===
+hac habitasse platea dictumst. Nullam sagittis, risus eu tincidunt sodales, magna nisi tempor justo, quis dictum est dui in turpis. Aliquam id molestie nisi. Ut pharetra facilisis nulla. Quisque facilisis, est id adipiscing accumsan, arcu felis tempor orci, vel varius dui mauris ac velit. Nullam sit amet congue arcu, nec interdum nisi.
+===Linux ===
+hac habitasse platea dictumst. Nullam sagittis, risus eu tincidunt sodales, magna nisi tempor justo, quis dictum est dui in turpis. Aliquam id molestie nisi. Ut pharetra facilisis nulla. Quisque facilisis, est id adipiscing accumsan, arcu felis tempor orci, vel varius dui mauris ac velit. Nullam sit amet congue arcu, nec interdum nisi.
 == Clone the php-lib repository ==
 Morbi suscipit, enim lacinia pharetra mollis, tellus quam malesuada magna, eu iaculis est quam ut massa. In hac habitasse platea dictumst. Nullam sagittis, risus eu tincidunt sodales, magna nisi tempor justo, quis dictum est dui in turpis. Aliquam id molestie nisi. Ut pharetra facilisis nulla. Quisque facilisis, est id adipiscing accumsan, arcu felis tempor orci, vel varius dui mauris ac velit. Nullam sit amet congue arcu, nec interdum nisi.Morbi suscipit, enim lacinia pharetra mollis, tellus quam malesuada magna, eu iaculis est quam ut massa. In hac habitasse platea dictumst. Nullam sagittis, risus eu tincidunt sodales, magna nisi tempor justo, quis dictum est dui in turpis. Aliquam id molestie nisi. Ut pharetra facilisis nulla. Quisque facilisis, est id adipiscing accumsan, arcu felis tempor orci, vel varius dui mauris ac velit. Nullam sit amet congue arcu, nec interdum nisi.
 
