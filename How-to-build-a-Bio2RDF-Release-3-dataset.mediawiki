@@ -16,7 +16,9 @@ hac habitasse platea dictumst. Nullam sagittis, risus eu tincidunt sodales, magn
 == Get the latest Bio2RDF Release 3 scripts ==
 To get an updated version of the '''Bio2RDF Release 3''' scripts you can directly clone the [[Release 3| https://github.com/bio2rdf/bio2rdf-scripts/tree/release3]]  branch from our GitHub repository by executing the following command:
 
-<code>git clone -b release3 --single-branch https://github.com/bio2rdf/bio2rdf-scripts.git</code>
+<pre>
+git clone -b release3 --single-branch https://github.com/bio2rdf/bio2rdf-scripts.git
+</pre>
 
 This command will output something that is similar to: 
 
@@ -28,7 +30,7 @@ Receiving objects: 100% (4464/4464), 22.08 MiB | 1.23 MiB/s, done.
 Resolving deltas: 100% (2056/2056), done.
 Checking connectivity... done</pre>
 
-Now you will have a directory named '''bio2rdf-scripts''' containing only the scripts that belong to Release 3. Make sure that you make note of the path where the bio2rdf-scripts directory was created. You will need it in the next step.
+Now you will have a directory named '''bio2rdf-scripts''' containing only the scripts that belong to Release 3. For this tutorial we will . You will need it in the next step.
 
 == Clone the php-lib repository ==
 '''Bio2RDF Release 3''' scripts depend on some external libraries that must be cloned and placed on a sibling directory to your bio2rdf-scripts repo cloned in the previous step. So go into the parent directory of bio2rdf-scripts and run the following command:
