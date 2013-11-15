@@ -1,1 +1,3 @@
-In this short guide we will explain how to build a '''Bio2RDF''' release 3 dataset ( [[release 3 guidelines | http://tinyurl.com/bio2rdf-guidelines]]). First I will cover the requirements and show you some examples. 
+In this short guide we will explain how to build a '''Bio2RDF Release 3''' dataset ( [[guidelines | http://tinyurl.com/bio2rdf-guidelines]]). 
+
+This guide will assume that you have working experience in creating RDF documents programatically and are familiar with the basics of Git and GitHub. If this describes you, then read on!
