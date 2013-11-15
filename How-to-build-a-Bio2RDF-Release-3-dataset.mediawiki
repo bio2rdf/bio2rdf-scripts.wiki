@@ -13,8 +13,8 @@ hac habitasse platea dictumst. Nullam sagittis, risus eu tincidunt sodales, magn
 ===Linux ===
 hac habitasse platea dictumst. Nullam sagittis, risus eu tincidunt sodales, magna nisi tempor justo, quis dictum est dui in turpis. Aliquam id molestie nisi. Ut pharetra facilisis nulla. Quisque facilisis, est id adipiscing accumsan, arcu felis tempor orci, vel varius dui mauris ac velit. Nullam sit amet congue arcu, nec interdum nisi.
 
-== Get an updated version of the Bio2RDF Release 3 scripts ==
-To get an updated version of the '''Bio2RDF Release 3''' scripts you can directly clone the release 3 branch from our GitHub repository by executing the following command:
+== Get the latest Bio2RDF Release 3 scripts ==
+To get an updated version of the '''Bio2RDF Release 3''' scripts you can directly clone the [[Release 3| https://github.com/bio2rdf/bio2rdf-scripts/tree/release3]]  branch from our GitHub repository by executing the following command:
 
 <code>git clone -b release3 --single-branch https://github.com/bio2rdf/bio2rdf-scripts.git</code>
 
