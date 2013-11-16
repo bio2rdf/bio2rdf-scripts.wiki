@@ -62,5 +62,4 @@ If for example you wish to run the MeSh parser:
 php runparser.php parser=mesh download=true files=all indir=/path/to/data/download/mesh/  outdir=/path/to/data/rdf/mesh/
 </pre>
 Replace <code>/path/to</code> with the corresponding path to your <code>data/download</code> directory
-
 The resulting RDF files will be stored in the <code>/path/to/data/rdf/mesh</code> directory
