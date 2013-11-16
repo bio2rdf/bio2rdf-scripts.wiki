@@ -1,8 +1,13 @@
 This guide will explain how you can create your own local version of any of the '''Bio2RDF Release 3''' scripts through some worked examples. For this guide, you will need to be familiar with the basics of Git and GitHub as well as running programs from your command line . If this describes you, then read on!
 
 
-Requirements
-PHP 5.2 or above installed and accessible to your user's PATH.
+# Requirements
+* PHP 5.2 or above installed and accessible to your user's PATH
+* Install the php5-cli package using apt:
+  <code>
+  $ sudo apt-get install php5-cli
+  </code>
+
 
 === Windows 7 ===
 Morbi suscipit, enim lacinia pharetra mollis, tellus quam malesuada magna, eu iaculis est quam ut massa. In 
