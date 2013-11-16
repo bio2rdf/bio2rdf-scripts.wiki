@@ -7,6 +7,16 @@ This guide will explain how you can create your own local version of any of the 
   <pre>
   git clone -b bio2rdfapi --single-branch https://github.com/micheldumontier/php-lib.git
   </pre>
+  This command results in:
+  <pre>
+  Cloning into 'php-lib'...
+remote: Counting objects: 689, done.
+remote: Compressing objects: 100% (327/327), done.
+remote: Total 689 (delta 397), reused 649 (delta 360)
+Receiving objects: 100% (689/689), 176.23 KiB | 0 bytes/s, done.
+Resolving deltas: 100% (397/397), done.
+Checking connectivity... done
+  </pre>
 * A local copy of the [[Bio2RDF R3 scripts|https://github.com/bio2rdf/bio2rdf-scripts/tree/release3]] branch:
   <pre>
   git clone -b release3 --single-branch git clone -b release3 --single-branch https://github.com/bio2rdf/bio2rdf-scripts.git
