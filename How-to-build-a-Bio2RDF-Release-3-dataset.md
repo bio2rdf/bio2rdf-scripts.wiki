@@ -3,17 +3,17 @@ This guide will explain how you can create your own local version of any of the 
 
 # Requirements
 * PHP 5.2 or above installed and accessible to your user's PATH
-* A local copy of php-lib's bio2rdfapi branch:
+* A local copy of [[php-lib's|https://github.com/micheldumontier/php-lib]] bio2rdfapi branch:
   <pre>
   git clone -b bio2rdfapi --single-branch https://github.com/micheldumontier/php-lib.git
   </pre>
-* Create the following directory structure:
+* Create the following directory structure somewhere in your computer
   <pre>
   data
     ├── download
     └── rdf
   </pre>
-  make sure that your user has read and write privileges to these directories and sub-directories
+  Ensure that your user has read and write privileges to these directories and sub-directories.
 
 == Setting up  ==
 Bio2RDF scripts In this step you will need to create a directory where the source documents will be downloaded to by the Bio2RDF Release 3 script. You will also need to create a directory where the RDFized files will be located. 
