@@ -1,20 +1,24 @@
-This guide will explain how to build a '''Bio2RDF Release 3''' dataset ( [[guidelines | http://tinyurl.com/bio2rdf-guidelines]]) through some worked examples. I will assume that you have working experience in creating RDF documents programatically and are familiar with the basics of Git and GitHub. If this describes you, then read on!
+This guide will explain how you can create your own local version of any of the '''Bio2RDF Release 3''' scripts through some worked examples. For this guide, you will need to be familiar with the basics of Git and GitHub as well as running programs from your command line . If this describes you, then read on!
 
 
-== Check that you have PHP 5 installed==
-The correct functioning of any of the '''Bio2RDF Release 3''' scripts depends on having PHP 5.2 or above installed and accessible to your user's PATH. Depending on your OS you might need to do some additional steps
+== Requirements ==
+You will need PHP 5.2 or above installed and accessible to your user's PATH. Here we have some basic instructions and links
 
 === Windows 7 ===
-Morbi suscipit, enim lacinia pharetra mollis, tellus quam malesuada magna, eu iaculis est quam ut massa. In hac habitasse platea dictumst. Nullam sagittis, risus eu tincidunt sodales, magna nisi tempor justo, quis dictum est dui in turpis. Aliquam id molestie nisi. Ut pharetra facilisis nulla. Quisque facilisis, est id adipiscing accumsan, arcu felis tempor orci, vel varius dui mauris ac velit. Nullam sit amet congue arcu, nec interdum nisi.
-Morbi suscipit, enim lacinia pharetra mollis, tellus quam malesuada magna, eu iaculis est quam ut massa. In hac habitasse platea dictumst. Nullam sagittis, risus eu tincidunt sodales, magna nisi tempor justo, quis dictum est dui in turpis. Aliquam id molestie nisi. Ut pharetra facilisis nulla. Quisque facilisis, est id adipiscing accumsan, arcu felis tempor orci, vel varius dui mauris ac velit. Nullam sit amet congue arcu, nec interdum nisi.
+Morbi suscipit, enim lacinia pharetra mollis, tellus quam malesuada magna, eu iaculis est quam ut massa. In 
 
 === Mac OSX ===
-hac habitasse platea dictumst. Nullam sagittis, risus eu tincidunt sodales, magna nisi tempor justo, quis dictum est dui in turpis. Aliquam id molestie nisi. Ut pharetra facilisis nulla. Quisque facilisis, est id adipiscing accumsan, arcu felis tempor orci, vel varius dui mauris ac velit. Nullam sit amet congue arcu, nec interdum nisi.
-===Linux ===
-hac habitasse platea dictumst. Nullam sagittis, risus eu tincidunt sodales, magna nisi tempor justo, quis dictum est dui in turpis. Aliquam id molestie nisi. Ut pharetra facilisis nulla. Quisque facilisis, est id adipiscing accumsan, arcu felis tempor orci, vel varius dui mauris ac velit. Nullam sit amet congue arcu, nec interdum nisi.
+hac habitasse platea dictumst. Nullam sagittis, risus eu tincidunt sodales, magna nisi tempor justo, quis 
 
-== Get the latest Bio2RDF Release 3 scripts ==
-To get an updated version of the '''Bio2RDF Release 3''' scripts you can directly clone the [[Release 3| https://github.com/bio2rdf/bio2rdf-scripts/tree/release3]]  branch from our GitHub repository by executing the following command:
+=== Ubuntu/Debian ===
+Install the php5-cli package using apt:
+<code>
+$ sudo apt-get install php5-cli
+</code>
+ 
+
+== Download Bio2RDF R3 Scripts ==
+Get the most up to date version of '''Bio2RDF Release 3''' scripts by cloning the [[Release 3| https://github.com/bio2rdf/bio2rdf-scripts/tree/release3]]  branch from our GitHub:
 
 <pre>
 git clone -b release3 --single-branch https://github.com/bio2rdf/bio2rdf-scripts.git
@@ -37,9 +41,6 @@ Now you will have a directory named '''bio2rdf-scripts''' containing only the sc
 
 <code> </code>  
 
-
-== Setup the input and output directories ==
-In this step you will need to create a directory where the source documents will be downloaded to by the Bio2RDF Release 3 script. You will also need to create a directory where the RDFized files will be located. 
 
 
 
