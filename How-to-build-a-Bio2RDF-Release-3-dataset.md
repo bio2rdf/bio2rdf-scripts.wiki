@@ -1,8 +1,8 @@
 This guide will explain how you can create your own local version of any of the '''Bio2RDF Release 3''' scripts through some worked examples. For this guide, you will need to be familiar with the basics of Git and GitHub as well as running programs from your command line . If this describes you, then read on!
 
 
-== Requirements ==
-You will need PHP 5.2 or above installed and accessible to your user's PATH. Here we have some basic instructions and links
+Requirements
+PHP 5.2 or above installed and accessible to your user's PATH.
 
 === Windows 7 ===
 Morbi suscipit, enim lacinia pharetra mollis, tellus quam malesuada magna, eu iaculis est quam ut massa. In 
@@ -16,6 +16,10 @@ Install the php5-cli package using apt:
 <code>
 $ sudo apt-get install php5-cli
 </code>
+
+== Setting up  ==
+Bio2RDF scripts In this step you will need to create a directory where the source documents will be downloaded to by the Bio2RDF Release 3 script. You will also need to create a directory where the RDFized files will be located. 
+
 
 == Download Bio2RDF R3 Scripts ==
 Get the most up to date version of '''Bio2RDF Release 3''' scripts by cloning the [[Release 3| https://github.com/bio2rdf/bio2rdf-scripts/tree/release3]]  branch from our GitHub:
