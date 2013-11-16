@@ -63,7 +63,7 @@ Usage: php runparser.php
 
 If for example you wish to run the MeSh parser. You would run the following command:
 <pre>
-php runparser.php parser=mesh download=true files=all indir=/path/to/data/download/mesh/ 
+php runparser.php parser=mesh download=true files=all indir=/path/to/data/download/mesh/  outdir=/path/to/data/rdf/mesh/
 </pre>
 Replace <code>/path/to</code> with the corresponding path to your <code>data/download</code> directory
 
