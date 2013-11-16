@@ -19,7 +19,7 @@ Checking connectivity... done
   </pre>
 * A local copy of the [[Bio2RDF R3 scripts|https://github.com/bio2rdf/bio2rdf-scripts/tree/release3]] branch:
   <pre>
-  git clone -b release3 --single-branch git clone -b release3 --single-branch https://github.com/bio2rdf/bio2rdf-scripts.git
+  git clone -b release3 --single-branch https://github.com/bio2rdf/bio2rdf-scripts.git
   </pre>
   This command should have produced something similar to the following:
   <pre>
