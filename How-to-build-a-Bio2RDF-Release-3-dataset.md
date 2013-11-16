@@ -1,13 +1,15 @@
-This guide will explain how you can create your own local version of any of the '''Bio2RDF Release 3''' scripts through some worked examples. For this guide, you will need to be familiar with the basics of Git and GitHub as well as running programs from your command line . If this describes you, then read on!
+This guide will explain how you can create your own local version of any of the **Bio2RDF Release 3** scripts through some worked examples. For this guide, you will need to be familiar with the basics of Git and GitHub as well as running programs from your command line . If this describes you, then read on!
 
 
 # Requirements
 * PHP 5.2 or above installed and accessible to your user's PATH
-* A local copy of [[php-lib's|https://github.com/micheldumontier/php-lib]] bio2rdfapi branch:
+* A local copy of [[php-lib's|https://github.com/micheldumontier/php-lib]] [[bio2rdfapi|https://github.com/micheldumontier/php-lib/tree/bio2rdfapi]] branch:
   <pre>
   git clone -b bio2rdfapi --single-branch https://github.com/micheldumontier/php-lib.git
   </pre>
-* Bio2RDF scripts require read and write access to local directories to store the source (input) and RDFized (output) files. Prepare the following directory structure somewhere in your computer
+* A local copy of the [[Bio2RDF R3 scripts|https://github.com/bio2rdf/bio2rdf-scripts/tree/release3]] branch:
+
+* Bio2RDF scripts require **read and write access** to local directories to store the source (input) and RDFized (output) files. Prepare the following directory structure somewhere in your computer
   <pre>
   data
     ├── download
