@@ -41,3 +41,27 @@ Checking connectivity... done
 
 
 ##Running Bio2RDF scripts
+You can run any of the **Bio2RDF R3 scripts** using <code>runparser.php</code> which should be inside your bio2rdf-scripts directory. Every Bio2RDF script may have a different set parameters to run them properly. For example:
+<pre>
+php runparser.php parser=pharmgkb
+</pre>
+The list of requirements for the pharmgkb parser are displayed: 
+<pre>
+Usage: php runparser.php
+  Allowed or mandatory (*) parameters and their restricted and default values.
+  Use a comma to separate multiple values.
+  *files=all|drugs|genes|diseases|relationships|rsid|variant_annotations|offsides|twosides
+    description: all or comma-separated list of files to process
+    default=all
+  download_url=
+    default=http://www.pharmgkb.org/commonFileDownload.action?filename=
+  indir=
+    description: directory to download into and/or parse from
+    default=/data/download/pharmgkb/
+...
+</pre>
+
+
+###PharmGKB
+To create this RDF you 
+###OMIM
