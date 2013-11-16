@@ -60,8 +60,7 @@ Usage: php runparser.php
     default=/data/download/pharmgkb/
 ...
 </pre>
-The following comma
-
-###PharmGKB
+The following commands will exemplify how to execute a Bio2RDF R3 script
+**CTD**: <code>php runparser.php parser=ctd download=true files=all</code>
 To create this RDF you 
 ###OMIM
