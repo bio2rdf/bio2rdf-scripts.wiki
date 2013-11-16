@@ -9,7 +9,17 @@ This guide will explain how you can create your own local version of any of the 
   </pre>
 * A local copy of the [[Bio2RDF R3 scripts|https://github.com/bio2rdf/bio2rdf-scripts/tree/release3]] branch:
   <pre>
-  git clone -b release3 --single-branch https://github.com/bio2rdf-scripts/bio2rdf-scripts.git
+  git clone -b release3 --single-branch git clone -b release3 --single-branch https://github.com/bio2rdf/bio2rdf-scripts.git
+  </pre>
+  This command should have produced something similar to the following:
+  <pre>
+  Cloning into 'bio2rdf-scripts'...
+remote: Counting objects: 4464, done.
+remote: Compressing objects: 100% (1995/1995), done.
+remote: Total 4464 (delta 2056), reused 4312 (delta 1916)
+Receiving objects: 100% (4464/4464), 22.08 MiB | 1.02 MiB/s, done.
+Resolving deltas: 100% (2056/2056), done.
+Checking connectivity... done
   </pre>
 * Bio2RDF scripts require **read and write access** to local directories to store the source (input) and RDFized (output) files. Prepare the following directory structure somewhere in your computer
   <pre>
