@@ -45,7 +45,7 @@ You can run any of the **Bio2RDF R3 scripts** using <code>runparser.php</code> w
 <pre>
 php runparser.php parser=pharmgkb
 </pre>
-The list of requirements for the pharmgkb parser are displayed: 
+Will display list of required parameters for the pharmgkb parser: 
 <pre>
 Usage: php runparser.php
   Allowed or mandatory (*) parameters and their restricted and default values.
@@ -60,7 +60,7 @@ Usage: php runparser.php
     default=/data/download/pharmgkb/
 ...
 </pre>
-
+The following comma
 
 ###PharmGKB
 To create this RDF you 
