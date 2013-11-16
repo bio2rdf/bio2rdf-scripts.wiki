@@ -3,24 +3,10 @@ This guide will explain how you can create your own local version of any of the 
 
 # Requirements
 * PHP 5.2 or above installed and accessible to your user's PATH
-* Install the php5-cli package using apt:
+* A local copy of php-lib's bio2rdfapi branch:
   <pre>
-  $ sudo apt-get install php5-cli
+  git clone -b bio2rdfapi --single-branch https://github.com/micheldumontier/php-lib.git
   </pre>
-
-
-=== Windows 7 ===
-Morbi suscipit, enim lacinia pharetra mollis, tellus quam malesuada magna, eu iaculis est quam ut massa. In 
-
-=== Mac OSX ===
-hac habitasse platea dictumst. Nullam sagittis, risus eu tincidunt sodales, magna nisi tempor justo, quis 
-
-=== Ubuntu/Debian ===
-Install the php5-cli package using apt:
-
-<code>
-$ sudo apt-get install php5-cli
-</code>
 
 == Setting up  ==
 Bio2RDF scripts In this step you will need to create a directory where the source documents will be downloaded to by the Bio2RDF Release 3 script. You will also need to create a directory where the RDFized files will be located. 
