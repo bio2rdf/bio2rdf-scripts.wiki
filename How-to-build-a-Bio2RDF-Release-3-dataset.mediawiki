@@ -12,10 +12,10 @@ hac habitasse platea dictumst. Nullam sagittis, risus eu tincidunt sodales, magn
 
 === Ubuntu/Debian ===
 Install the php5-cli package using apt:
+
 <code>
 $ sudo apt-get install php5-cli
 </code>
- 
 
 == Download Bio2RDF R3 Scripts ==
 Get the most up to date version of '''Bio2RDF Release 3''' scripts by cloning the [[Release 3| https://github.com/bio2rdf/bio2rdf-scripts/tree/release3]]  branch from our GitHub:
