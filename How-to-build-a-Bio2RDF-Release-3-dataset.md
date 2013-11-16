@@ -4,9 +4,9 @@ This guide will explain how you can create your own local version of any of the 
 # Requirements
 * PHP 5.2 or above installed and accessible to your user's PATH
 * Install the php5-cli package using apt:
-  <code>
+  <pre>
   $ sudo apt-get install php5-cli
-  </code>
+  </pre>
 
 
 === Windows 7 ===
