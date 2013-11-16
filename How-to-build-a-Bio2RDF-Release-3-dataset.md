@@ -7,12 +7,13 @@ This guide will explain how you can create your own local version of any of the 
   <pre>
   git clone -b bio2rdfapi --single-branch https://github.com/micheldumontier/php-lib.git
   </pre>
-* Create
+* Create the following directory structure:
   <pre>
   data
     ├── download
     └── rdf
   </pre>
+  make sure that your user has read and write privileges to these directories and sub-directories
 
 == Setting up  ==
 Bio2RDF scripts In this step you will need to create a directory where the source documents will be downloaded to by the Bio2RDF Release 3 script. You will also need to create a directory where the RDFized files will be located. 
