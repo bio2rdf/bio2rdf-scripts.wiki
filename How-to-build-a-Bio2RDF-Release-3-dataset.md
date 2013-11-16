@@ -8,7 +8,9 @@ This guide will explain how you can create your own local version of any of the 
   git clone -b bio2rdfapi --single-branch https://github.com/micheldumontier/php-lib.git
   </pre>
 * A local copy of the [[Bio2RDF R3 scripts|https://github.com/bio2rdf/bio2rdf-scripts/tree/release3]] branch:
-
+  <pre>
+  git clone -b release3 --single-branch https://github.com/bio2rdf-scripts/bio2rdf-scripts.git
+  </pre>
 * Bio2RDF scripts require **read and write access** to local directories to store the source (input) and RDFized (output) files. Prepare the following directory structure somewhere in your computer
   <pre>
   data
