@@ -10,7 +10,8 @@ Bio2RDF Release 2 (Jan 2013) Features:
 * [downloadable content](http://download.bio2rdf.org/) RDF files and full text-indexed Virtuoso triple stores
 
 **Bio2RDF Resources:**
-* [[RDFization Guide|https://github.com/bio2rdf/bio2rdf-scripts/wiki/RDFization-Guide]]   
+* [[RDFization Guide|https://github.com/bio2rdf/bio2rdf-scripts/wiki/RDFization-Guide]] 
+* [[How to build a Bio2RDF Release 3 dataset|https://github.com/bio2rdf/bio2rdf-scripts/wiki/How-to-build-a-Bio2RDF-Release-3-dataset]]  
 * [[Discussion Forum|https://groups.google.com/forum/?fromgroups#!forum/bio2rdf]]
 * [[Query Repository]]
 * [[Bio2RDF Media]]
