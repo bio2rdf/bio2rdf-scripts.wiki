@@ -68,7 +68,7 @@ PREFIX eg: <http://example.com/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX ct: <http://data.linkedct.org/resource/linkedct/>
 PREFIX gho: <http://ghodata/>
-PREFIX redd: <http://redd.aksw.org:>
+PREFIX redd: <http://redd.aksw.org/>
 SELECT count(distinct(?publication)) AS ?no_of_publications count(?deaths) AS ?no_of_deaths
 WHERE {
 ?item a qb:Observation ;
