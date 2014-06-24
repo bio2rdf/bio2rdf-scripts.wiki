@@ -2,7 +2,7 @@
 
 For each Bio2RDF Release 3 Dataset, we compute summary statistics using SPARQL queries over the SPARQL endpoint with our [script](https://github.com/bio2rdf/bio2rdf-scripts/blob/release3/statistics/endpoint-statistics.php). You can browse the dataset descriptions and their statistics (e.g. [Clinicaltrials](http://download.bio2rdf.org/release/3/clinicaltrials/clinicaltrials.html)) from the [Release 3 Datasets]( http://download.bio2rdf.org/release/3/release.html). 
 
-We use a combination of the [VOID vocabulary](http://www.w3.org/TR/void/) with our own custom vocabulary (described here). Each dataset is associated with its statistics using void:subset. Each statistics is typed using our custom vocabulary and has additional structure to describe its contents.  We use YASGUI to execute the SPARQL queries [e.g. [example](http://bit.ly/TejlOm)]
+We use a combination of the [VOID vocabulary](http://www.w3.org/TR/void/) with our own custom vocabulary (described here). Each dataset is associated with its statistics using void:subset. Each statistics is typed using our custom vocabulary and has additional structure to describe its contents.  We use YASGUI to execute the SPARQL queries [e.g. [# triples for clinicaltrials](http://bit.ly/VjFvRd)]
 
 ```
  PREFIX void: <http://rdfs.org/ns/void#>
