@@ -6,8 +6,8 @@
 * more complete [dataset statistics](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-Release-3-Summary-Statistics)
 * hundreds of bug fixes to improve overall representation of datasets.
 * every URI is typed as an instance of an owl:Class, owl:ObjectProperty, or owl:DatatypeProperty, as well as typed as an instance of a Resource in the dataset and linked to a description from the Life Science Registry (LSR)
-* CORS-enabled SPARQL 1.1 endpoints using Virtuoso 7.1.0
-* and as always, provenance and [downloadable content](http://download.bio2rdf.org/release/3/): 
+* CORS-enabled, text indexed, SPARQL 1.1 endpoints using Virtuoso 7.1.0
+* and as always, [open source scripts](https://github.com/bio2rdf/bio2rdf-scripts) and [downloadable content](http://download.bio2rdf.org/release/3/): 
 
 Bio2RDF Release 2 (Jan 2013) Features:
 * 1 billion triples across [19 datasets](http://download.bio2rdf.org/release/2/release.html)
