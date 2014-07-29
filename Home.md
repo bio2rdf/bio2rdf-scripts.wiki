@@ -2,8 +2,8 @@
 
 **Bio2RDF Release 3 (July 2014) Release Notes:**
 * ~11 billion triples across [35 datasets](http://download.bio2rdf.org/release/3/release.html)
- ** new datasets include: clinicaltrials.gov, dbSNP, GenAge, GenDR, LSR, OrphaNet, PubMed, SIDER, WormBase)
- ** locally hosted endpoints: chembl, linkedSPL, pathwaycommons, reactome, wikipathways
+ * new datasets include: clinicaltrials.gov, dbSNP, GenAge, GenDR, LSR, OrphaNet, PubMed, SIDER, WormBase)
+ * locally hosted endpoints: chembl, linkedSPL, pathwaycommons, reactome, wikipathways
 * more complete [dataset statistics](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-Release-3-Summary-Statistics)
 * hundreds of bug fixes to improve overall representation of datasets.
 * every URI is typed as an instance of an owl:Class, owl:ObjectProperty, or owl:DatatypeProperty, as well as typed as an instance of a Resource in the dataset and linked to a description from the Life Science Registry (LSR)
@@ -12,11 +12,11 @@
 
 **Bio2RDF Resources:**
 * [[Release Notes]]
-* [[RDFization Guide|https://github.com/bio2rdf/bio2rdf-scripts/wiki/RDFization-Guide]] 
+* [[Mailing List|https://groups.google.com/forum/?fromgroups#!forum/bio2rdf]]
 * [[How to build a Bio2RDF Release 3 dataset|https://github.com/bio2rdf/bio2rdf-scripts/wiki/How-to-build-a-Bio2RDF-Release-3-dataset]]
-* [[Bio2RDF Release 2 ICBO 2013 tutorials|https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-Release-2-ICBO-Tutorials]]
-* [[Discussion Forum|https://groups.google.com/forum/?fromgroups#!forum/bio2rdf]]
 * [[Query Repository]]
+* [[RDFization Guide|https://github.com/bio2rdf/bio2rdf-scripts/wiki/RDFization-Guide]] 
+* [[Tutorials|https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-Release-2-ICBO-Tutorials]]
 * [[Bio2RDF Media]]
 * [[Cite Bio2RDF]]
 * [[Terms of use]]
