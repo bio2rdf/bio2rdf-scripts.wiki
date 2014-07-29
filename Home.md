@@ -10,11 +10,12 @@
 * CORS-enabled, text indexed, SPARQL 1.1 endpoints using Virtuoso 7.1.0
 * and as always, [open source scripts](https://github.com/bio2rdf/bio2rdf-scripts) and [downloadable content](http://download.bio2rdf.org/release/3/): 
 
-**Bio2RDF Resources:**
+**Links:**
 * [[Release Notes]]
 * [[Mailing List|https://groups.google.com/forum/?fromgroups#!forum/bio2rdf]]
 * [[Developers]]
 * [[Query Repository]]
 * [[Bio2RDF Media]]
+* [[Related Projects]]
 * [[Cite Bio2RDF]]
 * [[Terms of use]]
