@@ -7,7 +7,7 @@
 * CORS-enabled, text indexed, SPARQL 1.1 endpoints using Virtuoso 7.1.0
 * and as always, [open source scripts](https://github.com/bio2rdf/bio2rdf-scripts) and [downloadable content](http://download.bio2rdf.org/release/3/): 
 
-Bio2RDF Release 2 (Jan 2013) Features:
+**Bio2RDF Release 2 (Jan 2013) Features:**
 * 1 billion triples across [19 datasets](http://download.bio2rdf.org/release/2/release.html)
 * [updated, MIT licensed scripts](https://github.com/bio2rdf/bio2rdf-scripts/wiki/MIT-License) available for any use (including commercial use), modification and redistribution.
 * IRI normalization through a common dataset registry
