@@ -13,11 +13,8 @@
 **Bio2RDF Resources:**
 * [[Release Notes]]
 * [[Mailing List|https://groups.google.com/forum/?fromgroups#!forum/bio2rdf]]
-* [[How to build a Bio2RDF Release 3 dataset|https://github.com/bio2rdf/bio2rdf-scripts/wiki/How-to-build-a-Bio2RDF-Release-3-dataset]]
+* [[Developer Resources|https://github.com/bio2rdf/bio2rdf-scripts/wiki/How-to-build-a-Bio2RDF-Release-3-dataset]]
 * [[Query Repository]]
-* [[RDFization Guide|https://github.com/bio2rdf/bio2rdf-scripts/wiki/RDFization-Guide]] 
-* [[Tutorials|https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-Release-2-ICBO-Tutorials]]
 * [[Bio2RDF Media]]
 * [[Cite Bio2RDF]]
 * [[Terms of use]]
-* [[GitHub Workflow|https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-Git-Workflow]]
