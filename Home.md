@@ -13,7 +13,7 @@
 **Bio2RDF Resources:**
 * [[Release Notes]]
 * [[Mailing List|https://groups.google.com/forum/?fromgroups#!forum/bio2rdf]]
-* [[Developer Resources|https://github.com/bio2rdf/bio2rdf-scripts/wiki/How-to-build-a-Bio2RDF-Release-3-dataset]]
+* [[Developers]]
 * [[Query Repository]]
 * [[Bio2RDF Media]]
 * [[Cite Bio2RDF]]
