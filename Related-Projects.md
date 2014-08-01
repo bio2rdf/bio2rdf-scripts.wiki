@@ -1,10 +1,10 @@
-Other Semantic Web projects
+Other SPARQL endpoints
+* [[NCBO BioPortal|http://www.bioontology.org/wiki/index.php/SPARQL_BioPortal]]: All biomedical ontologies
+* [[OntoBee|sparql.hegroup.org/sparql/]]: OBO ontologies
 * [[BioGateway|http://www.semantic-systems-biology.org/biogateway]]
-* [[EBI RDF|http://www.ebi.ac.uk/rdf/services/]] (Biomodels, Biosamples, ChEBML, GXA, Reactome)
-* [[Wikipathways|http://sparql.wikipathways.org/]]
-* [[PathwayCommons|http://rdf.pathwaycommons.org]]
-* [[BioTea|https://github.com/alexgarciac/biotea]]: Linking PubmedCentral Articles
-* [[Monarch Initiative|http://monarchinitiative.org]]: Phenotypes, diseases, models, and genes for translational research
-* [[OpenPHACTS|http://www.openphacts.org/]]: Pre-Competitive Pharmacological Data 
+* [[EBI RDF|http://www.ebi.ac.uk/rdf/services/]]: Biomodels, Biosamples, ChEBML, GXA, Reactome
+* [[Wikipathways|http://sparql.wikipathways.org/]]: pathways
+* [[PathwayCommons|http://rdf.pathwaycommons.org]]: pathways
+* [[BioTea|https://github.com/alexgarciac/biotea]]: PubmedCentral Articles
 * [[LinkedLifeData|http://linkedlifedata.com]] : Commercial effort
 
