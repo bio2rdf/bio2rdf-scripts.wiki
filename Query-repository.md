@@ -1,3 +1,20 @@
+### <b>Get drug-metabolizing enzymes and their substrates from DrugBank</b>
+
+PREFIX dv: <http://bio2rdf.org/drugbank_vocabulary:>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dct: <http://purl.org/dc/terms/>
+
+SELECT distinct ?enzyme_name ?drug_name 
+{
+  ?s a dv:Enzyme-Relation .
+  ?s dv:enzyme/dct:title ?enzyme_name .
+  ?s dv:drug/dct:title ?drug_name .
+  ?s dv:action dv:substrate .
+} LIMIT 100
+
+[YASGUI](http://goo.gl/MLpzaJ)
+
+
 ### <b>Reasoning over the Gene Ontology with the Biomodels database</b>
 <p>the following query will count all the biochemical reactions in the biomodels database that are involved in "protein catabolic process". It works first by getting all the biochemical reactions labelled with that GO term (using the bioportal endpoint), and joining these results with all the biochemical reactions that are annotated with GO terms that are more specific than "protein catabolic process" </p>
 
