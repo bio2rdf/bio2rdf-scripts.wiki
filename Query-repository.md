@@ -1,18 +1,20 @@
 ### <b>Get drug-metabolizing enzymes and their substrates from DrugBank</b>
+[try query](http://goo.gl/MLpzaJ)
 
-PREFIX dv: <http://bio2rdf.org/drugbank_vocabulary:>
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX dct: <http://purl.org/dc/terms/>
+     PREFIX dv: <http://bio2rdf.org/drugbank_vocabulary:>
+     PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+     PREFIX dct: <http://purl.org/dc/terms/>
 
-SELECT distinct ?enzyme_name ?drug_name 
-{
-  ?s a dv:Enzyme-Relation .
-  ?s dv:enzyme/dct:title ?enzyme_name .
-  ?s dv:drug/dct:title ?drug_name .
-  ?s dv:action dv:substrate .
-} LIMIT 100
+     SELECT distinct ?enzyme_name ?drug_name 
+     {
+      ?s a dv:Enzyme-Relation .
+      ?s dv:enzyme/dct:title ?enzyme_name .
+      ?s dv:drug/dct:title ?drug_name .
+      ?s dv:action dv:substrate .
+     } 
+     LIMIT 100
 
-[YASGUI](http://goo.gl/MLpzaJ)
+
 
 
 ### <b>Reasoning over the Gene Ontology with the Biomodels database</b>
@@ -101,4 +103,3 @@ This query counts the number of distinct publications and number of distinct dea
         ?trial ct:reference ?publication.
         ?publication ct:citation ?citation.
     }
-
