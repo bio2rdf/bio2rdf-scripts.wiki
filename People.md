@@ -2,8 +2,8 @@
 * Peter Ansell
 * Francois Belleau
 * Alison Callahan
-* Dana Klassen
 * Jose Cruz
 * Arnaud Droit
 * Michel Dumontier
 * Vincent Emonet
+* Dana Klassen
