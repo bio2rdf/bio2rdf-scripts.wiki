@@ -19,3 +19,4 @@
 * [[Related Projects]]
 * [[Cite Bio2RDF]]
 * [[Terms of use]]
+* [[People]]
