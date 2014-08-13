@@ -1,3 +1,21 @@
+### <b>Get articles associated with a particular named author</b>
+[[run query](http://bit.ly/1ovtkwI)]
+
+data sources: PubMed
+
+     PREFIX v: <http://bio2rdf.org/pubmed_vocabulary:>
+     SELECT ?article ?article_title
+     {
+      ?article ?p ?author .
+      ?article rdfs:label ?article_title .
+      ?article a v:PubMedRecord .
+      ?author a v:Author .
+      ?author v:last_name ?ln .
+      ?author v:initials ?in .
+      ?ln bif:contains "dumontier" .
+      ?in bif:contains "m" .
+     } LIMIT 50
+
 ### <b>Get drug-metabolizing enzymes and their substrates</b> 
 [[run query](http://goo.gl/MLpzaJ)]
 
