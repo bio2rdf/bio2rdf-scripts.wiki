@@ -3,6 +3,7 @@ Other SPARQL endpoints
 * [[OntoBee|http://sparql.hegroup.org/sparql/]]: OBO ontologies
 * [[BioGateway|http://www.semantic-systems-biology.org/biogateway]]
 * [[EBI RDF|http://www.ebi.ac.uk/rdf/services/]]: Biomodels, Biosamples, ChEBML, GXA, Reactome
+* [[PubChem RDF|ftp://ftp.ncbi.nlm.nih.gov/pubchem/RDF/]]: Chemicals
 * [[Wikipathways|http://sparql.wikipathways.org/]]: pathways
 * [[PathwayCommons|http://rdf.pathwaycommons.org]]: pathways
 * [[BioTea|https://github.com/alexgarciac/biotea]]: PubmedCentral Articles
