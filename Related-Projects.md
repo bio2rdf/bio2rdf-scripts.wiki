@@ -11,6 +11,7 @@ Other SPARQL endpoints
 * [[LinkedLifeData|http://linkedlifedata.com]] : Commercial effort
 
 SPARQL editors
-* [[YASGUI|http://github.com/YASGUI]]
-* [[SPARQLED|https://github.com/sindice/sparqled/]]
+* [[YASGUI|http://github.com/YASGUI]] [[demo|yasgui.laurensrietveld.nl]]
+* [[SPARQLED|http://github.com/sindice/sparqled/]]
+* [[GoSPARQLed|http://github.com/scampi/gosparqled]] [[demo|http://scampi.github.io/gosparqled/]]
 
