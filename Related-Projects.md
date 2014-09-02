@@ -10,3 +10,7 @@ Other SPARQL endpoints
 * [[DisGeNet|http://www.disgenet.org/web/DisGeNET/v2.1/rdf]]: Disease-Gene associations
 * [[LinkedLifeData|http://linkedlifedata.com]] : Commercial effort
 
+SPARQL editors
+* [[YASGUI|http://github.com/YASGUI]]
+* [[SPARQLED|https://github.com/sindice/sparqled/]]
+
