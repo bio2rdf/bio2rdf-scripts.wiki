@@ -1,5 +1,8 @@
 1. set up a canonical virtuoso db
 
+a. download facet VAD
+http://virtuoso.openlinksw.com/download/
+
 b. enable federated queries
 using Virtuoso Conductor
 * grant select on "DB.DBA.SPARQL_SINV_2" to "SPARQL";
