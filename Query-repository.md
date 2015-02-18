@@ -3,23 +3,25 @@
 
 data sources: OMIM
 
-   PREFIX om: <http://bio2rdf.org/omim_vocabulary:>
-   PREFIX dct: <http://purl.org/dc/terms/>
-   PREFIX b: <http://bio2rdf.org/bio2rdf_vocabulary:>
+     PREFIX om: <http://bio2rdf.org/omim_vocabulary:>
+     PREFIX dct: <http://purl.org/dc/terms/>
+     PREFIX b: <http://bio2rdf.org/bio2rdf_vocabulary:>
 
-   SELECT (?s AS ?disease) (str(?name) As ?label) (group_concat(distinct ?hp; separator=", ") as ?hp)   
-    (group_concat(distinct ?umls; separator=", ") as ?umls)  (group_concat(distinct ?gs; separator=", ") AS ?genes)
-   {
-    ?s a om:Phenotype .
-    ?s dct:title ?name .
-    ?s om:clinical-synopsis ?cs .
-    ?cs om:feature ?f .
-    ?f om:x-umls/b:identifier ?umls .
-    ?f om:x-hp/dct:identifier ?hp .
-    ?s om:phenotype-map ?pm .
-    ?pm om:geneSymbols/b:identifier ?gs .
-   } GROUP BY ?s ?name
-   LIMIT 100
+     SELECT (?s AS ?disease) (str(?name) As ?label) 
+      (group_concat(distinct ?hp; separator=", ") as ?hp)   
+      (group_concat(distinct ?umls; separator=", ") as ?umls)  
+      (group_concat(distinct ?gs; separator=", ") AS ?genes)
+     {
+      ?s a om:Phenotype .
+      ?s dct:title ?name .
+      ?s om:clinical-synopsis ?cs .
+      ?cs om:feature ?f .
+      ?f om:x-umls/b:identifier ?umls .
+      ?f om:x-hp/dct:identifier ?hp .
+      ?s om:phenotype-map ?pm .
+      ?pm om:geneSymbols/b:identifier ?gs .
+     } GROUP BY ?s ?name
+     LIMIT 100
 
 
 ### <b>Get articles associated with a particular named author</b>
