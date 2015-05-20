@@ -16,3 +16,5 @@ SPARQL editors
 * [[SPARQLED|http://github.com/sindice/sparqled/]]
 * [[GoSPARQLed|http://github.com/scampi/gosparqled]] [[demo|http://scampi.github.io/gosparqled/]]
 
+Search tools
+* [[Linked Data Query Wizard|http://code.know-center.tugraz.at/search]]
