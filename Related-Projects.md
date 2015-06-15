@@ -9,6 +9,7 @@ Other SPARQL endpoints
 * [[PathwayCommons|http://rdf.pathwaycommons.org]]: pathways
 * [[BioTea|https://github.com/alexgarciac/biotea]]: PubmedCentral Articles
 * [[DisGeNet|http://www.disgenet.org/web/DisGeNET/v2.1/rdf]]: Disease-Gene associations
+* [[GWAS Central|http://help.gwascentral.org/info/web-services/semantic-web-resources/sparql-end-point/]]: Variant-Disease associations
 * [[LinkedLifeData|http://linkedlifedata.com]] : Commercial effort
 
 SPARQL editors
