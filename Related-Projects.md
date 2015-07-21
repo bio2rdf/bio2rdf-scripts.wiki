@@ -19,3 +19,6 @@ SPARQL editors
 
 Search tools
 * [[Linked Data Query Wizard|http://code.know-center.tugraz.at/search]]
+
+SPARQL Endpoint monitoring
+* [[SPARQLES|http://sparqles.ai.wu.ac.at/availability]]
