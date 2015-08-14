@@ -1,3 +1,22 @@
+### <b>Get phenotypes for psoriasis using OMIM </b>
+[[run query](http://bit.ly/1N7Gtru)
+
+data sources: OMIM
+
+     PREFIX ov: <http://bio2rdf.org/omim_vocabulary:>
+     PREFIX dct: <http://purl.org/dc/terms/>
+     SELECT distinct ?o
+     { 
+      ?disease ?a ?type .
+      ?disease dct:title ?c .
+      ?c <bif:contains> "psoriasis" .
+      FILTER (?type = <http://bio2rdf.org/omim_vocabulary:Phenotype>)
+      ?disease ov:clinical-synopsis ?cs .
+      ?cs ov:feature ?f .
+      ?f ov:x-hp|ov:x-umls|ov:x-snomed ?o .
+    } LIMIT 100
+
+
 ### <b>Get genes and phenotypes associated with OMIM diseases</b>
 [[run query](http://tinyurl.com/oy78xnn)]
 
