@@ -22,3 +22,6 @@ Search tools
 
 SPARQL Endpoint monitoring
 * [[SPARQLES|http://sparqles.ai.wu.ac.at/availability]]
+
+Linked Data & Semantic Web Tutorials
+* [[RDConnect Tutorial|http://www.slideshare.net/MarcoRoos/linked-data-and-ontology-tutorial-for-rdconnect]]
