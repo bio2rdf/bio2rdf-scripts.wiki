@@ -5,6 +5,7 @@ Other SPARQL endpoints
 * [[EBI RDF|http://www.ebi.ac.uk/rdf/services/]]: Biomodels, Biosamples, ChEBML, GXA, Reactome
 * [[PubChem RDF|https://pubchem.ncbi.nlm.nih.gov/rdf/]]: Chemicals and more!
 * [[MeSH RDF|http://id.nlm.nih.gov/mesh/]]: Terminiology
+* [[MBGD|http://mbgd.genome.ad.jp/sparql/]]: microbial genomes
 * [[Wikipathways|http://sparql.wikipathways.org/]]: pathways
 * [[PathwayCommons|http://rdf.pathwaycommons.org]]: pathways
 * [[BioTea|https://github.com/alexgarciac/biotea]]: PubmedCentral Articles
