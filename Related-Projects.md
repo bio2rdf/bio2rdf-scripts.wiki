@@ -1,5 +1,6 @@
 Other SPARQL endpoints
-* [[NCBO BioPortal|http://www.bioontology.org/wiki/index.php/SPARQL_BioPortal]]: All biomedical ontologies
+* [[NCBO BioPortal|http://www.bioontology.org/wiki/index.php/SPARQL_BioPortal]]: Biomedical ontologies
+* [[Aber-OWL|http://mbgd.genome.ad.jp/sparql/]]: Biomedical Ontologies
 * [[OntoBee|http://sparql.hegroup.org/sparql/]]: OBO ontologies
 * [[BioGateway|http://www.semantic-systems-biology.org/biogateway]]
 * [[EBI RDF|http://www.ebi.ac.uk/rdf/services/]]: Biomodels, Biosamples, ChEBML, GXA, Reactome
