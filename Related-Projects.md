@@ -1,6 +1,7 @@
 Other SPARQL endpoints
 * [[NCBO BioPortal|http://www.bioontology.org/wiki/index.php/SPARQL_BioPortal]]: Biomedical ontologies
 * [[Aber-OWL|http://mbgd.genome.ad.jp/sparql/]]: Biomedical Ontologies
+* [[BioPortal|http://www.bioontology.org/wiki/index.php?title=RDF_in_BioPortal]]: Biomedical Ontology repository
 * [[OntoBee|http://sparql.hegroup.org/sparql/]]: OBO ontologies
 * [[BioGateway|http://www.semantic-systems-biology.org/biogateway]]
 * [[EBI RDF|http://www.ebi.ac.uk/rdf/services/]]: Biomodels, Biosamples, ChEBML, GXA, Reactome
@@ -12,6 +13,7 @@ Other SPARQL endpoints
 * [[BioTea|https://github.com/alexgarciac/biotea]]: PubmedCentral Articles
 * [[DisGeNet|http://www.disgenet.org/web/DisGeNET/v2.1/rdf]]: Disease-Gene associations
 * [[GWAS Central|http://help.gwascentral.org/info/web-services/semantic-web-resources/sparql-end-point/]]: Variant-Disease associations
+* [[identifiers.org|http://identifiers.org/services/sparql]]: Life Science Identifiers
 * [[LinkedLifeData|http://linkedlifedata.com]] : Commercial effort
 
 SPARQL editors
