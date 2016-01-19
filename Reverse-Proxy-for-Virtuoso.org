@@ -14,17 +14,19 @@
     Require all granted
   </Directory>
 
-  ProxyPass /styles http://localhost:8890/fct/rdfdesc/styles
-  ProxyPassReverse /styles http://localhost:8890/fct/rdfdesc/styles
-  ProxyPass /describe/styles http://localhost:8890/fct/rdfdesc/styles
-  ProxyPassReverse /describe/styles http://localhost:8890/fct/rdfdesc/styles
+  # remove the extra headers that the proxy server will send to virtuoso, which screws up the base href for IE and chrome
+  ProxyAddHeaders Off
+
   ProxyPass /describe http://localhost:8890/describe
   ProxyPassReverse /describe http://localhost:8890/describe
   ProxyPass /fct http://localhost:8890/fct
   ProxyPassReverse /fct http://localhost:8890/fct
   ProxyPass /sparql http://localhost:8890/sparql
   ProxyPassReverse /sparql http://localhost:8890/sparql
-  ProxyPassMatch "^/([^:]+):(.*)$" "http://bio2rdf.org/describe/?uri=http://bio2rdf.org/$1:$2" nocanon
+
+  # rewrite the bio2rdf.org/ns:id to the describe function
+  RewriteEngine On
+  RewriteRule "^/([^:]+):(.*)$" "http://bio2rdf.org/describe/?uri=http://bio2rdf.org/$1:$2"
 
 </VirtualHost>
 ```
