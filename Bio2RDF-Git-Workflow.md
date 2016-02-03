@@ -45,16 +45,21 @@ You can push this feature branch, even while it is not completed, to your person
 
 ###Done and time to Merge with Bio2RDF Main
 
-So you have addressed an [issue on Bio2RDF Main](https://github.com/bio2rdf/bio2rdf-scripts/issues), made the necessary changes, and now want to push back to the [main repository](https://github.com/bio2rdf/bio2rdf-scripts) from your forked version. The first thing to check is that you have pushed the most up-to-date version of your changes to your forked repository:
+So you have addressed an [issue on Bio2RDF Main](https://github.com/bio2rdf/bio2rdf-scripts/issues), made the necessary changes, and now want to push back to the [main repository](https://github.com/bio2rdf/bio2rdf-scripts) from your forked version. The first thing to check is that your master branch is synced with the most up-to-date version of the official bio2rdf repository (upstream).
+
+    git fetch upstream
+    git merge upstream/master
+
+Resolve the conflicts if there's any before pushing your branch to your repo. 
 
     git push origin myfeature_local
 
-Now you can initiate a [Pull Request](https://help.github.com/articles/using-pull-requests) for that branch. When you browse to your fork on GitHub, you can click on the Pull Request button at the top. On the left will be the upstream repo and on the right is your repo. Select the feature branch, from right, you wish to merge with upstream repo. Select the "master" branch from the upstream repo. Check that the changes are as you expect, and then enter a description of the changes in the textbox.
+Now you can initiate a [Pull Request](https://help.github.com/articles/using-pull-requests) from your branch to bio2rdf master repo. When you browse to your fork on GitHub, you can click on the Pull Request button at the top. On the left will be the upstream repo and on the right is your repo. Select the master branch, on the left, to merge with (upstream repo). Select the branch of your repo, on the right, you want to merge. Check that the changes are as you expect, and then enter a description of the changes in the textbox.
 
 You can notify a specific person to do code review while you are describing the changes by typing the "@" symbol in the text box and then entering the persons GitHub username and selecting it in the popup.
 
 At this point you can still make changes to the branch to fix any other bugs you find, but it may confuse the person doing the code review if you do this while they are doing the review! If the reviewer suggests changes then you can make the changes, commit them, and push them to your "origin", and the reviewer will then be able to comment on it again. Once the code is merged you can delete your branch via:
-    
+
     #commit changes first
     git checkout master
     # Delete the branch locally
