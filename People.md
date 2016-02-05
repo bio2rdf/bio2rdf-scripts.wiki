@@ -3,6 +3,7 @@
 * Francois Belleau
 * Alison Callahan
 * Jose Cruz
+* Maxime Déraspe
 * Arnaud Droit
 * Michel Dumontier
 * Vincent Emonet
