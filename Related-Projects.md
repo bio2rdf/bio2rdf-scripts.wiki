@@ -5,7 +5,7 @@ Other SPARQL endpoints
 * [[BioPortal|http://www.bioontology.org/wiki/index.php?title=RDF_in_BioPortal]]: Biomedical Ontology repository
 * [[OntoBee|http://sparql.hegroup.org/sparql/]]: OBO ontologies
 * [[BioGateway|http://www.semantic-systems-biology.org/biogateway]]
-* [[EBI RDF|http://www.ebi.ac.uk/rdf/services/]]: Biomodels, Biosamples, ChEBML, GXA, Reactome
+* [[EBI RDF|http://www.ebi.ac.uk/rdf/services/]]: Biomodels, Biosamples, ChEMBL, GXA, Reactome
 * [[PubChem RDF|https://pubchem.ncbi.nlm.nih.gov/rdf/]]: Chemicals and more!
 * [[MeSH RDF|http://id.nlm.nih.gov/mesh/]]: Terminiology
 * [[MBGD|http://mbgd.genome.ad.jp/sparql/]]: microbial genomes
