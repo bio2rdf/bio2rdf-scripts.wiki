@@ -27,6 +27,9 @@
   # rewrite the bio2rdf.org/ns:id to the describe function
   RewriteEngine On
   RewriteRule "^/([^:]+):(.*)$" "http://bio2rdf.org/describe/?uri=http://bio2rdf.org/$1:$2"
+  RewriteRule "^/describe/usage.vsp(.*)$" "http://bio2rdf.org/fct/rdfdesc/usage.vsp$1"
+  RewriteRule "^/describe/styles/(.*)$" "http://bio2rdf.org/fct/rdfdesc/styles/$1"
+  RewriteRule "^/describe/s/(.*)$" "http://bio2rdf.org/fct/rdfdesc/s/$1"
 
 </VirtualHost>
 ```
