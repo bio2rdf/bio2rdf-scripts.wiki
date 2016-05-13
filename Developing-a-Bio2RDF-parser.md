@@ -64,3 +64,5 @@ $this->setWriteFile($odir.$this->getBio2RDFReleaseFile($this->getNamespace()));
      $this->getWriteFile()->write($desc);
      $this->getWriteFile()->close();
 ```
+
+Next, checkout the [RDFization Guide](RDFization-Guide)
