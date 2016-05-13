@@ -11,11 +11,9 @@
 * and as always, [open source scripts](https://github.com/bio2rdf/bio2rdf-scripts) and [downloadable content](http://download.bio2rdf.org/release/3/): 
 
 **Links:**
-* [Get Started](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Setting-up-the-developer-environment)
 * [[Release Notes]]
 * [[Mailing List|https://groups.google.com/forum/?fromgroups#!forum/bio2rdf]]
-* [[Developers]]
-* [[Query Repository]]
+* [[Developers Guide|Developers]]
 * [[Bio2RDF Media]]
 * [[Related Projects]]
 * [[Cite Bio2RDF]]
