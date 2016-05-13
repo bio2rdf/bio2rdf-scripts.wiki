@@ -1,5 +1,3 @@
-
-##Running Bio2RDF scripts
 You can run any of the **Bio2RDF scripts** using <code>runparser.php</code> which should be inside your bio2rdf-scripts directory. Every Bio2RDF script may require a different set parameters to correctly execute them. For example:
 <pre>
 php runparser.php 
