@@ -1,5 +1,3 @@
-#Bio2RDF Parser
-
 ## BoilerPlate
 
 The code below is the boiler plate for writing a script under the new Bio2RDF api.
