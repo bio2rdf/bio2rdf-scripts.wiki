@@ -1,6 +1,9 @@
 # Bio2RDF dataset metrics
 
-This page is now obsolete. Please look to 
+This page is now obsolete. Please look to [[Bio2RDF-Dataset-Summary-Statistics]] for the latest.
+
+
+
 
 Every Bio2RDF dataset includes a set of metrics that quantitatively summarize their contents. Here we show you how to use them to easily explore a Bio2RDF dataset. All of these metrics are available in a named graph in each dataset SPARQL endpoint. The named graph IRI follows the pattern: 'http://bio2rdf.org/bio2rdf-[dataset]-statistics', where "[dataset]" is the preferred short name for the Bio2RDF dataset as seen [here](http://s4.semanticscience.org/release_2.html).
 
