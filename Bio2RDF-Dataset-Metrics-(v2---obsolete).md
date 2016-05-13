@@ -1,5 +1,7 @@
 # Bio2RDF dataset metrics
 
+This page is now obsolete. Please look to 
+
 Every Bio2RDF dataset includes a set of metrics that quantitatively summarize their contents. Here we show you how to use them to easily explore a Bio2RDF dataset. All of these metrics are available in a named graph in each dataset SPARQL endpoint. The named graph IRI follows the pattern: 'http://bio2rdf.org/bio2rdf-[dataset]-statistics', where "[dataset]" is the preferred short name for the Bio2RDF dataset as seen [here](http://s4.semanticscience.org/release_2.html).
 
 These Bio2RDF dataset metrics are serialized using the 'dataset' namespace. Each metric is linked to a single IRI that is composed of 'http://bio2rdf.org/dataset_resource:' followed by a unique MD5 hash for each dataset and typed as 'http://bio2rdf.org/dataset_vocabulary:Endpoint'. This resource is linked to each metric by a metric specific predicate. For example, the predicate that links the Bio2RDF dataset IRI to its triple count is 'http://bio2rdf.org/dataset_vocabulary:has_triple_count'. In the case of metrics that have multiple results, such as the frequency of resources of each type in a dataset, each result is given a unique IRI generated with an MD5 hash, which is linked to the IRI of the dataset resource being counted (e.g. the IRI of a given type) and a literal for its frequency.
