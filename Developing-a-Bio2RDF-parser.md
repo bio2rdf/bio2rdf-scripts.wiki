@@ -1,6 +1,4 @@
-#Bio2RDF Release 3
-
-The Bio2RDF crew is working hard to bring about release 3 of the scripts this summer. As part of this effort, there has been alot of work to update the libraries used to generate the RDF to make it easier, cleaner, and coherent across bio2RDF scripts. This tutorial covers some of the changes to the Bio2RDF API and shows the proper way to use the library in a script.
+#Bio2RDF Parser
 
 ## BoilerPlate
 
@@ -68,11 +66,3 @@ $this->setWriteFile($odir.$this->getBio2RDFReleaseFile($this->getNamespace()));
      $this->getWriteFile()->write($desc);
      $this->getWriteFile()->close();
 ```
-
-### Setting up Scripts
-
-### Parsing an XML File
-
-
-### Parsing a CSV File
-
