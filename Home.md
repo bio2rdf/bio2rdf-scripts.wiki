@@ -4,7 +4,7 @@
 * ~11 billion triples across [35 datasets](http://download.bio2rdf.org/release/3/release.html)
  * new datasets include: clinicaltrials.gov, dbSNP, GenAge, GenDR, LSR, OrphaNet, PubMed, SIDER, WormBase)
  * locally hosted endpoints: chembl, linkedSPL, pathwaycommons, reactome, wikipathways
-* more complete [dataset statistics](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Bio2RDF-Release-3-Summary-Statistics)
+* more complete dataset statistics
 * hundreds of bug fixes to improve overall representation of datasets.
 * every URI is typed as an instance of an owl:Class, owl:ObjectProperty, or owl:DatatypeProperty, as well as typed as an instance of a Resource in the dataset and linked to a description from the Life Science Registry (LSR)
 * CORS-enabled, text indexed, SPARQL 1.1 endpoints using Virtuoso 7.1.0
