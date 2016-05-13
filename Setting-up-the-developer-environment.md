@@ -16,9 +16,9 @@ Receiving objects: 100% (689/689), 176.23 KiB | 0 bytes/s, done.
 Resolving deltas: 100% (397/397), done.
 Checking connectivity... done
   </pre>
-* A local copy of the [[Bio2RDF R3 scripts|https://github.com/bio2rdf/bio2rdf-scripts/tree/release3]] branch:
+* A local copy of the [[Bio2RDF scripts|https://github.com/bio2rdf/bio2rdf-scripts/tree/master]] branch:
   <pre>
-  git clone -b release3 --single-branch https://github.com/bio2rdf/bio2rdf-scripts.git
+  git clone --single-branch https://github.com/bio2rdf/bio2rdf-scripts.git
   </pre>
   This command should have produced something similar to the following:
   <pre>
