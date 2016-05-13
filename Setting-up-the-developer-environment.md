@@ -45,4 +45,4 @@ Checking connectivity... done
   memory_limit = 1024M
   </pre>
 
-
+Next you'll want to [run a parser](https://github.com/bio2rdf/bio2rdf-scripts/wiki/Run-the-Bio2RDF-parsers)
