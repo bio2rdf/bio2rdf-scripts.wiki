@@ -1,5 +1,5 @@
 ### <b>Get phenotypes for psoriasis using OMIM </b>
-[[run query](http://bit.ly/1N7Gtru)
+[[run query](http://yasgui.org/short/Hy8L_W8G)]
 
 data sources: OMIM
 
