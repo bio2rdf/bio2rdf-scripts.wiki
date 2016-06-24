@@ -7,7 +7,7 @@
 * more complete dataset statistics
 * hundreds of bug fixes to improve overall representation of datasets.
 * every URI is typed as an instance of an owl:Class, owl:ObjectProperty, or owl:DatatypeProperty, as well as typed as an instance of a Resource in the dataset and linked to a description from the Life Science Registry (LSR)
-* CORS-enabled, text indexed, SPARQL 1.1 endpoints using Virtuoso 7.1.0
+* CORS-enabled, text indexed, SPARQL 1.1 endpoints using Virtuoso 7.2.0  --> access it at http://bio2rdf.org/sparql 
 * and as always, [open source scripts](https://github.com/bio2rdf/bio2rdf-scripts) and [downloadable content](http://download.bio2rdf.org/release/): 
 
 **Links:**
