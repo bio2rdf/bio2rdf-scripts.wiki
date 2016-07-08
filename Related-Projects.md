@@ -1,3 +1,6 @@
+* Projects that use Bio2RDF
+* [[Regenbase|http://regenbase.org/]]
+
 Other SPARQL endpoints
 * [[OpenLink's Linked Open Data browser|http://lod.openlinksw.com/]] and [[SPARQL endpoint|http://lod.openlinksw.com/sparql]]: various 
 * [[NCBO BioPortal|http://www.bioontology.org/wiki/index.php/SPARQL_BioPortal]]: Biomedical ontologies
