@@ -1,4 +1,4 @@
-* Projects that use Bio2RDF
+Projects that use Bio2RDF
 * [[Regenbase|http://regenbase.org/]]
 
 Other SPARQL endpoints
