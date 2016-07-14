@@ -31,5 +31,12 @@ Search tools
 SPARQL Endpoint monitoring
 * [[SPARQLES|http://sparqles.ai.wu.ac.at/availability]]
 
+Other Tools
+* [[Graphity|https://github.com/AtomGraph/Web-Client]]
+* [[Trifid-LD - Lightweight Linked Data Server and Proxy|https://github.com/zazukoians/trifid-ld]]
+* [[ELDA|http://www.epimorphics.com/web/tools/elda.html]]
+* [[Apache Marmotta - Linked Data Platform|http://marmotta.apache.org/]]
+* [[EBI LODEStar|https://github.com/EBISPOT/lodestar]]
+
 Linked Data & Semantic Web Tutorials
 * [[RDConnect Tutorial|http://www.slideshare.net/MarcoRoos/linked-data-and-ontology-tutorial-for-rdconnect]]
