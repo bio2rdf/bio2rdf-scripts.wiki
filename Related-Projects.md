@@ -20,17 +20,16 @@ Other SPARQL endpoints
 * [[identifiers.org|http://identifiers.org/services/sparql]]: Life Science Identifiers
 * [[LinkedLifeData|http://linkedlifedata.com]] : Commercial effort
 
-SPARQL editors
+SPARQL Endpoint monitoring
+* [[SPARQLES|http://sparqles.ai.wu.ac.at/availability]]
+
+SPARQL-Based Tools
 * [[YASGUI|http://github.com/YASGUI]] [[demo|http://yasgui.laurensrietveld.nl]]
 * [[SPARQLED|http://github.com/sindice/sparqled/]]
 * [[GoSPARQLed|http://github.com/scampi/gosparqled]] [[demo|http://scampi.github.io/gosparqled/]]
 * [[SPARQLGraph|http://sparqlgraph.i-med.ac.at/]] 
-
-Search tools
+* [[Disqover|http://www.ontoforce.com/]] 
 * [[Linked Data Query Wizard|http://code.know-center.tugraz.at/search]]
-
-SPARQL Endpoint monitoring
-* [[SPARQLES|http://sparqles.ai.wu.ac.at/availability]]
 
 Other Tools
 * [[Graphity|https://github.com/AtomGraph/Web-Client]]
