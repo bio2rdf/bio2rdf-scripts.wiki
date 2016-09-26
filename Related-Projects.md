@@ -24,6 +24,7 @@ SPARQL editors
 * [[YASGUI|http://github.com/YASGUI]] [[demo|http://yasgui.laurensrietveld.nl]]
 * [[SPARQLED|http://github.com/sindice/sparqled/]]
 * [[GoSPARQLed|http://github.com/scampi/gosparqled]] [[demo|http://scampi.github.io/gosparqled/]]
+* [[SPARQLGraph|http://sparqlgraph.i-med.ac.at/]] 
 
 Search tools
 * [[Linked Data Query Wizard|http://code.know-center.tugraz.at/search]]
