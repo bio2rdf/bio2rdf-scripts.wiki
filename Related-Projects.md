@@ -37,6 +37,7 @@ Other Tools
 * [[ELDA|http://www.epimorphics.com/web/tools/elda.html]]
 * [[Apache Marmotta - Linked Data Platform|http://marmotta.apache.org/]]
 * [[EBI LODEStar|https://github.com/EBISPOT/lodestar]]
+* [[Linked Data-fu|http://linked-data-fu.github.io/]]
 
 Linked Data & Semantic Web Tutorials
 * [[RDConnect Tutorial|http://www.slideshare.net/MarcoRoos/linked-data-and-ontology-tutorial-for-rdconnect]]
