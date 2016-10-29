@@ -41,3 +41,4 @@ Other Tools
 
 Linked Data & Semantic Web Tutorials
 * [[RDConnect Tutorial|http://www.slideshare.net/MarcoRoos/linked-data-and-ontology-tutorial-for-rdconnect]]
+* [[OHSU BD2K Open Educational Resources|https://dmice.ohsu.edu/bd2k/]]
