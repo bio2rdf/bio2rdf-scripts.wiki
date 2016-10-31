@@ -30,6 +30,9 @@ SPARQL-Based Tools
 * [[SPARQLGraph|http://sparqlgraph.i-med.ac.at/]] 
 * [[Disqover|http://www.ontoforce.com/]] 
 * [[Linked Data Query Wizard|http://code.know-center.tugraz.at/search]]
+* [[Keyword Search|https://github.com/AKSW/SESSA]]
+* [[Gingseng|https://github.com/AKSW/Ginseng]]
+* [[Facete|http://aksw.org/Projects/Facete.html]]
 
 Other Tools
 * [[Graphity|https://github.com/AtomGraph/Web-Client]]
