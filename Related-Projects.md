@@ -41,6 +41,7 @@ Other Tools
 * [[Apache Marmotta - Linked Data Platform|http://marmotta.apache.org/]]
 * [[EBI LODEStar|https://github.com/EBISPOT/lodestar]]
 * [[Linked Data-fu|http://linked-data-fu.github.io/]]
+* [[grlc|http://grlc.io/]] automatically converts SPARQL queries into RESTful APIs
 
 Linked Data & Semantic Web Tutorials
 * [[RDConnect Tutorial|http://www.slideshare.net/MarcoRoos/linked-data-and-ontology-tutorial-for-rdconnect]]
