@@ -42,6 +42,7 @@ Other Tools
 * [[EBI LODEStar|https://github.com/EBISPOT/lodestar]]
 * [[Linked Data-fu|http://linked-data-fu.github.io/]]
 * [[grlc|http://grlc.io/]] automatically converts SPARQL queries into RESTful APIs
+* [[ABSTAT|http://abstat.disco.unimib.it]] linked data summarization
 
 Linked Data & Semantic Web Tutorials
 * [[RDConnect Tutorial|http://www.slideshare.net/MarcoRoos/linked-data-and-ontology-tutorial-for-rdconnect]]
