@@ -22,6 +22,9 @@ Other SPARQL endpoints
 
 SPARQL Endpoint monitoring
 * [[SPARQLES|http://sparqles.ai.wu.ac.at/availability]]
+* [[DyLDO|http://swse.deri.org/dyldo/]] The Dynamic Linked Data Observatory
+
+
 
 SPARQL-Based Tools
 * [[YASGUI|http://github.com/YASGUI]] [[demo|http://yasgui.laurensrietveld.nl]]
