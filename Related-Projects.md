@@ -36,6 +36,7 @@ SPARQL-Based Tools
 * [[Keyword Search|https://github.com/AKSW/SESSA]]
 * [[Gingseng|https://github.com/AKSW/Ginseng]]
 * [[Facete|http://aksw.org/Projects/Facete.html]]
+* [[Payola|https://github.com/payola/Payola]] Visualize linked data
 
 Other Tools
 * [[Graphity|https://github.com/AtomGraph/Web-Client]]
