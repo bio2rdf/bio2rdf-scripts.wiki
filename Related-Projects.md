@@ -24,8 +24,6 @@ SPARQL Endpoint monitoring
 * [[SPARQLES|http://sparqles.ai.wu.ac.at/availability]]
 * [[DyLDO|http://swse.deri.org/dyldo/]] The Dynamic Linked Data Observatory
 
-
-
 SPARQL-Based Tools
 * [[YASGUI|http://github.com/YASGUI]] [[demo|http://yasgui.laurensrietveld.nl]]
 * [[SPARQLED|http://github.com/sindice/sparqled/]]
@@ -37,6 +35,7 @@ SPARQL-Based Tools
 * [[Gingseng|https://github.com/AKSW/Ginseng]]
 * [[Facete|http://aksw.org/Projects/Facete.html]]
 * [[Payola|https://github.com/payola/Payola]] Visualize linked data
+* [[grlc|http://grlc.io]] Publish SPARQL queries as API
 
 Other Tools
 * [[Graphity|https://github.com/AtomGraph/Web-Client]]
