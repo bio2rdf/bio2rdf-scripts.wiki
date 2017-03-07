@@ -51,3 +51,7 @@ Linked Data & Semantic Web Tutorials
 * [[RDConnect Tutorial|http://www.slideshare.net/MarcoRoos/linked-data-and-ontology-tutorial-for-rdconnect]]
 * [[OHSU BD2K Open Educational Resources|https://dmice.ohsu.edu/bd2k/]]
 * [[MOOC "Introduction to a Web of Linked Data"|https://www.fun-mooc.fr/courses/inria/41013/session01/about]]
+
+Indexing Projects
+* [[DataMed|https://datamed.org]]
+* [[Repositive|https://discover.repositive.io]]
