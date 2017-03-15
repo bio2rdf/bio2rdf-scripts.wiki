@@ -19,6 +19,7 @@ Other SPARQL endpoints
 * [[GWAS Central|http://help.gwascentral.org/info/web-services/semantic-web-resources/sparql-end-point/]]: Variant-Disease associations
 * [[identifiers.org|http://identifiers.org/services/sparql]]: Life Science Identifiers
 * [[LinkedLifeData|http://linkedlifedata.com]] : Commercial effort
+* [[SpringerNature ScigGraph|http://www.springernature.com/scigraph]]: research landscape, such as funders, research projects and grants, conferences, affiliations, and publications. 
 
 SPARQL Endpoint monitoring
 * [[SPARQLES|http://sparqles.ai.wu.ac.at/availability]]
