@@ -56,3 +56,4 @@ Linked Data & Semantic Web Tutorials
 Indexing Projects
 * [[DataMed|https://datamed.org]]
 * [[Repositive|https://discover.repositive.io]]
+* [[OMICS Discovery Index|http://www.omicsdi.org/]]
