@@ -20,7 +20,8 @@ Other SPARQL endpoints
 * [[identifiers.org|http://identifiers.org/services/sparql]]: Life Science Identifiers
 * [[LinkedLifeData|http://linkedlifedata.com]] : Commercial effort
 * [[SpringerNature ScigGraph|http://www.springernature.com/scigraph]]: research landscape, such as funders, research projects and grants, conferences, affiliations, and publications. 
-* [[OpenCitations|http://opencitations.net/download]] : open citationg graph
+* [[OpenCitations|http://opencitations.net/download]]: open citation graph
+* [[Allen Brain Atlas|http://api.brain-map.org/doc/class_list.html]]: Brain imaging data 
 
 SPARQL Endpoint monitoring
 * [[SPARQLES|http://sparqles.ai.wu.ac.at/availability]]
