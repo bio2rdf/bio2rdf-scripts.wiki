@@ -40,6 +40,12 @@ SPARQL-Based Tools
 * [[Payola|https://github.com/payola/Payola]] Visualize linked data
 * [[grlc|http://grlc.io]] Publish SPARQL queries as API
 
+SPARQL triple stores
+* [[Virtuoso Open Source Edition|http://vos.openlinksw.com/owiki/wiki/VOS/]]
+* [[Blazegraph|https://www.blazegraph.com/]]
+* [[Ontotext GraphDB|http://graphdb.ontotext.com/]]
+* [[Halyard|https://merck.github.io/Halyard/]]
+
 Other Tools
 * [[Graphity|https://github.com/AtomGraph/Web-Client]]
 * [[Trifid-LD - Lightweight Linked Data Server and Proxy|https://github.com/zazukoians/trifid-ld]]
