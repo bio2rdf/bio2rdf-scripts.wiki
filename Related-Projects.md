@@ -22,6 +22,7 @@ Other SPARQL endpoints
 * [[SpringerNature ScigGraph|http://www.springernature.com/scigraph]]: research landscape, such as funders, research projects and grants, conferences, affiliations, and publications. 
 * [[OpenCitations|http://opencitations.net/download]]: open citation graph
 * [[Allen Brain Atlas|http://api.brain-map.org/doc/class_list.html]]: Brain imaging data 
+* [[Gene Ontology|http://rdf.geneontology.org]: annotations of gene function
 
 SPARQL Endpoint monitoring
 * [[SPARQLES|http://sparqles.ai.wu.ac.at/availability]]
