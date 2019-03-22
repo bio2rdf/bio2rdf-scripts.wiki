@@ -9,12 +9,12 @@ This guide will explain how you can create your own local version of any of the 
   This command results in:
   <pre>
   Cloning into 'php-lib'...
-remote: Counting objects: 689, done.
-remote: Compressing objects: 100% (327/327), done.
-remote: Total 689 (delta 397), reused 649 (delta 360)
-Receiving objects: 100% (689/689), 176.23 KiB | 0 bytes/s, done.
-Resolving deltas: 100% (397/397), done.
-Checking connectivity... done
+  remote: Counting objects: 689, done.
+  remote: Compressing objects: 100% (327/327), done.
+  remote: Total 689 (delta 397), reused 649 (delta 360)
+  Receiving objects: 100% (689/689), 176.23 KiB | 0 bytes/s, done.
+  Resolving deltas: 100% (397/397), done.
+  Checking connectivity... done
   </pre>
 * A local copy of the [[Bio2RDF scripts|https://github.com/bio2rdf/bio2rdf-scripts/tree/master]] branch:
   <pre>
