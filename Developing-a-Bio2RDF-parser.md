@@ -41,12 +41,12 @@ Setting the file to write the triples to:
 
     $outfile = parent::setWriteFile("path to file",true|false); here the boolean is to set if the flag will be compressed or not
 
-##Common Patterns
+## Common Patterns
 
 Below are some common patterns for doing the basic tasks of setting up a script, downloading files, parsing a file type, and annotating records.
 
 
-###Generating the Release file
+### Generating the Release file
 
 ```php
 $desc = $this->getBio2RDFDatasetDescription(
