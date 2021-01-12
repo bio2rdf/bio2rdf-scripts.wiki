@@ -2,9 +2,9 @@ This guide will explain how you can create your own local version of any of the 
 
 ## Requirements
 * PHP 5.3 or above installed and accessible to your user's PATH
-* A local copy of [[php-lib's|https://github.com/micheldumontier/php-lib]] [[bio2rdfapi|https://github.com/micheldumontier/php-lib/tree/bio2rdfapi]] branch:
+* A local copy of [[php-lib's|https://github.com/micheldumontier/php-lib]]:
   <pre>
-  git clone -b bio2rdfapi --single-branch https://github.com/micheldumontier/php-lib.git
+  git clone https://github.com/micheldumontier/php-lib.git
   </pre>
   This command results in:
   <pre>
