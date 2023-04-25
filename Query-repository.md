@@ -78,34 +78,39 @@ data sources: DrugBank
      } 
      LIMIT 100
 
-###<b>Get the phenotypes of knock-out mouse models for the targets of a selected drug</b>
+###<b>Get the cardiovascular phenotypes of knock-out mouse models for the targets of a selected drug (Imatinib)</b>
 [[run query](https://api.triplydb.com/s/bRig3_YAMl)]
 
 data sources: DrugBank, HGNC, MGI, BioPortal
 
-     PREFIX dct: <http://purl.org/dc/terms/>
-     SELECT DISTINCT ?phenotype_label
-     WHERE {
-       SERVICE <http://drugbank.bio2rdf.org/sparql> {
-        ?drug <http://bio2rdf.org/drugbank_vocabulary:target> ?target .
-        FILTER(?drug = <http://bio2rdf.org/drugbank:DB00619>)
-        ?target <http://bio2rdf.org/drugbank_vocabulary:x-hgnc> ?hgnc .
-       }
-       SERVICE <http://hgnc.bio2rdf.org/sparql> {
-        ?hgnc <http://bio2rdf.org/hgnc_vocabulary:x-mgi> ?marker .
-       }        
-       SERVICE <http://mgi.bio2rdf.org/sparql> {
-        ?model <http://bio2rdf.org/mgi_vocabulary:marker> ?marker .
-        ?model <http://bio2rdf.org/mgi_vocabulary:allele> ?all .
-        ?all <http://bio2rdf.org/mgi_vocabulary:allele-attribute> ?allele_type .
-        ?model <http://bio2rdf.org/mgi_vocabulary:phenotype> ?phenotypes .
-        FILTER (str(?allele_type) = "Null/knockout") 
-       }
-       SERVICE <http://bioportal.bio2rdf.org/sparql> {
-        ?mp owl:sameAs ?phenotypes . 
-        ?mp rdfs:label ?phenotype_label .
-       }
-     }
+PREFIX mp: <http://purl.obolibrary.org/obo/MP_>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dct: <http://purl.org/dc/terms/>
+SELECT distinct ?phenotype_label
+{
+SERVICE <http://drugbank.bio2rdf.org/sparql> {
+    ?drug <http://bio2rdf.org/drugbank_vocabulary:target> ?target .
+    FILTER(?drug = <http://bio2rdf.org/drugbank:DB00619>)
+    ?target <http://bio2rdf.org/drugbank_vocabulary:x-hgnc> ?hgnc .
+   }
+  SERVICE <http://hgnc.bio2rdf.org/sparql> {
+    ?hgnc <http://bio2rdf.org/hgnc_vocabulary:x-mgi> ?marker .
+   }    
+  SERVICE <http://mgi.bio2rdf.org/sparql> {
+    ?model <http://bio2rdf.org/mgi_vocabulary:marker> ?marker .
+    ?model <http://bio2rdf.org/mgi_vocabulary:allele> ?all .
+    ?all <http://bio2rdf.org/mgi_vocabulary:allele-attribute> ?allele_type .
+    ?model <http://bio2rdf.org/mgi_vocabulary:phenotype> ?phenotypes .
+    FILTER (str(?allele_type) = "Null/knockout") 
+   }
+
+    SERVICE <http://bioportal.bio2rdf.org/sparql> {
+    ?mp owl:sameAs ?phenotypes . 
+    ?mp rdfs:label ?phenotype_label .
+    ?mp rdfs:subClassOf* mp:0005385
+   }
+ }
 
 ###<b>Reasoning over the Gene Ontology with the Biomodels database</b>
 <p>the following query will count all the biochemical reactions in the biomodels database that are involved in "protein catabolic process". It works first by getting all the biochemical reactions labelled with that GO term (using the bioportal endpoint), and joining these results with all the biochemical reactions that are annotated with GO terms that are more specific than "protein catabolic process" </p>
