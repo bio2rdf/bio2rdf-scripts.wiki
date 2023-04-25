@@ -79,7 +79,7 @@ data sources: DrugBank
      LIMIT 100
 
 ###<b>Get the cardiovascular phenotypes of knock-out mouse models for the targets of a selected drug (Imatinib)</b>
-[[run query](https://api.triplydb.com/s/bRig3_YAMl)]
+[[run query](https://api.triplydb.com/s/bh3pxeSl-D)]
 
 data sources: DrugBank, HGNC, MGI, BioPortal
 
