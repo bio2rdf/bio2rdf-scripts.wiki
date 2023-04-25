@@ -79,7 +79,7 @@ data sources: DrugBank
      LIMIT 100
 
 ###<b>Get the phenotypes of knock-out mouse models for the targets of a selected drug</b>
-[[run query](http://bit.ly/1r8eXf4)]
+[[run query](https://api.triplydb.com/s/bRig3_YAMl)]
 
 data sources: DrugBank, HGNC, MGI, BioPortal
 
