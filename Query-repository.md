@@ -24,7 +24,7 @@ data sources: OMIM
 ```
 
 ### <b>Get genes and phenotypes associated with OMIM diseases</b>
-[[run query](http://tinyurl.com/oy78xnn)]
+[[run query](https://api.triplydb.com/s/VrTtuLK9fJ)]
 
 data sources: OMIM
 
@@ -44,7 +44,7 @@ data sources: OMIM
       ?f om:x-umls/b:identifier ?umls .
       ?f om:x-hp/dct:identifier ?hp .
       ?s om:phenotype-map ?pm .
-      ?pm om:geneSymbols/b:identifier ?gs .
+      ?pm om:gene-symbol/b:identifier ?gs .
      } GROUP BY ?s ?name
      LIMIT 100
 
