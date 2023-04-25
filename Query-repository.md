@@ -50,7 +50,7 @@ data sources: OMIM
 
 
 ### <b>Get articles associated with a particular named author</b>
-[[run query](http://bit.ly/1ovtkwI)]
+PubMed no longer in build of Bio2RDF
 
 data sources: PubMed
 
