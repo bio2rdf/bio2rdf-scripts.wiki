@@ -83,7 +83,7 @@ data sources: DrugBank
 
 data sources: DrugBank, HGNC, MGI, BioPortal
 
-PREFIX mp: <http://purl.obolibrary.org/obo/MP_>
+```PREFIX mp: <http://purl.obolibrary.org/obo/MP_>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX dct: <http://purl.org/dc/terms/>
@@ -91,7 +91,7 @@ SELECT distinct ?phenotype_label
 {
 SERVICE <http://drugbank.bio2rdf.org/sparql> {
     ?drug <http://bio2rdf.org/drugbank_vocabulary:target> ?target .
-    FILTER(?drug = <http://bio2rdf.org/drugbank:DB00619>)
+    FILTER(?drug = <http://bio2rdf.org/drugbank:DB00619>) #imatinib
     ?target <http://bio2rdf.org/drugbank_vocabulary:x-hgnc> ?hgnc .
    }
   SERVICE <http://hgnc.bio2rdf.org/sparql> {
@@ -106,11 +106,12 @@ SERVICE <http://drugbank.bio2rdf.org/sparql> {
    }
 
     SERVICE <http://bioportal.bio2rdf.org/sparql> {
-    ?mp owl:sameAs ?phenotypes . 
+    ?mp owl:sameAs ?phenotypes .  # map from bio2rdf to MP URIs
     ?mp rdfs:label ?phenotype_label .
-    ?mp rdfs:subClassOf* mp:0005385
+    ?mp rdfs:subClassOf* mp:0005385 # cardiovascular phenotypes
    }
  }
+```
 
 ###<b>Reasoning over the Gene Ontology with the Biomodels database</b>
 <p>the following query will count all the biochemical reactions in the biomodels database that are involved in "protein catabolic process". It works first by getting all the biochemical reactions labelled with that GO term (using the bioportal endpoint), and joining these results with all the biochemical reactions that are annotated with GO terms that are more specific than "protein catabolic process" </p>
