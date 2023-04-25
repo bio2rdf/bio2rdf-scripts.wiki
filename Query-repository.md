@@ -1,21 +1,27 @@
 ### <b>Get phenotypes for psoriasis using OMIM </b>
-[[run query](http://yasgui.org/short/Hy8L_W8G)]
+[[run query](https://api.triplydb.com/s/PnredzcG2y)]
 
 data sources: OMIM
 
-     PREFIX ov: <http://bio2rdf.org/omim_vocabulary:>
-     PREFIX dct: <http://purl.org/dc/terms/>
-     SELECT distinct ?o
-     { 
-      ?disease ?a ?type .
-      ?disease dct:title ?c .
-      ?c <bif:contains> "psoriasis" .
-      FILTER (?type = <http://bio2rdf.org/omim_vocabulary:Phenotype>)
-      ?disease ov:clinical-synopsis ?cs .
-      ?cs ov:feature ?f .
-      ?f ov:x-hp|ov:x-umls|ov:x-snomed ?o .
-    } LIMIT 100
-
+```
+ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+ PREFIX owl: <http://www.w3.org/2002/07/owl#>
+ PREFIX ov: <http://bio2rdf.org/omim_vocabulary:>
+ PREFIX dct: <http://purl.org/dc/terms/>
+ SELECT distinct ?o ?pc
+ { 
+  ?disease ?a ?type .
+  ?disease dct:title ?c .
+  ?c <bif:contains> "psoriasis" .
+  FILTER (?type = <http://bio2rdf.org/omim_vocabulary:Phenotype>)
+  ?disease ov:clinical-synopsis ?cs .
+  ?cs ov:feature ?f .
+  ?f ov:x-hp|ov:x-umls|ov:x-snomed ?o .
+  OPTIONAL {
+    ?o rdfs:label ?pc
+  } 
+} 
+```
 
 ### <b>Get genes and phenotypes associated with OMIM diseases</b>
 [[run query](http://tinyurl.com/oy78xnn)]
