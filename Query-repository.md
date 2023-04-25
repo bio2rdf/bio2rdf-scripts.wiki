@@ -102,7 +102,8 @@ data sources: DrugBank, HGNC, MGI, BioPortal
         FILTER (str(?allele_type) = "Null/knockout") 
        }
        SERVICE <http://bioportal.bio2rdf.org/sparql> {
-        ?phenotypes rdfs:label ?phenotype_label .
+        ?mp owl:sameAs ?phenotypes . 
+        ?mp rdfs:label ?phenotype_label .
        }
      }
 
