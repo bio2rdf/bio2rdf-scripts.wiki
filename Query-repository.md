@@ -95,7 +95,7 @@ SERVICE <http://drugbank.bio2rdf.org/sparql> {
     SERVICE <http://bioportal.bio2rdf.org/sparql> {
     ?mp owl:sameAs ?phenotypes .  # map from bio2rdf to MP URIs
     ?mp rdfs:label ?phenotype_label .
-    ?mp rdfs:subClassOf* mp:0005385 # cardiovascular phenotypes
+    ?mp rdfs:subClassOf* <http://purl.obolibrary.org/obo/MP_0005385> # cardiovascular phenotypes
    }
  }
 ```
